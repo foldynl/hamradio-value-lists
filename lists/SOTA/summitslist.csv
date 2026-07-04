@@ -1,4 +1,4 @@
-SOTA Summits List (Date=02/07/2026)
+SOTA Summits List (Date=03/07/2026)
 SummitCode,AssociationName,RegionName,SummitName,AltM,AltFt,GridRef1,GridRef2,Longitude,Latitude,Points,BonusPoints,ValidFrom,ValidTo,ActivationCount,ActivationDate,ActivationCall
 3Y/BV-001,"Bouvet Island","Bouvetøya (Bouvet Island)",Olavtoppen,780,2559,3.3565,-54.4104,3.35650,-54.41040,10,3,01/03/2018,31/12/2099,0,,
 4O/IC-001,Montenegro,"Istok Crne Gore","Maja Rosit",2524,8280,19.8505,42.4795,19.85050,42.47950,10,3,01/03/2019,31/12/2099,1,27/07/2022,4O/SQ9MDF/P
@@ -2329,7 +2329,7 @@ CT/BL-018,Portugal,"Beira Litoral","Vale Grande",615,2018,-8.8665,39.5495,-8.866
 CT/BL-019,Portugal,"Beira Litoral",Sacões,601,1972,-8.1568,40.1556,-8.15680,40.15560,2,0,23/04/2011,31/12/2099,3,11/06/2021,CT2HOV/P
 CT/BL-020,Portugal,"Beira Litoral","Serra de Mendiga",588,1929,-8.7826,39.5355,-8.78260,39.53550,1,0,23/04/2011,31/12/2099,30,25/09/2025,OE6MRX
 CT/BL-021,Portugal,"Beira Litoral","Serra da Aveleira",535,1755,-8.3498,40.2584,-8.34980,40.25840,1,0,23/04/2011,31/12/2099,10,18/09/2025,CT7AUP/P
-CT/BL-022,Portugal,"Beira Litoral","Serra do Rabaçal",532,1745,-8.5004,40.0308,-8.50040,40.03080,1,0,23/04/2011,31/12/2099,24,08/12/2025,CT2IWW/P
+CT/BL-022,Portugal,"Beira Litoral","Serra do Rabaçal",532,1745,-8.5004,40.0308,-8.50040,40.03080,1,0,23/04/2011,31/12/2099,25,23/05/2026,CT1MH/P
 CT/BL-023,Portugal,"Beira Litoral","Monte de Vez",512,1680,-8.4039,40.0001,-8.40390,40.00010,1,0,23/04/2011,31/12/2099,18,17/02/2026,CT7ALM
 CT/BL-024,Portugal,"Beira Litoral","Serra do Pereiro",515,1690,-8.4244,40.8648,-8.42440,40.86480,1,0,23/04/2011,31/12/2099,26,15/06/2025,CS7AUC/P
 CT/BL-025,Portugal,"Beira Litoral","Serra de Santa Quitéria",492,1614,-8.1507,40.2112,-8.15070,40.21120,1,0,23/04/2011,31/12/2099,3,09/07/2021,CT2JLS/P
@@ -2442,7 +2442,7 @@ CT/MN-057,Portugal,Minho,"Santa Cruz",571,1873,-8.3312,41.6744,-8.33120,41.67440
 CT/MN-058,Portugal,Minho,Lajedas,556,1824,-8.2426,41.5176,-8.24260,41.51760,1,0,01/04/2023,31/12/2099,8,21/03/2026,CT2HOV/P
 CT/MN-059,Portugal,Minho,"São Gonçalo",488,1601,-8.6747,41.5869,-8.67470,41.58690,1,0,01/04/2023,31/12/2099,11,03/01/2026,CS7BIO/P
 CT/MN-060,Portugal,Minho,Penedice,465,1526,-8.4124,41.4766,-8.41240,41.47660,1,0,01/04/2023,31/12/2099,13,23/02/2025,CT2IQK/P
-CT/MN-061,Portugal,Minho,Franqueira,297,974,-8.6455,41.4894,-8.64550,41.48940,1,0,01/04/2023,31/12/2099,36,16/05/2026,CT2JLS/P
+CT/MN-061,Portugal,Minho,Franqueira,297,974,-8.6455,41.4894,-8.64550,41.48940,1,0,01/04/2023,31/12/2099,37,01/07/2026,CT1MH/P
 CT/MN-062,Portugal,Minho,"Castelo do Neiva",189,620,-8.7932,41.6303,-8.79320,41.63030,1,0,01/04/2023,31/12/2099,15,23/02/2026,CT2GSN/P
 CT/RB-001,Portugal,Ribatejo,"Serra de Aire",678,2224,-8.6368,39.5357,-8.63680,39.53570,2,0,01/04/2011,31/12/2099,23,28/12/2025,CR7BTF/P
 CT/RB-002,Portugal,Ribatejo,"Serra do Bando dos Santos",643,2110,-7.9751,39.6138,-7.97510,39.61380,2,0,23/04/2011,31/12/2099,9,05/04/2025,CT7ARW/P
@@ -2806,8 +2806,8 @@ DL/AL-141,"Germany (Alpine)","Allgäuer Alpen",Denneberg,1427,4682,10.0844,47.52
 DL/AL-142,"Germany (Alpine)","Allgäuer Alpen","Salmaser Höhe",1254,4114,10.09004,47.57089,10.09004,47.57089,4,3,01/03/2004,31/12/2099,21,25/06/2026,DL5AZZ/P
 DL/AL-143,"Germany (Alpine)","Allgäuer Alpen","Thaler Hoehe",1166,3825,10.1167,47.5764,10.11670,47.57640,2,3,01/03/2004,31/12/2008,1,20/09/2007,DJ3AX/P
 DL/AL-144,"Germany (Alpine)","Allgäuer Alpen","Staufner Berg",1042,3419,10.03628,47.55446,10.03628,47.55446,2,3,01/03/2004,31/12/2099,15,25/06/2026,DL5AZZ/P
-DL/AL-145,"Germany (Alpine)","Allgäuer Alpen",Hauchenberg,1244,4081,10.17301,47.62432,10.17301,47.62432,4,3,01/03/2004,31/12/2099,22,13/09/2025,DL3EC/P
-DL/AL-146,"Germany (Alpine)","Allgäuer Alpen",Sonneneck,1106,3629,10.15698,47.66178,10.15698,47.66178,2,3,01/03/2004,31/12/2099,25,21/12/2025,DD1LD/P
+DL/AL-145,"Germany (Alpine)","Allgäuer Alpen",Hauchenberg,1244,4081,10.17301,47.62432,10.17301,47.62432,4,3,01/03/2004,31/12/2099,23,02/07/2026,DM4EK/P
+DL/AL-146,"Germany (Alpine)","Allgäuer Alpen",Sonneneck,1106,3629,10.15698,47.66178,10.15698,47.66178,2,3,01/03/2004,31/12/2099,26,02/07/2026,DM4EK/P
 DL/AL-147,"Germany (Alpine)","Allgäuer Alpen","Schwarzer Grat",1118,3668,10.1256,47.6922,10.12560,47.69220,2,3,01/03/2004,31/12/2008,4,16/11/2008,DO1UA/P
 DL/AL-148,"Germany (Alpine)","Allgäuer Alpen","Riedholzer Kugel",1065,3494,10.06344,47.63762,10.06344,47.63762,2,3,01/03/2004,31/12/2099,18,31/05/2026,DF7TF/P
 DL/AL-149,"Germany (Alpine)","Allgäuer Alpen",Blender,1072,3517,10.22518,47.72929,10.22518,47.72929,2,3,01/03/2004,30/09/2023,21,25/06/2023,DL3EC/P
@@ -2822,7 +2822,7 @@ DL/AL-157,"Germany (Alpine)","Allgäuer Alpen",Aggenstein,1985,6512,10.5572,47.5
 DL/AL-158,"Germany (Alpine)","Allgäuer Alpen",Breitenberg,1838,6030,10.55186,47.5486,10.55186,47.54860,8,3,01/03/2004,31/12/2099,47,30/06/2026,DL9TX/P
 DL/AL-159,"Germany (Alpine)","Allgäuer Alpen",Schönkahler,1688,5538,10.48891,47.54041,10.48891,47.54041,6,3,01/03/2004,31/12/2099,17,13/07/2025,DB3TT/P
 DL/AL-160,"Germany (Alpine)","Allgäuer Alpen",Sorgschrofen,1635,5364,10.4542,47.5558,10.45420,47.55580,6,3,01/03/2004,31/01/2018,7,27/04/2014,DF3MC/P
-DL/AL-161,"Germany (Alpine)","Allgäuer Alpen",Edelsberg,1630,5346,10.496667,47.5919,10.49667,47.59190,6,3,01/03/2004,31/12/2099,28,07/06/2026,DL3EC/P
+DL/AL-161,"Germany (Alpine)","Allgäuer Alpen",Edelsberg,1630,5346,10.496667,47.5919,10.49667,47.59190,6,3,01/03/2004,31/12/2099,29,02/07/2026,DL9TX/P
 DL/AL-162,"Germany (Alpine)","Allgäuer Alpen",Alpspitze,1575,5167,10.4958,47.5978,10.49580,47.59780,6,3,01/03/2004,31/12/2008,3,30/07/2008,DL6WT/P
 DL/AL-163,"Germany (Alpine)","Allgäuer Alpen",Reuterwanne,1542,5058,10.46016,47.59039,10.46016,47.59039,6,3,01/03/2004,31/12/2099,28,06/04/2026,DL3TU/P
 DL/AL-164,"Germany (Alpine)","Allgäuer Alpen",Kienberg,1536,5039,10.51416,47.5662,10.51416,47.56620,6,3,01/03/2004,31/12/2099,4,24/06/2026,DL/OE5JFE/P
@@ -3246,7 +3246,7 @@ DL/BG-019,"Germany (Alpine)","Berchtesgadener Alpen",Mitterberg,1840,6037,12.975
 DL/BG-020,"Germany (Alpine)","Berchtesgadener Alpen","B'gadener Hochthron",1972,6470,12.98666,47.69348,12.98666,47.69348,8,3,01/03/2004,31/12/2099,12,11/09/2025,DO9YTG
 DL/BG-021,"Germany (Alpine)","Berchtesgadener Alpen","Gr. Rauhenkopf",1658,5440,12.9736,47.6789,12.97360,47.67890,6,3,01/03/2004,31/12/2008,0,,
 DL/BG-022,"Germany (Alpine)","Berchtesgadener Alpen",Kneifelspitze,1189,3901,13.01738,47.65826,13.01738,47.65826,2,3,01/03/2004,31/12/2099,26,30/05/2026,DL/OE2HRO/P
-DL/BG-023,"Germany (Alpine)","Berchtesgadener Alpen",Ahornbüchsenkopf,1604,5262,13.081583,47.619607,13.08158,47.61961,6,3,01/03/2004,31/12/2099,99,20/06/2026,DL/SP3LRS/P
+DL/BG-023,"Germany (Alpine)","Berchtesgadener Alpen",Ahornbüchsenkopf,1604,5262,13.081583,47.619607,13.08158,47.61961,6,3,01/03/2004,31/12/2099,100,02/07/2026,DL6DH/P
 DL/BG-024,"Germany (Alpine)","Berchtesgadener Alpen",Karlkogel,2195,7201,12.8225,47.5458,12.82250,47.54580,8,3,01/03/2004,31/12/2008,0,,
 DL/BG-025,"Germany (Alpine)","Berchtesgadener Alpen",Kammerlingerhorn,2484,8150,12.8325,47.5450,12.83250,47.54500,10,3,01/03/2004,31/12/2008,0,,
 DL/BG-026,"Germany (Alpine)","Berchtesgadener Alpen",Hocheisspitz,2523,8278,12.8426,47.54686,12.84260,47.54686,10,3,01/03/2004,31/12/2099,1,19/07/2019,DJ7YO/P
@@ -3285,7 +3285,7 @@ DL/BG-058,"Germany (Alpine)","Berchtesgadener Alpen","Hint. Kragenkopf",2143,703
 DL/BG-059,"Germany (Alpine)","Berchtesgadener Alpen","Vord. Kragenkopf",2174,7133,13.0469,47.5214,13.04690,47.52140,8,3,01/03/2004,31/12/2008,0,,
 DL/BG-060,"Germany (Alpine)","Berchtesgadener Alpen",Kahlersberg,2350,7710,13.03199,47.53148,13.03199,47.53148,10,3,01/03/2004,31/12/2099,2,17/09/2025,DO9YTG/P
 DL/BG-061,"Germany (Alpine)","Berchtesgadener Alpen",Schneibstein,2276,7467,13.05744,47.56217,13.05744,47.56217,10,3,01/03/2004,31/12/2099,20,23/01/2026,DK1ZX/P
-DL/BG-062,"Germany (Alpine)","Berchtesgadener Alpen",Jenner,1874,6148,13.0203,47.57572,13.02030,47.57572,8,3,01/03/2004,31/12/2099,52,10/02/2026,DL8MEK
+DL/BG-062,"Germany (Alpine)","Berchtesgadener Alpen",Jenner,1874,6148,13.0203,47.57572,13.02030,47.57572,8,3,01/03/2004,31/12/2099,53,02/07/2026,DL6DH/P
 DL/BG-063,"Germany (Alpine)","Berchtesgadener Alpen","Hohes Brett",2341,7680,13.0500,47.5853,13.05000,47.58530,10,3,01/03/2004,31/12/2008,0,,
 DL/BG-064,"Germany (Alpine)","Berchtesgadener Alpen","Gr. Archenkopf",2391,7844,13.0708,47.5872,13.07080,47.58720,10,3,01/03/2004,31/12/2008,0,,
 DL/BG-065,"Germany (Alpine)","Berchtesgadener Alpen","Hoher Goell",2528,8294,13.0678,47.5950,13.06780,47.59500,10,3,01/03/2004,31/01/2018,0,,
@@ -3331,7 +3331,7 @@ DL/CG-010,"Germany (Alpine)","Chiemgauer Alpen",Muehlhoerndel,1519,4984,12.2994,
 DL/CG-011,"Germany (Alpine)","Chiemgauer Alpen","Karkopf (Geigelstein)",1510,4954,12.3397,47.6900,12.33970,47.69000,6,3,01/03/2004,31/12/2008,1,13/05/2007,DJ5KZ/P
 DL/CG-012,"Germany (Alpine)","Chiemgauer Alpen",Moosberg,1396,4580,12.3208,47.6978,12.32080,47.69780,4,3,01/03/2004,31/12/2008,2,11/11/2008,DJ5KZ/P
 DL/CG-013,"Germany (Alpine)","Chiemgauer Alpen",Wirtsalpkopf,1244,4081,12.2853,47.6911,12.28530,47.69110,4,3,01/03/2004,31/12/2008,2,11/11/2008,DJ5KZ/P
-DL/CG-014,"Germany (Alpine)","Chiemgauer Alpen",Hochfelln,1671,5482,12.559,47.76166,12.55900,47.76166,6,3,01/03/2004,31/12/2099,109,02/06/2026,DL4ROB
+DL/CG-014,"Germany (Alpine)","Chiemgauer Alpen",Hochfelln,1671,5482,12.559,47.76166,12.55900,47.76166,6,3,01/03/2004,31/12/2099,110,02/07/2026,DL5AZZ/P
 DL/CG-015,"Germany (Alpine)","Chiemgauer Alpen",Haaralmschneid,1595,5233,12.56048,47.74192,12.56048,47.74192,6,3,01/03/2004,31/12/2099,35,09/05/2026,DL8MEK/P
 DL/CG-016,"Germany (Alpine)","Chiemgauer Alpen",Weissgrabenkopf,1578,5177,12.5578,47.7508,12.55780,47.75080,6,3,01/03/2004,31/12/2008,1,28/08/2007,DJ5KZ/P
 DL/CG-017,"Germany (Alpine)","Chiemgauer Alpen",Groehrkopf,1562,5125,12.5603,47.7461,12.56030,47.74610,6,3,01/03/2004,31/12/2008,1,28/08/2007,DJ5KZ/P
@@ -3665,7 +3665,7 @@ DL/MF-118,"Germany (Alpine)",Mangfallgebirge,Heidwand,1585,5200,12.01888,47.7153
 DL/MF-119,"Germany (Alpine)",Mangfallgebirge,Langeckberg,1423,4669,11.81424,47.59839,11.81424,47.59839,4,3,01/01/2009,31/12/2099,5,02/05/2026,DL3NE/P
 DL/MF-120,"Germany (Alpine)",Mangfallgebirge,Achselkopf,1190,3904,11.61761,47.58964,11.61761,47.58964,2,3,01/08/2011,31/12/2099,7,18/04/2026,DL5AZZ/P
 DL/MF-121,"Germany (Alpine)",Mangfallgebirge,Breitenkopf,1341,4400,11.63314,47.61796,11.63314,47.61796,4,3,01/08/2011,31/12/2024,10,15/10/2024,DB7MB/P
-DL/WS-001,"Germany (Alpine)",Wettersteingebirge,Zugspitze,2962,9718,10.98635,47.42119,10.98635,47.42119,10,3,01/03/2004,31/12/2099,90,23/05/2026,DL4ABO/P
+DL/WS-001,"Germany (Alpine)",Wettersteingebirge,Zugspitze,2962,9718,10.98635,47.42119,10.98635,47.42119,10,3,01/03/2004,31/12/2099,91,28/06/2026,DL/SP2J
 DL/WS-002,"Germany (Alpine)",Wettersteingebirge,Zugspitzeck,2820,9252,10.9714,47.4169,10.97140,47.41690,10,3,01/03/2004,31/12/2008,3,28/09/2008,DL/PA1AT/P
 DL/WS-003,"Germany (Alpine)",Wettersteingebirge,Schneefernerkopf,2875,9432,10.9700,47.4094,10.97000,47.40940,10,3,01/03/2004,31/01/2018,5,12/04/2014,DL/MM0YCJ/P
 DL/WS-004,"Germany (Alpine)",Wettersteingebirge,Wetterspitzen,2746,9009,10.9700,47.4003,10.97000,47.40030,10,3,01/03/2004,31/12/2008,0,,
@@ -3767,7 +3767,7 @@ DL/WS-099,"Germany (Alpine)",Wettersteingebirge,Zundernkamm,1793,5883,11.0992,47
 DL/WS-100,"Germany (Alpine)",Wettersteingebirge,Zundernkoepfe,2278,7474,11.0933,47.4028,11.09330,47.40280,10,3,01/07/2004,31/12/2008,0,,
 DL/WS-101,"Germany (Alpine)",Wettersteingebirge,Wamberg,1304,4278,11.16902,47.4745,11.16902,47.47450,4,3,01/01/2009,31/12/2099,41,25/04/2026,DL1MJR
 DM/BM-001,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Bogenberg,432,1417,12.6964,48.9019,12.69640,48.90190,2,0,01/01/2004,31/12/2008,4,04/02/2007,DL3TOM
-DM/BM-002,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Pröller,1049,3439,12.8211,49.0219,12.82110,49.02190,10,3,01/01/2004,31/12/2099,189,16/05/2026,DL3EC/P
+DM/BM-002,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Pröller,1049,3439,12.8211,49.0219,12.82110,49.02190,10,3,01/01/2004,31/12/2099,190,02/07/2026,DL/OK2PDT/P
 DM/BM-003,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Predigtstuhl,1024,3359,12.8492,49.0022,12.84920,49.00220,10,3,01/01/2004,31/12/2008,8,29/08/2008,DL2DVE/P
 DM/BM-004,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Knogl,1051,3447,12.8578,48.9964,12.85780,48.99640,10,3,01/01/2004,31/12/2008,3,11/10/2007,DL6WT/P
 DM/BM-005,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Schopf,925,3034,12.8431,48.9547,12.84310,48.95470,10,3,01/01/2004,31/12/2008,2,03/10/2007,DD1LD/P
@@ -4024,9 +4024,9 @@ DM/BM-255,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Zankelstein,547,179
 DM/BM-256,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Poppberg,653,2141,11.5847,49.4136,11.58470,49.41360,6,0,01/06/2007,31/12/2099,79,27/05/2026,DL3EC/P
 DM/BM-257,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Lamberg,602,1975,12.7181,49.1986,12.71810,49.19860,6,0,01/01/2008,01/03/2016,18,28/12/2015,DL/OE5IRO/P
 DM/BM-258,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Einödriegel,1121,3677,13.0278,48.9275,13.02780,48.92750,10,3,01/01/2010,31/12/2099,81,25/04/2026,DL2KL/P
-DM/BM-259,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Weigelsberg,898,2945,12.9597,49.0981,12.95970,49.09810,10,0,01/01/2010,31/12/2099,80,15/06/2026,DL4MHA/P
+DM/BM-259,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Weigelsberg,898,2945,12.9597,49.0981,12.95970,49.09810,10,0,01/01/2010,31/12/2099,81,02/07/2026,DL/OK2PDT/P
 DM/BM-260,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Knogelberg,708,2322,12.9800,49.0608,12.98000,49.06080,6,0,01/01/2010,01/03/2016,6,30/06/2015,DL4MHA/P
-DM/BM-261,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Wolfgangriegel,876,2873,13.0411,49.0703,13.04110,49.07030,10,0,01/01/2010,31/12/2099,87,22/05/2026,DF7TR/P
+DM/BM-261,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Wolfgangriegel,876,2873,13.0411,49.0703,13.04110,49.07030,10,0,01/01/2010,31/12/2099,88,02/07/2026,DL/OK2PDT/P
 DM/BM-262,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Rabenholz,785,2575,13.0481,48.9872,13.04810,48.98720,8,0,01/01/2010,31/12/2099,64,17/05/2026,DM1DF
 DM/BM-263,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Kronberg,983,3224,13.1053,49.0369,13.10530,49.03690,10,3,01/01/2010,31/12/2099,73,11/04/2026,DL3EC/P
 DM/BM-264,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Kühberg,870,2854,13.2292,48.9764,13.22920,48.97640,10,0,01/01/2010,01/03/2016,16,08/12/2015,DL/OE5HFM/P
@@ -4060,8 +4060,8 @@ DM/BM-291,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Aschenstein,942,309
 DM/BM-292,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Höhenberg,610,2001,13.3617,48.7492,13.36170,48.74920,6,0,01/01/2010,01/03/2016,3,30/03/2012,DL/OE5HCE/P
 DM/BM-293,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Hochberg,596,1955,13.3100,48.7106,13.31000,48.71060,4,0,01/01/2010,01/03/2016,5,12/06/2011,DL/OE5RTP/P
 DM/BM-294,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Stierberg,716,2348,13.2383,48.7836,13.23830,48.78360,6,0,01/01/2010,01/03/2016,8,07/02/2016,DL/OE5IRO/P
-DM/BM-295,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Abendberg,844,2768,12.9406,48.9983,12.94060,48.99830,8,0,01/01/2010,31/12/2099,70,15/11/2025,DK1ZX/P
-DM/BM-296,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Hadriwa,922,3024,12.7664,49.0347,12.76640,49.03470,10,3,01/01/2010,31/12/2099,168,17/05/2026,DL3EC/P
+DM/BM-295,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Abendberg,844,2768,12.9406,48.9983,12.94060,48.99830,8,0,01/01/2010,31/12/2099,71,02/07/2026,DL/OK2PDT/P
+DM/BM-296,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Hadriwa,922,3024,12.7664,49.0347,12.76640,49.03470,10,3,01/01/2010,31/12/2099,169,02/07/2026,DL/OK2PDT/P
 DM/BM-297,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Schellenberg,595,1952,12.7997,48.9561,12.79970,48.95610,4,0,01/01/2010,01/03/2016,3,27/12/2013,DL/OE5IRO/P
 DM/BM-298,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Engelsberg,595,1952,12.7719,48.9506,12.77190,48.95060,4,0,01/01/2010,31/12/2099,34,17/05/2026,DC0RB
 DM/BM-299,"Germany (Low Mountains)","Bayern (Mittelgebirge)",Bernhardsnagel,894,2932,12.7975,49.0533,12.79750,49.05330,10,0,01/01/2010,01/03/2016,25,21/02/2016,DL/OE5IRO/P
@@ -4183,7 +4183,7 @@ DM/BW-034,"Germany (Low Mountains)",Baden-Württemberg,Wegmannshöhe,1032,3385,1
 DM/BW-035,"Germany (Low Mountains)",Baden-Württemberg,Ödlandkopf,1026,3365,7.9708,47.6625,7.97080,47.66250,10,3,01/08/2004,31/12/2008,2,06/02/2008,DL/HB9BAB/P
 DM/BW-036,"Germany (Low Mountains)",Baden-Württemberg,Tenneberg,1024,3359,8.2272,47.9186,8.22720,47.91860,10,3,01/08/2004,31/12/2008,1,19/09/2007,DL/HB9BAB/P
 DM/BW-037,"Germany (Low Mountains)",Baden-Württemberg,Mühleberg,1023,3355,8.2219,48.1081,8.22190,48.10810,10,3,01/08/2004,31/12/2008,0,,
-DM/BW-038,"Germany (Low Mountains)",Baden-Württemberg,Lemberg,1015,3329,8.74974,48.15072,8.74974,48.15072,10,3,01/08/2004,31/12/2099,218,28/06/2026,DL/IN3ADF/P
+DM/BW-038,"Germany (Low Mountains)",Baden-Württemberg,Lemberg,1015,3329,8.74974,48.15072,8.74974,48.15072,10,3,01/08/2004,31/12/2099,219,02/07/2026,DL/K6KM/P
 DM/BW-039,"Germany (Low Mountains)",Baden-Württemberg,Pfälzerkopf,1012,3319,8.2517,48.5631,8.25170,48.56310,10,3,01/08/2004,31/12/2008,1,20/06/2007,DL/G1INK/P
 DM/BW-040,"Germany (Low Mountains)",Baden-Württemberg,"Sprigelsbacher Höhe",1009,3310,8.1436,47.9161,8.14360,47.91610,10,3,01/08/2004,31/12/2008,0,,
 DM/BW-041,"Germany (Low Mountains)",Baden-Württemberg,Wandbühl,1007,3303,8.8053,48.1628,8.80530,48.16280,10,3,01/08/2004,31/12/2099,144,29/06/2026,DL/M1GEO/P
@@ -4200,9 +4200,9 @@ DM/BW-051,"Germany (Low Mountains)",Baden-Württemberg,Schafberg,991,3250,8.8339
 DM/BW-052,"Germany (Low Mountains)",Baden-Württemberg,Weichenwang,989,3244,8.9458,48.1856,8.94580,48.18560,10,3,01/08/2004,01/03/2016,36,07/02/2016,DL/HB9FPM/P
 DM/BW-053,"Germany (Low Mountains)",Baden-Württemberg,Ortenberg,985,3231,8.8006,48.1792,8.80060,48.17920,10,3,01/08/2004,31/12/2008,6,26/06/2008,DL/GW0DSP/P
 DM/BW-054,"Germany (Low Mountains)",Baden-Württemberg,Hohloh,984,3228,8.4158,48.7086,8.41580,48.70860,10,3,01/08/2004,31/12/2099,175,28/06/2026,DF7TF/P
-DM/BW-055,"Germany (Low Mountains)",Baden-Württemberg,"Hohe Möhr",983,3224,7.8742,47.6928,7.87420,47.69280,10,3,01/08/2004,31/12/2099,214,15/06/2026,DF7TF/P
+DM/BW-055,"Germany (Low Mountains)",Baden-Württemberg,"Hohe Möhr",983,3224,7.8742,47.6928,7.87420,47.69280,10,3,01/08/2004,31/12/2099,215,02/07/2026,DL/HB9GUX
 DM/BW-056,"Germany (Low Mountains)",Baden-Württemberg,"Oberer Berg",982,3221,8.9469,48.2017,8.94690,48.20170,10,3,01/08/2004,31/12/2008,0,,
-DM/BW-057,"Germany (Low Mountains)",Baden-Württemberg,Lupfen,977,3205,8.6711,48.0239,8.67110,48.02390,10,3,01/08/2004,31/12/2099,349,28/06/2026,DL2DVE/P
+DM/BW-057,"Germany (Low Mountains)",Baden-Württemberg,Lupfen,977,3205,8.6711,48.0239,8.67110,48.02390,10,3,01/08/2004,31/12/2099,350,02/07/2026,DL/K6KM/P
 DM/BW-058,"Germany (Low Mountains)",Baden-Württemberg,Burg,975,3198,9.0219,48.2719,9.02190,48.27190,10,3,01/08/2004,31/12/2099,179,30/06/2026,DL/K6KM/P
 DM/BW-059,"Germany (Low Mountains)",Baden-Württemberg,Hirnbühl,973,3191,8.7817,48.0836,8.78170,48.08360,10,3,01/08/2004,31/12/2008,0,,
 DM/BW-060,"Germany (Low Mountains)",Baden-Württemberg,"Hoher Draberg",970,3182,8.3956,48.6939,8.39560,48.69390,10,3,01/08/2004,31/12/2008,0,,
@@ -4301,7 +4301,7 @@ DM/BW-152,"Germany (Low Mountains)",Baden-Württemberg,Steinenberg,993,3257,8.77
 DM/BW-153,"Germany (Low Mountains)",Baden-Württemberg,Galgenberg,991,3250,8.7928,48.0961,8.79280,48.09610,10,3,01/01/2007,31/12/2008,1,30/06/2008,DL/G1INK/P
 DM/BW-154,"Germany (Low Mountains)",Baden-Württemberg,"Alter Berg",980,3214,8.8053,48.0922,8.80530,48.09220,10,3,01/01/2007,31/12/2008,4,30/06/2008,DL/G1INK/P
 DM/BW-155,"Germany (Low Mountains)",Baden-Württemberg,Gehrn,948,3109,8.7342,48.0475,8.73420,48.04750,10,3,01/01/2007,31/12/2008,1,22/06/2007,DL/G1INK/P
-DM/BW-156,"Germany (Low Mountains)",Baden-Württemberg,Lindenberg,949,3113,8.67,47.9922,8.67000,47.99220,10,3,01/01/2007,31/12/2099,311,29/06/2026,DL/M1GEO/P
+DM/BW-156,"Germany (Low Mountains)",Baden-Württemberg,Lindenberg,949,3113,8.67,47.9922,8.67000,47.99220,10,3,01/01/2007,31/12/2099,312,02/07/2026,DL/K6KM/P
 DM/BW-157,"Germany (Low Mountains)",Baden-Württemberg,Osterberg,923,3027,8.6528,47.9825,8.65280,47.98250,10,3,01/01/2007,01/03/2016,50,28/02/2016,DL/F8CZI/P
 DM/BW-158,"Germany (Low Mountains)",Baden-Württemberg,Bruderwald,888,2913,8.6244,48.0142,8.62440,48.01420,10,0,01/01/2007,31/12/2008,0,,
 DM/BW-159,"Germany (Low Mountains)",Baden-Württemberg,Blatthalde,915,3001,8.6347,47.9664,8.63470,47.96640,10,3,01/01/2007,01/03/2016,49,28/02/2016,DL/F8CZI/P
@@ -4340,7 +4340,7 @@ DM/BW-191,"Germany (Low Mountains)",Baden-Württemberg,Königswang,950,3116,8.84
 DM/BW-192,"Germany (Low Mountains)",Baden-Württemberg,Kohlberg,923,3027,8.6769,47.9875,8.67690,47.98750,10,3,01/01/2007,31/12/2008,1,28/06/2008,DL/G1INK/P
 DM/BW-193,"Germany (Low Mountains)",Baden-Württemberg,Schächer,921,3021,8.5835,47.8812,8.58350,47.88120,10,3,01/01/2007,31/12/2099,322,27/06/2026,DL/IN3ADF/P
 DM/BW-194,"Germany (Low Mountains)",Baden-Württemberg,Ochsenberg,974,3195,8.3283,48.0408,8.32830,48.04080,10,3,01/01/2007,31/12/2008,0,,
-DM/BW-195,"Germany (Low Mountains)",Baden-Württemberg,Zundelberg,954,3129,8.7417,48.0547,8.74170,48.05470,10,3,01/01/2007,31/12/2099,242,29/06/2026,DL/M1GEO/P
+DM/BW-195,"Germany (Low Mountains)",Baden-Württemberg,Zundelberg,954,3129,8.7417,48.0547,8.74170,48.05470,10,3,01/01/2007,31/12/2099,243,02/07/2026,DL/K6KM/P
 DM/BW-196,"Germany (Low Mountains)",Baden-Württemberg,Dietschenberg,1098,3601,8.1464,47.9467,8.14640,47.94670,10,3,01/01/2007,31/12/2008,0,,
 DM/BW-197,"Germany (Low Mountains)",Baden-Württemberg,Fuchsloch,930,3050,8.9108,48.1817,8.91080,48.18170,10,3,01/01/2007,31/12/2008,1,01/07/2008,DL/G1INK/P
 DM/BW-198,"Germany (Low Mountains)",Baden-Württemberg,Kohlberg,923,3027,8.6769,47.9708,8.67690,47.97080,10,3,01/01/2007,05/01/2007,0,,
@@ -4378,7 +4378,7 @@ DM/BW-229,"Germany (Low Mountains)",Baden-Württemberg,Ochsenberg,803,2634,8.424
 DM/BW-230,"Germany (Low Mountains)",Baden-Württemberg,Türnleberg,799,2621,8.5619,48.0481,8.56190,48.04810,8,0,01/01/2008,31/12/2008,1,20/09/2008,DH3IAJ/P
 DM/BW-231,"Germany (Low Mountains)",Baden-Württemberg,Kapf,769,2522,8.5319,47.9831,8.53190,47.98310,8,0,01/01/2008,31/12/2008,0,,
 DM/BW-232,"Germany (Low Mountains)",Baden-Württemberg,Huchnegg,863,2831,8.5392,47.8817,8.53920,47.88170,10,0,01/01/2008,01/03/2016,39,29/01/2016,DL/HB9AGO/P
-DM/BW-233,"Germany (Low Mountains)",Baden-Württemberg,Buchberg,880,2886,8.5214,47.8303,8.52140,47.83030,10,0,01/01/2008,31/12/2099,279,27/06/2026,DL/IN3ADF/P
+DM/BW-233,"Germany (Low Mountains)",Baden-Württemberg,Buchberg,880,2886,8.5214,47.8303,8.52140,47.83030,10,0,01/01/2008,31/12/2099,280,02/07/2026,DL/HB9BRJ/P
 DM/BW-234,"Germany (Low Mountains)",Baden-Württemberg,Hochwald,693,2273,8.5164,47.7814,8.51640,47.78140,6,0,01/01/2008,31/12/2008,1,11/06/2008,DL/HB9BAB/P
 DM/BW-235,"Germany (Low Mountains)",Baden-Württemberg,"Hoher Randen",930,3051,8.556452,47.786918,8.55645,47.78692,10,3,01/01/2008,31/12/2099,314,27/06/2026,DL/IN3ADF/P
 DM/BW-236,"Germany (Low Mountains)",Baden-Württemberg,Kohlwald,806,2644,8.4878,47.8822,8.48780,47.88220,8,0,01/01/2008,31/12/2008,0,,
@@ -4429,7 +4429,7 @@ DM/BW-280,"Germany (Low Mountains)",Baden-Württemberg,Hirschkopf,1254,4113,7.94
 DM/BW-281,"Germany (Low Mountains)",Baden-Württemberg,Spechtsboden,1139,3736,7.9603,47.8408,7.96030,47.84080,10,3,01/01/2008,31/12/2008,0,,
 DM/BW-282,"Germany (Low Mountains)",Baden-Württemberg,Silberberg,1358,4454,7.9964,47.8378,7.99640,47.83780,10,3,01/01/2008,31/12/2008,0,,
 DM/BW-283,"Germany (Low Mountains)",Baden-Württemberg,Spiesshorn,1349,4425,8.0406,47.8311,8.04060,47.83110,10,3,01/01/2008,01/03/2016,32,27/12/2015,DL6FBK/P
-DM/BW-284,"Germany (Low Mountains)",Baden-Württemberg,Schnepfhalde,1299,4261,8.0931,47.8192,8.09310,47.81920,10,3,01/01/2008,31/12/2099,245,14/06/2026,DL3NAA/P
+DM/BW-284,"Germany (Low Mountains)",Baden-Württemberg,Schnepfhalde,1299,4261,8.0931,47.8192,8.09310,47.81920,10,3,01/01/2008,31/12/2099,247,01/07/2026,DC1GB/P
 DM/BW-285,"Germany (Low Mountains)",Baden-Württemberg,Sieppberg,1220,4002,8.0942,47.7986,8.09420,47.79860,10,3,01/01/2008,31/12/2008,0,,
 DM/BW-286,"Germany (Low Mountains)",Baden-Württemberg,Habsberg,1263,4143,8.1244,47.8014,8.12440,47.80140,10,3,01/01/2008,31/12/2008,0,,
 DM/BW-287,"Germany (Low Mountains)",Baden-Württemberg,Kuhkopf,1094,3588,8.1117,47.7906,8.11170,47.79060,10,3,01/01/2008,31/12/2008,0,,
@@ -4913,7 +4913,7 @@ DM/BW-764,"Germany (Low Mountains)",Baden-Württemberg,Hokopf,1035,3395,10.0994,
 DM/BW-765,"Germany (Low Mountains)",Baden-Württemberg,Silberfelsen,1277,4189,8.085,47.8311,8.08500,47.83110,10,3,01/01/2008,31/12/2008,0,,
 DM/BW-766,"Germany (Low Mountains)",Baden-Württemberg,Hohwildsberg,1084,3556,7.7392,47.7522,7.73920,47.75220,10,3,01/01/2008,31/12/2099,139,17/06/2026,DH2ID/P
 DM/BW-767,"Germany (Low Mountains)",Baden-Württemberg,"Hohe Stückbäume",939,3080,7.7217,47.7164,7.72170,47.71640,10,3,01/01/2008,01/03/2016,15,30/01/2016,DL/F8CZI/P
-DM/BW-768,"Germany (Low Mountains)",Baden-Württemberg,Scheinberg,619,2030,7.7814,47.6725,7.78140,47.67250,6,0,01/01/2008,31/12/2099,87,15/06/2026,DF7TF/P
+DM/BW-768,"Germany (Low Mountains)",Baden-Württemberg,Scheinberg,619,2030,7.7814,47.6725,7.78140,47.67250,6,0,01/01/2008,31/12/2099,88,02/07/2026,DL/HB9EAJ/P
 DM/BW-769,"Germany (Low Mountains)",Baden-Württemberg,Häfnet,545,1788,7.7497,47.6686,7.74970,47.66860,4,0,01/01/2008,01/03/2016,12,11/02/2016,DL/F5HTR/P
 DM/BW-770,"Germany (Low Mountains)",Baden-Württemberg,Schindelberg,418,1371,7.7092,47.6342,7.70920,47.63420,2,0,01/01/2008,31/12/2008,0,,
 DM/BW-771,"Germany (Low Mountains)",Baden-Württemberg,Mauerhaldenbuck,493,1617,7.7875,47.635,7.78750,47.63500,4,0,01/01/2008,31/12/2008,0,,
@@ -4946,7 +4946,7 @@ DM/BW-797,"Germany (Low Mountains)",Baden-Württemberg,Mohrensattel,556,1824,7.6
 DM/BW-798,"Germany (Low Mountains)",Baden-Württemberg,Burgberg,663,2175,7.7017,47.7372,7.70170,47.73720,6,0,01/01/2008,31/12/2008,0,,
 DM/BW-799,"Germany (Low Mountains)",Baden-Württemberg,Grossholz,848,2781,7.7036,47.7536,7.70360,47.75360,8,0,01/01/2008,31/12/2008,0,,
 DM/BW-800,"Germany (Low Mountains)",Baden-Württemberg,Juchskopf,572,1876,7.6814,47.7028,7.68140,47.70280,4,0,01/01/2008,31/12/2008,0,,
-DM/BW-801,"Germany (Low Mountains)",Baden-Württemberg,Munzenberg,702,2303,7.7025,47.6947,7.70250,47.69470,6,0,01/01/2008,31/12/2099,94,31/05/2026,DL/HB9JOE/P
+DM/BW-801,"Germany (Low Mountains)",Baden-Württemberg,Munzenberg,702,2303,7.7025,47.6947,7.70250,47.69470,6,0,01/01/2008,31/12/2099,95,02/07/2026,DL/HB9EAJ/P
 DM/BW-802,"Germany (Low Mountains)",Baden-Württemberg,Köpfle,759,2490,7.7531,47.7047,7.75310,47.70470,8,0,01/01/2008,31/12/2008,0,,
 DM/BW-803,"Germany (Low Mountains)",Baden-Württemberg,Vollen,743,2437,7.7819,47.7053,7.78190,47.70530,6,0,01/01/2008,31/12/2008,0,,
 DM/BW-804,"Germany (Low Mountains)",Baden-Württemberg,Kläfferbuck,660,2165,7.8103,47.7011,7.81030,47.70110,6,0,01/01/2008,31/12/2008,0,,
@@ -4990,13 +4990,13 @@ DM/BW-841,"Germany (Low Mountains)",Baden-Württemberg,Vögelestein,607,1991,7.9
 DM/BW-842,"Germany (Low Mountains)",Baden-Württemberg,Himmelberg,547,1794,7.9911,48.2517,7.99110,48.25170,4,0,01/01/2008,31/12/2008,0,,
 DM/BW-843,"Germany (Low Mountains)",Baden-Württemberg,Brandbühl,443,1453,7.9636,48.2503,7.96360,48.25030,2,0,01/01/2008,31/12/2008,0,,
 DM/BW-844,"Germany (Low Mountains)",Baden-Württemberg,Windkapf,926,3037,8.2931,48.1836,8.29310,48.18360,10,3,01/01/2008,31/12/2008,0,,
-DM/BW-845,"Germany (Low Mountains)",Baden-Württemberg,Hummelskopf,867,2844,8.765,47.9817,8.76500,47.98170,10,0,01/01/2009,31/12/2099,167,29/06/2026,DL/M1GEO/P
+DM/BW-845,"Germany (Low Mountains)",Baden-Württemberg,Hummelskopf,867,2844,8.765,47.9817,8.76500,47.98170,10,0,01/01/2009,31/12/2099,168,02/07/2026,DL/K6KM/P
 DM/BW-846,"Germany (Low Mountains)",Baden-Württemberg,"Burg Hohenzollern",850,2788,8.9675,48.3236,8.96750,48.32360,10,0,01/01/2009,31/12/2099,138,30/06/2026,DL/K6KM/P
 DM/BW-847,"Germany (Low Mountains)",Baden-Württemberg,Siedigkopf,878,2880,8.0948,48.4482,8.09480,48.44820,10,0,02/03/2016,31/12/2099,54,26/05/2026,DG2GTG/P
 DM/BW-848,"Germany (Low Mountains)",Baden-Württemberg,Bernhardus,778,2552,9.88714,48.750247,9.88714,48.75025,8,0,02/03/2016,31/12/2099,60,25/06/2026,DL3NE/P
-DM/BW-849,"Germany (Low Mountains)",Baden-Württemberg,Wagnersberg,1105,3625,8.1941,47.7945,8.19410,47.79450,10,3,02/03/2016,31/12/2099,228,14/06/2026,DD1VW/P
+DM/BW-849,"Germany (Low Mountains)",Baden-Württemberg,Wagnersberg,1105,3625,8.1941,47.7945,8.19410,47.79450,10,3,02/03/2016,31/12/2099,230,01/07/2026,DC1GB/P
 DM/BW-850,"Germany (Low Mountains)",Baden-Württemberg,Hochbühl,717,2351,9.141,47.8125,9.14100,47.81250,6,0,02/03/2016,31/12/2099,114,29/06/2026,DG4SFF/P
-DM/BW-851,"Germany (Low Mountains)",Baden-Württemberg,Ahaberg,1175,3854,8.147898,47.842469,8.14790,47.84247,10,3,01/12/2017,31/12/2099,169,14/06/2026,DH2ID/P
+DM/BW-851,"Germany (Low Mountains)",Baden-Württemberg,Ahaberg,1175,3854,8.147898,47.842469,8.14790,47.84247,10,3,01/12/2017,31/12/2099,171,01/07/2026,DC1GB/P
 DM/BW-852,"Germany (Low Mountains)",Baden-Württemberg,Herrenwald,910,2985,9.123173,48.315241,9.12317,48.31524,10,3,01/12/2017,31/12/2099,110,30/06/2026,DL/K6KM/P
 DM/BW-853,"Germany (Low Mountains)",Baden-Württemberg,Blankenhalde,871,2858,8.995412,48.041682,8.99541,48.04168,10,0,01/12/2017,31/12/2099,144,30/06/2026,OE6MRX
 DM/BW-854,"Germany (Low Mountains)",Baden-Württemberg,Höchsten,838,2749,9.40088,47.822924,9.40088,47.82293,8,0,01/12/2017,31/12/2099,328,30/06/2026,OE6MRX
@@ -5728,7 +5728,7 @@ DM/NS-118,"Germany (Low Mountains)",Niedersachsen,Möncheberg,336,1102,9.2047,52
 DM/NS-119,"Germany (Low Mountains)",Niedersachsen,Hesterbrink,234,768,8.3372,52.2558,8.33720,52.25580,1,0,01/04/2009,01/03/2016,6,23/08/2015,DL2OBF/P
 DM/NS-120,"Germany (Low Mountains)",Niedersachsen,Signalberg,146,479,8.2156,52.5531,8.21560,52.55310,1,0,01/04/2009,01/03/2016,7,07/09/2014,DL4MFM/P
 DM/NS-121,"Germany (Low Mountains)",Niedersachsen,Fast,419,1374,9.6125,52.1286,9.61250,52.12860,2,0,01/04/2009,31/12/2099,105,09/05/2026,DL3HAH/P
-DM/NS-122,"Germany (Low Mountains)",Niedersachsen,Bröhn,405,1328,9.5083,52.2472,9.50830,52.24720,2,0,01/04/2009,31/12/2099,394,09/06/2026,DL1CR/P
+DM/NS-122,"Germany (Low Mountains)",Niedersachsen,Bröhn,405,1328,9.5083,52.2472,9.50830,52.24720,2,0,01/04/2009,31/12/2099,395,02/07/2026,DL1CR/P
 DM/NS-123,"Germany (Low Mountains)",Niedersachsen,Reinekensiekskopf,382,1253,9.4533,52.2706,9.45330,52.27060,2,0,01/04/2009,01/03/2016,43,23/10/2015,DL1AIW/P
 DM/NS-124,"Germany (Low Mountains)",Niedersachsen,Brunnenberg,161,528,9.2094,52.4428,9.20940,52.44280,1,0,01/04/2009,01/03/2016,11,27/05/2015,DL1AIW/P
 DM/NS-125,"Germany (Low Mountains)",Niedersachsen,Bückeberg,373,1223,9.2114,52.2597,9.21140,52.25970,2,0,01/04/2009,31/12/2099,114,09/03/2026,DL/HB9HXJ/P
@@ -5976,7 +5976,7 @@ DM/NW-188,"Germany (Low Mountains)",Nordrhein-Westfalen,Härdler,756,2480,8.2358
 DM/NW-189,"Germany (Low Mountains)",Nordrhein-Westfalen,Bastenberg,745,2444,8.3839,51.3011,8.38390,51.30110,6,0,01/04/2009,31/12/2099,40,31/01/2026,DB4LL/P
 DM/NW-190,"Germany (Low Mountains)",Nordrhein-Westfalen,Schiershagen,736,2414,8.3806,51.2336,8.38060,51.23360,6,0,01/04/2009,01/03/2016,9,14/02/2015,DK2MT/P
 DM/NW-191,"Germany (Low Mountains)",Nordrhein-Westfalen,Wiedegge,732,2401,8.4667,51.3250,8.46670,51.32500,6,0,01/04/2009,31/12/2099,39,01/12/2024,DL/HB9BIN/P
-DM/NW-192,"Germany (Low Mountains)",Nordrhein-Westfalen,Stüppel,732,2401,8.4306,51.3150,8.43060,51.31500,6,0,01/04/2009,31/12/2099,63,23/05/2026,DB7PN/P
+DM/NW-192,"Germany (Low Mountains)",Nordrhein-Westfalen,Stüppel,732,2401,8.4306,51.3150,8.43060,51.31500,6,0,01/04/2009,31/12/2099,64,01/07/2026,DL/OE5DHO/P
 DM/NW-193,"Germany (Low Mountains)",Nordrhein-Westfalen,Steinmarkskopf,724,2375,8.4264,51.2686,8.42640,51.26860,6,0,01/04/2009,31/12/2099,41,21/05/2026,DK2JK/P
 DM/NW-194,"Germany (Low Mountains)",Nordrhein-Westfalen,Heidkopf,715,2345,8.5086,51.3317,8.50860,51.33170,6,0,01/04/2009,31/12/2099,43,29/11/2024,DL/HB9BIN/P
 DM/NW-195,"Germany (Low Mountains)",Nordrhein-Westfalen,Kompass,694,2276,8.2894,50.8856,8.28940,50.88560,6,0,01/04/2009,01/03/2016,11,07/05/2015,DL/PA3FYG/P
@@ -6450,7 +6450,7 @@ DM/RP-396,"Germany (Low Mountains)",Rheinland-Pfalz,Eichelberg,406,1332,7.9303,4
 DM/RP-397,"Germany (Low Mountains)",Rheinland-Pfalz,Föhrlenberg,533,1748,7.9986,49.1917,7.99860,49.19170,4,0,01/01/2009,31/12/2099,57,09/05/2026,DK6HS/P
 DM/RP-398,"Germany (Low Mountains)",Rheinland-Pfalz,Giebelberg,527,1729,7.9103,50.8439,7.91030,50.84390,4,0,01/01/2009,31/12/2099,27,15/09/2025,DB7PN/P
 DM/RP-399,"Germany (Low Mountains)",Rheinland-Pfalz,Göckelberg,408,1338,7.8875,49.2222,7.88750,49.22220,2,0,01/01/2009,01/03/2016,1,22/06/2010,DL2XL/P
-DM/RP-400,"Germany (Low Mountains)",Rheinland-Pfalz,"Großer Adelberg",567,1860,7.9578,49.2158,7.95780,49.21580,4,0,01/01/2009,31/12/2099,37,23/04/2026,DL1GKC/P
+DM/RP-400,"Germany (Low Mountains)",Rheinland-Pfalz,"Großer Adelberg",567,1860,7.9578,49.2158,7.95780,49.21580,4,0,01/01/2009,31/12/2099,38,02/07/2026,DH2ID/P
 DM/RP-401,"Germany (Low Mountains)",Rheinland-Pfalz,"Großer Hellenberg",379,1243,7.7661,49.1725,7.76610,49.17250,2,0,01/01/2009,01/03/2016,3,06/01/2015,DL2XL/P
 DM/RP-402,"Germany (Low Mountains)",Rheinland-Pfalz,"Großer Mückenkopf",485,1591,7.7094,49.1231,7.70940,49.12310,4,0,01/01/2009,01/03/2016,2,07/08/2013,DL2XL/P
 DM/RP-403,"Germany (Low Mountains)",Rheinland-Pfalz,Grünberg,410,1345,7.8711,49.1103,7.87110,49.11030,2,0,01/01/2009,31/12/2099,24,10/05/2026,DH1WM/P
@@ -6463,7 +6463,7 @@ DM/RP-409,"Germany (Low Mountains)",Rheinland-Pfalz,Hochstein,562,1843,7.2192,50
 DM/RP-410,"Germany (Low Mountains)",Rheinland-Pfalz,Hochthürmenberg,500,1640,6.9081,50.5281,6.90810,50.52810,4,0,01/01/2009,01/08/2011,3,09/01/2011,DL1DLF/P
 DM/RP-411,"Germany (Low Mountains)",Rheinland-Pfalz,"Hohe Derst",561,1840,7.9136,49.0856,7.91360,49.08560,4,0,01/01/2009,31/12/2099,56,01/06/2026,DH2ID/P
 DM/RP-412,"Germany (Low Mountains)",Rheinland-Pfalz,"Höhe Haardter Hochwald",355,1164,6.8558,49.9478,6.85580,49.94780,2,0,01/01/2009,31/12/2099,25,30/06/2025,DL/OK2PDT/P
-DM/RP-413,"Germany (Low Mountains)",Rheinland-Pfalz,Hohenberg,552,1811,8.005,49.2028,8.00500,49.20280,4,0,01/01/2009,31/12/2099,49,26/04/2026,DD1VW/P
+DM/RP-413,"Germany (Low Mountains)",Rheinland-Pfalz,Hohenberg,552,1811,8.005,49.2028,8.00500,49.20280,4,0,01/01/2009,31/12/2099,50,02/07/2026,DH2ID/P
 DM/RP-414,"Germany (Low Mountains)",Rheinland-Pfalz,Hollenberg,455,1492,7.8992,49.1956,7.89920,49.19560,4,0,01/01/2009,31/12/2099,30,29/03/2026,DH1WM/P
 DM/RP-415,"Germany (Low Mountains)",Rheinland-Pfalz,Hummelberg,475,1558,7.6789,49.1808,7.67890,49.18080,4,0,01/01/2009,01/03/2016,1,16/07/2009,DL2XL/P
 DM/RP-416,"Germany (Low Mountains)",Rheinland-Pfalz,Immersberg,462,1515,7.9,49.1553,7.90000,49.15530,4,0,01/01/2009,31/12/2099,38,08/05/2026,DJ2TG/P
@@ -6939,7 +6939,7 @@ DM/TH-008,"Germany (Low Mountains)",Thüringen,Donnershauk,893,2929,10.6389,50.7
 DM/TH-009,"Germany (Low Mountains)",Thüringen,"Neuhäuser Hügel",890,2919,10.7681,50.6033,10.76810,50.60330,10,0,01/09/2003,31/12/2008,24,26/12/2008,DO2HRB
 DM/TH-010,"Germany (Low Mountains)",Thüringen,"Hohe Möst",887,2909,10.6358,50.7125,10.63580,50.71250,10,0,01/09/2003,31/12/2008,26,18/10/2008,DL1AWC
 DM/TH-011,"Germany (Low Mountains)",Thüringen,"Spitzer Berg",881,2890,10.7028,50.6742,10.70280,50.67420,10,0,01/09/2003,31/12/2008,17,30/08/2008,DC1SK
-DM/TH-012,"Germany (Low Mountains)",Thüringen,"Großer Farmdenkopf Plateau",875,2870,11.0236,50.5117,11.02360,50.51170,10,0,01/09/2003,31/12/2099,255,11/06/2026,DL/OK5TA/P
+DM/TH-012,"Germany (Low Mountains)",Thüringen,"Großer Farmdenkopf Plateau",875,2870,11.0236,50.5117,11.02360,50.51170,10,0,01/09/2003,31/12/2099,256,02/07/2026,DM5RE/P
 DM/TH-013,"Germany (Low Mountains)",Thüringen,"Großer Hermannsberg",867,2844,10.6144,50.7006,10.61440,50.70060,10,0,01/09/2003,01/03/2016,65,02/01/2016,DH1JH/P
 DM/TH-014,"Germany (Low Mountains)",Thüringen,Ruppberg,866,2840,10.6394,50.6842,10.63940,50.68420,10,0,01/09/2003,01/03/2016,39,28/02/2016,DB7MM/P
 DM/TH-015,"Germany (Low Mountains)",Thüringen,Bleßberg,866,2840,11.0044,50.4461,11.00440,50.44610,10,0,01/09/2003,01/03/2016,74,14/02/2016,DM2AXL/P
@@ -9772,7 +9772,7 @@ EA1/AT-024,"Spain - North West",Asturias,Llaguezos,2068,6783,-6.1769,43.0462,-6.
 EA1/AT-025,"Spain - North West",Asturias,"Los Bígaros",2039,6691,-6.0922,43.0668,-6.09220,43.06680,10,3,01/11/2010,31/12/2099,6,14/08/2025,EA1FUL
 EA1/AT-026,"Spain - North West",Asturias,Cellón,2029,6656,-5.7368,43.0218,-5.73680,43.02180,10,3,01/11/2010,31/12/2099,8,14/09/2025,EA1HIX
 EA1/AT-027,"Spain - North West",Asturias,"Peña la Mortera",2027,6650,-6.1460,43.0351,-6.14600,43.03510,10,3,01/11/2010,30/04/2020,0,,
-EA1/AT-028,"Spain - North West",Asturias,Rapaina,2021,6630,-5.3407,43.0838,-5.34070,43.08380,10,3,01/11/2010,31/12/2099,4,18/11/2025,EA1EBJ/P
+EA1/AT-028,"Spain - North West",Asturias,Rapaina,2021,6630,-5.3407,43.0838,-5.34070,43.08380,10,3,01/11/2010,31/12/2099,5,02/07/2026,EA4AWF
 EA1/AT-029,"Spain - North West",Asturias,Pileñes,2017,6617,-5.1440,43.1173,-5.14400,43.11730,10,3,01/11/2010,31/12/2099,2,30/06/2023,EA4HGT
 EA1/AT-030,"Spain - North West",Asturias,"Cuetu D´ Arbas",2002,6567,-6.4370,42.9930,-6.43700,42.99300,10,3,01/11/2010,31/12/2099,5,16/10/2021,"EB1DM /P"
 EA1/AT-031,"Spain - North West",Asturias,"Mocoso, El",1989,6524,-6.2817,43.0639,-6.28170,43.06390,8,3,01/11/2010,31/12/2099,2,07/07/2022,EA1/HB9AFH/P
@@ -9983,7 +9983,7 @@ EA1/AT-235,"Spain - North West",Asturias,"Monte Llamas",350,1148,-6.4154,43.5310
 EA1/AT-236,"Spain - North West",Asturias,"Cual Mayor",321,1054,-5.3488,43.4930,-5.34880,43.49300,1,0,01/03/2011,31/12/2099,3,15/11/2024,EA2GM/P
 EA1/AT-237,"Spain - North West",Asturias,"El Montico",267,875,-5.7883,43.5219,-5.78830,43.52190,1,0,01/03/2011,31/12/2099,12,01/02/2026,EA2GM/P
 EA1/AT-238,"Spain - North West",Asturias,"Cantu Cabroneru",2002,6568,-5.02790,43.19015,-5.02790,43.19015,10,3,01/11/2010,31/12/2099,3,20/07/2024,EA4HGT
-EA1/AT-239,"Spain - North West",Asturias,"Peña del Viento",1994,6541,-5.34006,43.09164,-5.34006,43.09164,8,3,01/05/2020,31/12/2099,4,29/06/2025,EA1AER/P
+EA1/AT-239,"Spain - North West",Asturias,"Peña del Viento",1994,6541,-5.34006,43.09164,-5.34006,43.09164,8,3,01/05/2020,31/12/2099,5,02/07/2026,EA4AWF
 EA1/AT-240,"Spain - North West",Asturias,"Peña Penouta",1973,6473,-6.27467,43.04052,-6.27467,43.04052,8,3,01/05/2020,31/12/2099,2,08/09/2024,EA1AER/P
 EA1/AT-241,"Spain - North West",Asturias,"Altos de Morteiro",1910,6267,-6.51550,42.99615,-6.51550,42.99615,8,3,01/05/2020,31/12/2099,1,13/09/2020,EA1GTX
 EA1/AT-242,"Spain - North West",Asturias,"Peña Roguero",1907,6258,-6.51385,43.01920,-6.51385,43.01920,8,3,01/05/2020,31/12/2099,0,,
@@ -10041,7 +10041,7 @@ EA1/AT-293,"Spain - North West",Asturias,Penacaros,732,2402,-6.79131,43.41808,-6
 EA1/AT-294,"Spain - North West",Asturias,"Alto Llamazones",707,2320,-5.36546,43.28719,-5.36546,43.28719,2,0,01/05/2020,31/12/2099,1,03/08/2021,EA1KC/P
 EA1/AT-295,"Spain - North West",Asturias,"Cabeza Radosa",707,2320,-4.84707,43.38843,-4.84707,43.38843,2,0,01/05/2020,31/12/2099,1,09/07/2025,EA1EBJ/P
 EA1/AT-296,"Spain - North West",Asturias,"El Reborión",701,2301,-5.22897,43.33294,-5.22897,43.33294,2,0,01/05/2020,31/12/2099,1,10/08/2021,EA1KC/P
-EA1/AT-297,"Spain - North West",Asturias,"La Rina",697,2288,-5.61539,43.31998,-5.61539,43.31998,2,0,01/05/2020,31/12/2099,4,26/08/2023,EA4IS
+EA1/AT-297,"Spain - North West",Asturias,"La Rina",697,2288,-5.61539,43.31998,-5.61539,43.31998,2,0,01/05/2020,31/12/2099,5,01/07/2026,EA1EBJ/P
 EA1/AT-298,"Spain - North West",Asturias,Brañueta,692,2270,-4.85264,43.40110,-4.85264,43.40110,2,0,01/05/2020,31/12/2099,0,,
 EA1/AT-299,"Spain - North West",Asturias,"Pico Curullo",671,2201,-5.75492,43.27440,-5.75492,43.27440,2,0,01/05/2020,31/12/2099,16,08/11/2025,EC2AG
 EA1/AT-300,"Spain - North West",Asturias,"El Juraco",660,2164,-4.63513,43.28548,-4.63513,43.28548,2,0,01/05/2020,31/12/2099,0,,
@@ -10487,7 +10487,7 @@ EA1/LE-071,"Spain - North West",Leon,Mostallar,1931,6336,-6.84231,42.82249,-6.84
 EA1/LE-072,"Spain - North West",Leon,Bóveda,1917,6289,-6.48975,42.92007,-6.48975,42.92007,8,3,01/11/2010,28/02/2011,0,,
 EA1/LE-073,"Spain - North West",Leon,Jario,1913,6275,-5.00427,43.1502,-5.00427,43.15020,8,3,01/11/2010,31/12/2099,4,21/07/2024,EA4HGT
 EA1/LE-074,"Spain - North West",Leon,Parme,1916,6287,-5.06332,43.07877,-5.06332,43.07877,8,3,01/11/2010,31/12/2099,1,08/09/2019,EA1AER/P
-EA1/LE-075,"Spain - North West",Leon,Pedroso,1914,6279,-5.82373,42.88635,-5.82373,42.88635,8,3,01/11/2010,31/12/2099,6,26/09/2021,EA4DOS/P
+EA1/LE-075,"Spain - North West",Leon,Pedroso,1914,6279,-5.82373,42.88635,-5.82373,42.88635,8,3,01/11/2010,31/12/2099,7,02/07/2026,EA4IS
 EA1/LE-076,"Spain - North West",Leon,Llerenes,1889,6197,-5.1047,42.96322,-5.10470,42.96322,8,3,01/11/2010,31/12/2099,1,14/11/2017,EA1AER/P
 EA1/LE-077,"Spain - North West",Leon,Susarón,1878,6160,-5.28443,42.98914,-5.28443,42.98914,8,3,01/11/2010,31/12/2099,2,25/09/2025,EA4AWF
 EA1/LE-078,"Spain - North West",Leon,"Filera, La",1872,6143,-5.97222,42.86678,-5.97222,42.86678,8,3,01/11/2010,31/12/2099,1,14/04/2013,EA1AER/P
@@ -10559,7 +10559,7 @@ EA1/LE-143,"Spain - North West",Leon,"Peña Larga",1732,5683,-6.19397,42.97147,-
 EA1/LE-144,"Spain - North West",Leon,"El Miro de Susañe",1735,5692,-6.48477,42.87979,-6.48477,42.87979,8,3,01/03/2011,31/12/2099,0,,
 EA1/LE-145,"Spain - North West",Leon,"Campo Cuevas",1736,5696,-6.40727,42.91747,-6.40727,42.91747,8,3,01/03/2011,31/12/2099,0,,
 EA1/LE-146,"Spain - North West",Leon,"Gistreo Viejo",1731,5678,-6.435,42.74137,-6.43500,42.74137,8,3,01/03/2011,31/12/2099,2,09/08/2021,EA4FUA
-EA1/LE-147,"Spain - North West",Leon,"Pico del Castro",1722,5650,-5.80424,42.9086,-5.80424,42.90860,8,3,01/03/2011,31/12/2099,14,15/03/2026,EA1HIX
+EA1/LE-147,"Spain - North West",Leon,"Pico del Castro",1722,5650,-5.80424,42.9086,-5.80424,42.90860,8,3,01/03/2011,31/12/2099,15,02/07/2026,EA4IS
 EA1/LE-148,"Spain - North West",Leon,"Pico Cabachín",1721,5646,-5.90968,42.92209,-5.90968,42.92209,8,3,01/03/2011,31/12/2099,4,14/09/2023,EA1HIX
 EA1/LE-149,"Spain - North West",Leon,Cueto,1719,5641,-4.93035,42.89219,-4.93035,42.89219,8,3,01/03/2011,31/12/2099,10,06/05/2026,EA1BIA/P
 EA1/LE-150,"Spain - North West",Leon,"La Torreciecha",1700,5577,-6.2045,42.90671,-6.20450,42.90671,8,3,01/03/2011,31/12/2099,2,21/02/2024,EA1EBJ/P
@@ -10731,7 +10731,7 @@ EA1/LR-032,"Spain - North West","La Rioja","Cuesta Narros",1392,4566,-2.95906,42
 EA1/LR-033,"Spain - North West","La Rioja",Cabi-monteros,1384,4539,-2.23721,42.2616,-2.23721,42.26160,6,3,01/09/2010,31/12/2099,10,13/07/2024,EA2WX/P
 EA1/LR-034,"Spain - North West","La Rioja","Saida, Peña",1372,4500,-2.48906,42.29246,-2.48906,42.29246,6,3,01/09/2010,31/12/2099,10,15/05/2026,EA2CQ/P
 EA1/LR-035,"Spain - North West","La Rioja","Peña Horcajada",1334,4375,-2.38376,42.2521,-2.38376,42.25210,6,3,01/09/2010,30/04/2020,3,18/08/2019,EA2DNO/P
-EA1/LR-036,"Spain - North West","La Rioja","La Fonfría",1302,4271,-2.91347,42.3413,-2.91347,42.34130,6,3,01/09/2010,31/12/2099,25,01/04/2026,EA4IS
+EA1/LR-036,"Spain - North West","La Rioja","La Fonfría",1302,4271,-2.91347,42.3413,-2.91347,42.34130,6,3,01/09/2010,31/12/2099,26,01/07/2026,EA2EXN/P
 EA1/LR-037,"Spain - North West","La Rioja",Peñalmonte,1273,4177,-2.20788,42.18797,-2.20788,42.18797,6,3,01/09/2010,31/12/2099,5,08/12/2020,EA1IEH
 EA1/LR-038,"Spain - North West","La Rioja",Toloño,1277,4190,-2.76407,42.62285,-2.76407,42.62285,6,3,01/09/2010,30/04/2020,40,27/12/2019,EB2GKK/P
 EA1/LR-039,"Spain - North West","La Rioja",Sierraelpalo,1267,4157,-2.2164,42.14526,-2.21640,42.14526,6,3,01/09/2010,31/12/2099,7,25/08/2023,EA2CW/P
@@ -10900,7 +10900,7 @@ EA1/PL-014,"Spain - North West",Palencia,Lampa,1803,5917,-4.86547,42.86071,-4.86
 EA1/PL-015,"Spain - North West",Palencia,"Peña Abismo",1716,5629,-4.45231,43.02304,-4.45231,43.02304,8,3,01/11/2010,31/12/2099,5,18/09/2025,EA1BIA/P
 EA1/PL-016,"Spain - North West",Palencia,"Cueto Polentinos",1684,5525,-4.52967,42.95233,-4.52967,42.95233,8,3,01/11/2010,31/12/2099,8,01/04/2026,EA1BIA/P
 EA1/PL-017,"Spain - North West",Palencia,Valcabado,1223,4013,-4.10261,42.78178,-4.10261,42.78178,6,3,01/11/2010,31/12/2099,35,01/07/2026,EA1BIA/P
-EA1/PL-018,"Spain - North West",Palencia,Bernorio,1172,3846,-4.19487,42.79448,-4.19487,42.79448,4,3,01/11/2010,31/12/2099,16,01/03/2026,EC2AG
+EA1/PL-018,"Spain - North West",Palencia,Bernorio,1172,3846,-4.19487,42.79448,-4.19487,42.79448,4,3,01/11/2010,31/12/2099,17,01/07/2026,EA2EXN/P
 EA1/PL-019,"Spain - North West",Palencia,"Cueto Palomo",1865,6120,-4.69372,42.86564,-4.69372,42.86564,8,3,01/03/2011,31/12/2099,6,23/10/2025,EA1BIA/P
 EA1/PL-020,"Spain - North West",Palencia,"Cerro Valdeaves",1860,6101,-4.75133,42.86762,-4.75133,42.86762,8,3,01/03/2011,31/12/2099,8,26/05/2026,EA1AER/P
 EA1/PL-021,"Spain - North West",Palencia,"Pico Rebanal",1842,6044,-4.63986,42.86727,-4.63986,42.86727,8,3,01/03/2011,31/12/2099,3,05/09/2025,EA1BIA/P
@@ -10939,7 +10939,7 @@ EA1/PO-015,"Spain - North West",Pontevedra,Gabiñeira,652,2140,-8.83337,42.07145
 EA1/PO-016,"Spain - North West",Pontevedra,Cabalar,649,2130,-8.49115,42.64623,-8.49115,42.64623,2,0,01/08/2010,31/12/2099,3,08/11/2025,EA1FTW
 EA1/PO-017,"Spain - North West",Pontevedra,Magdalena,642,2106,-8.21543,42.80894,-8.21543,42.80894,2,0,01/08/2010,31/12/2099,5,31/10/2025,EA1FTW
 EA1/PO-018,"Spain - North West",Pontevedra,Xiabre,640,2101,-8.69890,42.63179,-8.69890,42.63179,2,0,01/08/2010,31/12/2099,13,10/04/2026,EA2ECA/P
-EA1/PO-019,"Spain - North West",Pontevedra,"Monte Aloia",629,2065,-8.68078,42.08177,-8.68078,42.08177,2,0,01/08/2010,31/12/2099,48,01/06/2026,EA1IJ/P
+EA1/PO-019,"Spain - North West",Pontevedra,"Monte Aloia",629,2065,-8.68078,42.08177,-8.68078,42.08177,2,0,01/08/2010,31/12/2099,49,01/07/2026,EA1/CT1MH/P
 EA1/PO-020,"Spain - North West",Pontevedra,"Corno Peneda",625,2050,-8.68896,42.33072,-8.68896,42.33072,2,0,01/08/2010,31/12/2099,16,12/06/2026,EA1FTW
 EA1/PO-021,"Spain - North West",Pontevedra,"Coto dos Infernos",620,2035,-8.52187,42.41781,-8.52187,42.41781,2,0,01/08/2010,31/12/2099,8,25/05/2026,EA1FBU
 EA1/PO-022,"Spain - North West",Pontevedra,"Alto de Castrove",609,1999,-8.69277,42.47833,-8.69277,42.47833,2,0,01/08/2010,31/12/2099,10,24/05/2026,EA1FBU
@@ -10952,8 +10952,8 @@ EA1/PO-028,"Spain - North West",Pontevedra,"Monte Landín",457,1499,-8.47186,42.
 EA1/PO-029,"Spain - North West",Pontevedra,"Outeiro Grande",455,1492,-8.77426,42.16672,-8.77426,42.16672,2,0,01/08/2010,31/12/2099,9,20/06/2026,EA1FTW
 EA1/PO-030,"Spain - North West",Pontevedra,"Penedo Corucho",449,1472,-8.58038,42.14884,-8.58038,42.14884,2,0,01/08/2010,31/12/2099,11,02/05/2026,EA1IQ
 EA1/PO-031,"Spain - North West",Pontevedra,Penide,445,1460,-8.63966,42.27152,-8.63966,42.27152,2,0,01/08/2010,30/04/2020,2,06/10/2019,EA1/CT1HIX/P
-EA1/PO-032,"Spain - North West",Pontevedra,"Santa Tecla",342,1121,-8.87142,41.88802,-8.87142,41.88802,1,0,01/08/2010,31/12/2099,22,03/01/2026,EA1/CT2GSN/P
-EA1/PO-033,"Spain - North West",Pontevedra,Cepudo,523,1715,-8.73433,42.17033,-8.73433,42.17033,2,0,01/08/2010,31/12/2099,17,03/04/2026,EA1/CT2GSN/P
+EA1/PO-032,"Spain - North West",Pontevedra,"Santa Tecla",342,1121,-8.87142,41.88802,-8.87142,41.88802,1,0,01/08/2010,31/12/2099,23,30/06/2026,EA1/CT1MH/P
+EA1/PO-033,"Spain - North West",Pontevedra,Cepudo,523,1715,-8.73433,42.17033,-8.73433,42.17033,2,0,01/08/2010,31/12/2099,18,01/07/2026,EA1/CT1MH/P
 EA1/PO-034,"Spain - North West",Pontevedra,Lobeira,293,961,-8.76195,42.56378,-8.76195,42.56378,1,0,01/08/2010,31/12/2099,15,05/04/2026,EA2ECA/P
 EA1/PO-035,"Spain - North West",Pontevedra,"Pinar do Rei",272,892,-8.66298,42.45124,-8.66298,42.45124,1,0,01/08/2010,31/12/2099,12,09/04/2026,EA1RBP
 EA1/PO-036,"Spain - North West",Pontevedra,"Facho de Hio",239,785,-8.84367,42.27251,-8.84367,42.27251,1,0,01/08/2010,31/12/2099,14,01/07/2026,EA1FTW
@@ -11398,7 +11398,7 @@ EA2/HU-239,"Spain - North",Huesca,"Tossal de Cornudella",1209,3965,0.64931,42.29
 EA2/HU-240,"Spain - North",Huesca,"San Andrés",1187,3894,-0.24677,42.3072,-0.24677,42.30720,4,3,01/07/2020,31/12/2099,1,22/03/2026,EA3CVY/P
 EA2/HU-241,"Spain - North",Huesca,"Santa Bárbara",1170,3839,0.23132,42.31893,0.23132,42.31893,4,3,01/07/2020,31/12/2099,1,10/09/2022,EA4BQG/P
 EA2/HU-242,"Spain - North",Huesca,"Punta Beleis",1168,3833,-0.87913,42.71077,-0.87913,42.71077,4,3,01/07/2020,31/12/2099,1,01/10/2021,EA7GV
-EA2/HU-243,"Spain - North",Huesca,"San Martín",1167,3830,0.27813,42.23798,0.27813,42.23798,4,3,01/07/2020,31/12/2099,0,,
+EA2/HU-243,"Spain - North",Huesca,"San Martín",1167,3830,0.27813,42.23798,0.27813,42.23798,4,3,01/07/2020,31/12/2099,1,01/07/2026,EA4BQG
 EA2/HU-244,"Spain - North",Huesca,"Cerro / Tozal de Calvera",1154,3786,0.47324,42.16917,0.47324,42.16917,4,3,01/07/2020,31/12/2099,0,,
 EA2/HU-245,"Spain - North",Huesca,"Punta Pacagüezo o Capezón",1128,3699,-0.60327,42.38655,-0.60327,42.38655,4,3,01/07/2020,31/12/2099,0,,
 EA2/HU-246,"Spain - North",Huesca,"Punta Calvor",1122,3681,-0.77067,42.48862,-0.77067,42.48862,4,3,01/07/2020,31/12/2099,2,27/07/2025,EA4DOS/P
@@ -12026,9 +12026,9 @@ EA3/GI-036,"Spain - Catalunya",Girona,"El Pení",606,1988,3.2440,42.2815,3.24400
 EA3/GI-037,"Spain - Catalunya",Girona,"Puig de les Cadiretes",513,1683,2.9284,41.7575,2.92840,41.75750,1,0,01/10/2010,31/12/2099,9,12/07/2021,EA2BD/P
 EA3/GI-038,"Spain - Catalunya",Girona,"Puig dels Bufadors",432,1417,3.2488,42.3011,3.24880,42.30110,1,0,01/10/2010,31/12/2099,5,17/08/2022,EA3IKB
 EA3/GI-039,"Spain - Catalunya",Girona,"Pic Calm Colomer",2869,9412,1.7300,42.4924,1.73000,42.49240,10,3,01/04/2017,31/12/2099,2,20/07/2024,EA3GNU/P
-EA3/GI-040,"Spain - Catalunya",Girona,"la Creueta",2066,6779,2.0024,42.3055,2.00240,42.30550,8,3,01/04/2017,31/12/2099,37,14/06/2026,EA3O/P
+EA3/GI-040,"Spain - Catalunya",Girona,"la Creueta",2066,6779,2.0024,42.3055,2.00240,42.30550,8,3,01/04/2017,31/12/2099,38,02/07/2026,EA3HP/P
 EA3/GI-041,"Spain - Catalunya",Girona,"Costa Pubilla",2055,6742,2.0808,42.2857,2.08080,42.28570,8,3,01/04/2017,31/12/2099,10,10/04/2026,EA3CVY/P
-EA3/GI-042,"Spain - Catalunya",Girona,"Cap del Ginebrar",1981,6497,1.9760,42.3282,1.97600,42.32820,6,3,01/04/2017,31/12/2099,28,14/06/2026,EA3O/P
+EA3/GI-042,"Spain - Catalunya",Girona,"Cap del Ginebrar",1981,6497,1.9760,42.3282,1.97600,42.32820,6,3,01/04/2017,31/12/2099,29,02/07/2026,EA3HP/P
 EA3/GI-043,"Spain - Catalunya",Girona,"Puig de Sant Amand",1850,6071,2.2071,42.2654,2.20710,42.26540,6,3,01/04/2017,31/12/2099,14,20/06/2026,EA3O/P
 EA3/GI-044,"Spain - Catalunya",Girona,"Santa Magdalena de Cambrils",1547,5075,2.3402,42.1690,2.34020,42.16900,4,3,01/04/2017,31/12/2099,11,15/03/2026,EA3ISL
 EA3/GI-045,"Spain - Catalunya",Girona,"Puig Cubell",1480,4854,2.3512,42.1376,2.35120,42.13760,4,0,01/04/2017,31/12/2099,7,03/05/2026,EA3CVY/P
@@ -12777,7 +12777,7 @@ EA4/MD-013,"Spain - Central",Madrid,"Najarra, La",2120,6955,-3.8281,40.8154,-3.8
 EA4/MD-014,"Spain - Central",Madrid,"Muela, La",2101,6893,-3.7731,41.0203,-3.77310,41.02030,10,3,01/10/2010,31/03/2013,2,25/08/2012,EA4WT/P
 EA4/MD-015,"Spain - Central",Madrid,"La Tornera",1864,6116,-3.4132,41.0186,-3.41320,41.01860,8,3,01/10/2010,31/12/2099,18,04/06/2026,EA4WT
 EA4/MD-016,"Spain - Central",Madrid,Mondalindo,1833,6013,-3.6958,40.8806,-3.69580,40.88060,8,3,01/10/2010,31/08/2018,4,18/09/2011,EA4TX/P
-EA4/MD-017,"Spain - Central",Madrid,Abantos,1757,5765,-4.1518,40.6179,-4.15180,40.61790,6,3,01/10/2010,31/12/2099,64,28/04/2026,EA4AWF
+EA4/MD-017,"Spain - Central",Madrid,Abantos,1757,5765,-4.1518,40.6179,-4.15180,40.61790,6,3,01/10/2010,31/12/2099,65,30/06/2026,EA4GUO
 EA4/MD-018,"Spain - Central",Madrid,"El Yelmo",1717,5633,-3.8706,40.7587,-3.87060,40.75870,6,3,01/10/2010,31/08/2018,1,09/12/2011,EA4GDV/P
 EA4/MD-019,"Spain - Central",Madrid,"Cancho Gordo",1562,5123,-3.6397,40.8752,-3.63970,40.87520,6,3,01/10/2010,31/12/2099,55,07/06/2026,EA4IUR
 EA4/MD-020,"Spain - Central",Madrid,"San Pedro",1418,4653,-3.7104,40.7293,-3.71040,40.72930,4,0,01/10/2010,31/12/2099,92,14/05/2026,EA4HIH
@@ -13418,7 +13418,7 @@ EA5/VL-095,"Spain - South East",Valencia,"Peñas de Guaita",406,1333,-0.3341,39.
 EA5/VL-096,"Spain - South East",Valencia,Carensia,379,1244,-0.6757,39.3691,-0.67570,39.36910,1,0,01/08/2017,31/12/2099,1,20/05/2024,EA4HIH
 EA5/VL-097,"Spain - South East",Valencia,"Muntanya de la Frontera",378,1240,-0.2826,39.7667,-0.28260,39.76670,1,0,01/08/2017,31/12/2099,0,,
 EA5/VL-098,"Spain - South East",Valencia,"Alt de Besori",360,1179,-0.5296,39.3029,-0.52960,39.30290,1,0,01/08/2017,31/12/2099,3,13/06/2026,EA5L
-EA5/VL-099,"Spain - South East",Valencia,"Santa Ana",351,1151,-0.5317,39.0311,-0.53170,39.03110,1,0,01/08/2017,31/12/2099,2,16/07/2022,EA5IYL
+EA5/VL-099,"Spain - South East",Valencia,"Santa Ana",351,1151,-0.5317,39.0311,-0.53170,39.03110,1,0,01/08/2017,31/12/2099,3,02/07/2026,EA5KDS
 EA5/VL-100,"Spain - South East",Valencia,"La Creu",346,1134,-0.2881,39.7307,-0.28810,39.73070,1,0,01/08/2017,31/12/2099,1,25/09/2019,EA5INS/P
 EA5/VL-101,"Spain - South East",Valencia,Rodana,343,1126,-0.6263,39.5429,-0.62630,39.54290,1,0,01/08/2017,31/12/2099,4,21/06/2025,EA5IYU
 EA5/VL-102,"Spain - South East",Valencia,"El Puig",308,1009,-0.4897,39.0036,-0.48970,39.00360,1,0,01/08/2017,31/12/2099,2,18/01/2026,EA5JVW/P
@@ -15554,7 +15554,7 @@ F/AM-150,France,"Alpes Méridionales","Tête de Sanguinière",2856,9370,6.7929,4
 F/AM-151,France,"Alpes Méridionales","La Gélinasse",2853,9360,6.8493,44.5744,6.84930,44.57440,10,3,01/04/2007,31/12/2099,0,,
 F/AM-152,France,"Alpes Méridionales","Pointe de Rasis",2844,9331,6.8219,44.6922,6.82190,44.69220,10,3,01/04/2007,31/12/2099,1,23/07/2023,F5UBH/P
 F/AM-153,France,"Alpes Méridionales","Sommet du Charra",2844,9331,6.7104,45.0208,6.71040,45.02080,10,3,01/04/2007,31/12/2099,3,07/08/2023,F5UBH/P
-F/AM-154,France,"Alpes Méridionales","Le Grand Cheval de Bois",2838,9311,6.6332,44.2921,6.63320,44.29210,10,3,01/04/2007,31/12/2099,4,15/10/2023,TM06FS
+F/AM-154,France,"Alpes Méridionales","Le Grand Cheval de Bois",2838,9311,6.6332,44.2921,6.63320,44.29210,10,3,01/04/2007,31/12/2099,5,02/07/2026,F4JYM/P
 F/AM-155,France,"Alpes Méridionales","Crête des Granges",2835,9301,6.6938,44.8362,6.69380,44.83620,10,3,01/04/2007,31/12/2099,3,24/06/2017,F4EGG/P
 F/AM-156,France,"Alpes Méridionales","Tête du Clotonnet",2835,9301,6.0944,44.8446,6.09440,44.84460,10,3,01/04/2007,31/12/2099,0,,
 F/AM-157,France,"Alpes Méridionales","Mont Bal",2830,9285,6.9257,44.3373,6.92570,44.33730,10,3,01/04/2007,01/07/2017,1,09/08/2012,F6HBI/P
@@ -17499,7 +17499,7 @@ F/PO-145,France,"Pyrénées Ouest","Pic Lorry",1889,6198,-0.4797,42.9871,-0.4797
 F/PO-146,France,"Pyrénées Ouest","Soum de Granquet",1881,6171,-0.2131,43.0251,-0.21310,43.02510,6,3,01/04/2007,31/12/2099,5,11/05/2024,F5ODQ/P
 F/PO-147,France,"Pyrénées Ouest","Cap Nestès",1887,6191,0.4471,42.9352,0.44710,42.93520,6,3,01/04/2007,31/12/2099,8,29/12/2025,F5HTR/P
 F/PO-148,France,"Pyrénées Ouest","Pic Lakhoura",1877,6158,-0.8374,42.9556,-0.83740,42.95560,6,3,01/04/2007,01/02/2017,3,02/08/2016,F5UKL/P
-F/PO-149,France,"Pyrénées Ouest","Soum de Grum",1870,6135,-0.3406,42.9853,-0.34060,42.98530,6,3,01/04/2007,31/12/2099,14,13/07/2025,EA3HIG
+F/PO-149,France,"Pyrénées Ouest","Soum de Grum",1870,6135,-0.3406,42.9853,-0.34060,42.98530,6,3,01/04/2007,31/12/2099,15,02/07/2026,EA2/F5UKL/P
 F/PO-150,France,"Pyrénées Ouest","Pic de Bazès",1804,5919,-0.2282,42.9962,-0.22820,42.99620,6,3,01/04/2007,31/12/2099,5,30/05/2025,F4LJA/P
 F/PO-151,France,"Pyrénées Ouest","Sommet de L'Ourlènotte",1806,5925,-0.5147,43.0529,-0.51470,43.05290,6,3,01/04/2007,01/02/2017,2,04/07/2016,F5UKL/P
 F/PO-152,France,"Pyrénées Ouest","Pic de l'Ourlène",1813,5948,-0.5235,43.0559,-0.52350,43.05590,6,3,01/04/2007,31/12/2099,2,17/06/2022,F5ODQ/P
@@ -18300,8 +18300,8 @@ FL/VL-107,"France - Low","Val de la Loire","Vieille Montagne",556,1824,3.8778,46
 FL/VL-108,"France - Low","Val de la Loire","Mont Aigu",527,1729,4.8353,47.2922,4.83530,47.29220,4,0,01/02/2017,31/07/2019,3,23/07/2019,F/OK2PDT/P
 FL/VL-109,"France - Low","Val de la Loire","Le Raseau",387,1270,4.2136,47.5400,4.21360,47.54000,2,0,01/02/2017,31/12/2099,2,24/07/2019,F/OK2PDT/P
 FL/VO-001,"France - Low",Vosges,"Le Grand Ballon de Guebwiller",1424,4672,7.0984,47.9009,7.09840,47.90090,10,3,01/04/2007,31/12/2099,236,01/07/2026,F/OE6CHD/P
-FL/VO-002,"France - Low",Vosges,"Le Hohneck",1363,4472,7.0163,48.0376,7.01630,48.03760,10,3,01/04/2007,31/12/2099,179,04/06/2026,F4VVG/P
-FL/VO-003,"France - Low",Vosges,"Gazon du Faing",1306,4285,7.0795,48.1138,7.07950,48.11380,10,3,01/04/2007,31/12/2099,122,14/06/2026,F4IUD/P
+FL/VO-002,"France - Low",Vosges,"Le Hohneck",1363,4472,7.0163,48.0376,7.01630,48.03760,10,3,01/04/2007,31/12/2099,180,02/07/2026,F/OE6CHD/P
+FL/VO-003,"France - Low",Vosges,"Gazon du Faing",1306,4285,7.0795,48.1138,7.07950,48.11380,10,3,01/04/2007,31/12/2099,123,02/07/2026,F/OE6CHD/P
 FL/VO-004,"France - Low",Vosges,"Le Gresson",1252,4108,6.9117,47.8462,6.91170,47.84620,10,3,01/04/2007,31/12/2099,67,27/06/2026,F/OK2PDT/P
 FL/VO-005,"France - Low",Vosges,"Ballon d’Alsace",1247,4091,6.8451,47.8223,6.84510,47.82230,10,3,01/04/2007,31/12/2099,135,27/06/2026,F/OK2PDT/P
 FL/VO-006,"France - Low",Vosges,"Tête des Neufs Bois",1229,4032,6.9096,47.8717,6.90960,47.87170,10,3,01/04/2007,31/12/2099,43,28/06/2026,F/OK2PDT/P
@@ -18575,7 +18575,7 @@ G/LD-007,England,"Lake District",Fairfield,873,2865,"NY 358117",,-2.99165,54.497
 G/LD-008,England,"Lake District","Blencathra - Hallsfell Top",868,2847,"NY 323277",,-3.04979,54.63995,8,3,02/03/2002,31/12/2099,303,24/05/2026,M0MZB/P
 G/LD-009,England,"Lake District",Grasmoor,852,2794,"NY 174203",,-3.27790,54.57164,8,3,02/03/2002,31/12/2099,149,13/06/2026,M1TJM/P
 G/LD-010,England,"Lake District","St Sunday Crag",841,2760,"NY 369133",,-2.97584,54.51194,8,3,02/03/2002,31/12/2099,229,28/05/2026,G1OXH/P
-G/LD-011,England,"Lake District","High Street",829,2718,"NY 441111",,-2.86388,54.49230,8,3,02/03/2002,31/12/2099,218,30/05/2026,G1OXH/P
+G/LD-011,England,"Lake District","High Street",829,2718,"NY 441111",,-2.86388,54.49230,8,3,02/03/2002,31/12/2099,219,02/07/2026,G5IOM/P
 G/LD-012,England,"Lake District","High Stile",807,2646,"NY 170148",,-3.28370,54.52184,8,3,02/03/2002,31/12/2099,104,13/06/2026,M1TJM/P
 G/LD-013,England,"Lake District","The Old Man of Coniston",802,2633,"SD 272978",,-3.12144,54.37066,8,3,02/03/2002,31/12/2099,311,24/06/2026,G7RNX/P
 G/LD-014,England,"Lake District","Kirk Fell",802,2631,"NY 194104",,-3.24412,54.48332,8,3,02/03/2002,31/12/2099,145,21/06/2026,M/OE6ADE/P
@@ -18613,7 +18613,7 @@ G/LD-045,England,"Lake District",Dent,351,1153,"NY 041128",,-3.48165,54.50232,1,
 G/LD-046,England,"Lake District","Lambrigg Fell",340,1114,"SD 586941",,-2.63702,54.34149,1,0,02/03/2002,31/12/2099,250,24/06/2026,M9OUD/P
 G/LD-047,England,"Lake District","Loughrigg Fell",335,1099,"NY 346051",,-3.00835,54.43745,1,0,02/03/2002,31/12/2099,179,05/06/2026,G5IOM
 G/LD-048,England,"Lake District","Top o' Selside",333,1094,"SD 309919",,-3.06347,54.31828,1,0,02/03/2002,31/12/2099,140,29/05/2026,G0EVV/P
-G/LD-049,England,"Lake District","Kirkby Moor",335,1099,"SD 259839",,-3.13726,54.24558,1,0,02/03/2002,31/12/2099,451,29/06/2026,M9OTE/P
+G/LD-049,England,"Lake District","Kirkby Moor",335,1099,"SD 259839",,-3.13726,54.24558,1,0,02/03/2002,31/12/2099,452,02/07/2026,M0KPW/P
 G/LD-050,England,"Lake District","Gummer's How",321,1053,"SD 390884",,-2.93791,54.28836,1,0,02/03/2002,31/12/2099,483,20/06/2026,M3VXY/P
 G/LD-051,England,"Lake District","Holme Fell",316,1036,"NY 315006",,-3.05653,54.39630,1,0,02/03/2002,31/12/2099,165,30/06/2026,M9OTE/P
 G/LD-052,England,"Lake District","Hutton Roof Crags",274,900,"SD 556775",,-2.68044,54.19142,1,0,02/03/2002,31/12/2099,330,01/07/2026,M1BUU/P
@@ -18655,7 +18655,7 @@ G/NP-028,England,"Northern Pennines","Rombalds Moor",403,1321,"SE 114452",,-1.82
 G/NP-029,England,"Northern Pennines","Sharp Haw",357,1170,"SD 959552",,-2.06333,53.99347,1,0,02/03/2002,31/12/2099,331,25/06/2026,G4TGJ/P
 G/NP-030,England,"Northern Pennines","Lovely Seat",675,2215,"SD 879950",,-2.18770,54.35040,4,3,06/03/2002,30/09/2010,97,23/07/2010,G1LAT/P
 G/NP-031,England,"Northern Pennines","Birks Fell",610,2003,"SD 918763",,-2.12594,54.18296,4,3,01/09/2007,31/12/2099,217,14/06/2026,G4TGJ/P
-G/NP-032,England,"Northern Pennines","Cracoe Fell",508,1666,"SD 993588",,-2.01200,54.02553,2,3,01/10/2008,31/12/2099,258,14/06/2026,M9OUD
+G/NP-032,England,"Northern Pennines","Cracoe Fell",508,1666,"SD 993588",,-2.01200,54.02553,2,3,01/10/2008,31/12/2099,259,02/07/2026,G4TGJ/P
 G/SB-001,England,"Scottish Borders","The Cheviot",816,2677,"NT 907205",,-2.14739,55.47850,8,3,02/03/2002,31/12/2099,147,25/05/2026,M1TJM/P
 G/SB-002,England,"Scottish Borders","Hedgehope Hill",714,2343,"NT 943197",,-2.09170,55.47110,6,3,02/03/2002,06/03/2002,0,,
 G/SB-003,England,"Scottish Borders","Cushat Law",616,2021,"NT 928137",,-2.11530,55.41720,4,3,02/03/2002,06/03/2002,0,,
@@ -18973,7 +18973,7 @@ GM/ES-034,Scotland,"Eastern Scotland","Mona Gowan",749,2457,"NJ 335058",,-3.0988
 GM/ES-035,Scotland,"Eastern Scotland","Mount Blair",744,2441,"NO 167629",,-3.36310,56.75087,4,3,01/07/2002,31/12/2099,41,06/03/2026,MS0TA/P
 GM/ES-036,Scotland,"Eastern Scotland","Geallaig Hill",743,2438,"NO 297981",,-3.15951,57.06928,4,3,01/07/2002,31/12/2099,38,06/03/2026,GM7STP/P
 GM/ES-037,Scotland,"Eastern Scotland","Badandun Hill",740,2428,"NO 207678",,-3.29917,56.79569,4,3,01/07/2002,31/12/2099,23,02/12/2024,GM5ALX/P
-GM/ES-038,Scotland,"Eastern Scotland","Creagan a'Chaise",722,2369,"NJ 104241",,-3.48823,57.29911,4,3,01/07/2002,31/12/2099,15,26/06/2025,GM5ALX/P
+GM/ES-038,Scotland,"Eastern Scotland","Creagan a'Chaise",722,2369,"NJ 104241",,-3.48823,57.29911,4,3,01/07/2002,31/12/2099,16,02/07/2026,MM0NJH/P
 GM/ES-039,Scotland,"Eastern Scotland","The Buck",721,2365,"NJ 412233",,-2.97705,57.29734,4,3,01/07/2002,31/12/2099,30,10/05/2026,MM3ZCB/P
 GM/ES-040,Scotland,"Eastern Scotland","Cnap Chaochan Aitinn",715,2346,"NJ 145099",,-3.41440,57.17253,4,3,01/07/2002,31/12/2099,7,04/12/2024,GM5ALX/P
 GM/ES-041,Scotland,"Eastern Scotland","Carn a'Ghille Chearr",710,2329,"NJ 139298",,-3.43144,57.35104,4,3,01/07/2002,31/12/2099,14,26/06/2026,MM0NJH/P
@@ -19585,7 +19585,7 @@ GM/SS-180,Scotland,"Southern Scotland","Creachan Dubh",470,1542,"NS 015910",,-5.
 GM/SS-181,Scotland,"Southern Scotland","Fell of Fleet",470,1542,"NX 566706",,-4.24360,55.01007,1,0,01/07/2002,31/12/2099,8,06/03/2022,GM4OBK/P
 GM/SS-182,Scotland,"Southern Scotland",Spartleton,468,1535,"NT 653655",,-2.55593,55.88182,1,0,01/07/2002,31/12/2099,50,30/06/2026,MM0VPM/P
 GM/SS-183,Scotland,"Southern Scotland","Cruach Lusach",467,1531,"NR 786832",,-5.55133,55.99065,1,0,01/07/2002,31/12/2099,3,24/07/2025,GM4COX/P
-GM/SS-184,Scotland,"Southern Scotland","Middlefield Law",466,1529,"NS 681307",,-4.09238,55.55238,1,0,01/07/2002,31/12/2099,23,07/07/2024,GM4JIB/P
+GM/SS-184,Scotland,"Southern Scotland","Middlefield Law",466,1529,"NS 681307",,-4.09238,55.55238,1,0,01/07/2002,31/12/2099,24,02/07/2026,GM4KNU/P
 GM/SS-185,Scotland,"Southern Scotland","Beinn Lagan",465,1526,"NS 119996",,-5.02848,56.15244,1,0,01/07/2002,31/12/2099,4,28/06/2017,GM7PKT/P
 GM/SS-186,Scotland,"Southern Scotland",Benbeoch,463,1519,"NS 495082",,-4.37415,55.34560,1,0,01/07/2002,31/12/2099,12,09/05/2026,MM6BWA/P
 GM/SS-187,Scotland,"Southern Scotland","Bishop Hill",461,1512,"NO 185043",,-3.31528,56.22494,1,0,01/07/2002,31/12/2099,36,30/06/2025,MM0EFI/P
@@ -20605,7 +20605,7 @@ HB/BE-106,Switzerland,Bern,"Hindere Spitz",2079,6821,7.3568,46.5051,7.35680,46.5
 HB/BE-107,Switzerland,Bern,Augstmatthorn,2136,7008,7.9286,46.7423,7.92860,46.74230,8,3,01/08/2006,31/12/2099,49,30/05/2026,HB3YIY/P
 HB/BE-108,Switzerland,Bern,Farnli-Esel,1383,4537,7.8789,47.0043,7.87890,47.00430,2,0,01/08/2006,31/12/2099,78,01/05/2026,HB9CYX/P
 HB/BE-109,Switzerland,Bern,Blasenfluh,1118,3668,7.6961,46.9320,7.69610,46.93200,2,0,01/08/2006,31/12/2099,147,13/06/2026,HB9IAB/P
-HB/BE-110,Switzerland,Bern,Bantiger,947,3107,7.5281,46.9778,7.52810,46.97780,1,0,01/08/2006,31/12/2099,259,28/06/2026,HB9/EI6FR/P
+HB/BE-110,Switzerland,Bern,Bantiger,947,3107,7.5281,46.9778,7.52810,46.97780,1,0,01/08/2006,31/12/2099,260,01/07/2026,HB9DGV/P
 HB/BE-111,Switzerland,Bern,Gurten,858,2815,7.4436,46.9174,7.44360,46.91740,1,0,01/08/2006,31/12/2099,175,06/06/2026,HB9GUV
 HB/BE-112,Switzerland,Bern,Jäissberg,611,2005,7.2677,47.1068,7.26770,47.10680,1,0,01/08/2006,31/12/2099,99,24/04/2026,HB9ISN/P
 HB/BE-113,Switzerland,Bern,Jolimont,603,1978,7.0613,47.0252,7.06130,47.02520,1,0,01/08/2006,31/12/2099,97,22/03/2026,HB9HXX
@@ -20617,7 +20617,7 @@ HB/BE-118,Switzerland,Bern,Niderhore,2078,6818,7.4299,46.5920,7.42990,46.59200,8
 HB/BE-119,Switzerland,Bern,Bütschelegg,1056,3465,7.4560,46.8428,7.45600,46.84280,2,0,01/12/2007,31/12/2099,240,01/06/2026,HB9HCS/P
 HB/BE-120,Switzerland,Bern,Bürgle,2165,7103,7.4324,46.7030,7.43240,46.70300,8,3,01/11/2008,31/12/2099,90,01/06/2026,HB9HWI/P
 HB/BE-121,Switzerland,Bern,Hundsrügg,2047,6716,7.3053,46.5568,7.30530,46.55680,8,3,01/11/2008,31/12/2099,90,25/02/2026,HB9CYX/P
-HB/BE-122,Switzerland,Bern,Bäderhore,2009,6591,7.3274,46.6133,7.32740,46.61330,8,3,01/11/2008,31/12/2099,101,24/05/2026,HB9HBV/P
+HB/BE-122,Switzerland,Bern,Bäderhore,2009,6591,7.3274,46.6133,7.32740,46.61330,8,3,01/11/2008,31/12/2099,102,02/07/2026,HB9CBR/P
 HB/BE-123,Switzerland,Bern,Huppe,821,2694,7.3295,47.0115,7.32950,47.01150,1,0,01/11/2008,31/12/2099,142,20/06/2026,HB9EIV
 HB/BE-124,Switzerland,Bern,"Nass Strahlegg",3485,11434,8.1329,46.5532,8.13290,46.55320,10,3,01/06/2010,31/12/2099,0,,
 HB/BE-125,Switzerland,Bern,"Mittlere Loner",3001,9846,7.6094,46.4695,7.60940,46.46950,10,3,01/06/2010,31/12/2099,0,,
@@ -20966,7 +20966,7 @@ HB/GR-173,Switzerland,Graubünden,"Piz Surpare",3078,10098,9.5953,46.4652,9.5953
 HB/GR-174,Switzerland,Graubünden,Chüealphora,3077,10095,9.9053,46.6853,9.90530,46.68530,10,3,01/12/2007,31/12/2099,3,04/08/2022,HB9GIN/P
 HB/GR-175,Switzerland,Graubünden,"Piz Posta Biala",3075,10089,8.9337,46.7792,8.93370,46.77920,10,3,01/12/2007,31/12/2099,1,19/08/2023,HB9LCY/P
 HB/GR-176,Switzerland,Graubünden,"Piz Radönt",3064,10052,9.9577,46.7225,9.95770,46.72250,10,3,01/12/2007,31/12/2099,1,08/07/2010,HB9HAT/P
-HB/GR-177,Switzerland,Graubünden,"Hoch Dukan/​Piz Ducan",3063,10049,9.8514,46.6895,9.85140,46.68950,10,3,01/12/2007,31/12/2099,0,,
+HB/GR-177,Switzerland,Graubünden,"Hoch Dukan/​Piz Ducan",3063,10049,9.8514,46.6895,9.85140,46.68950,10,3,01/12/2007,31/12/2099,2,02/07/2026,HB9DQM/P
 HB/GR-178,Switzerland,Graubünden,Bruschghorn,3055,10023,9.3065,46.6311,9.30650,46.63110,10,3,01/12/2007,31/12/2099,18,20/09/2025,HB9PIM
 HB/GR-179,Switzerland,Graubünden,"Piz Forun",3052,10013,9.8649,46.6553,9.86490,46.65530,10,3,01/12/2007,31/12/2099,2,24/08/2022,HB9PIM
 HB/GR-180,Switzerland,Graubünden,Lorenzhorn,3048,10000,9.1279,46.5267,9.12790,46.52670,10,3,01/12/2007,31/12/2099,3,07/09/2025,HB9GIN
@@ -21081,9 +21081,9 @@ HB/GR-288,Switzerland,Graubünden,"Hinder Egg",2396,7861,9.7118,46.8727,9.71180,
 HB/GR-289,Switzerland,Graubünden,Giraspitz,2393,7851,9.7433,47.0264,9.74330,47.02640,8,3,01/12/2007,31/12/2099,6,27/09/2021,HB9CBR/P
 HB/GR-290,Switzerland,Graubünden,"Piz de Campell",2376,7795,9.262,46.332,9.26200,46.33200,8,3,01/12/2007,31/12/2099,2,11/11/2022,HB3YNL/P
 HB/GR-291,Switzerland,Graubünden,"Fil da Rueun",2350,7710,9.1406,46.8257,9.14060,46.82570,8,3,01/12/2007,31/12/2099,13,04/12/2023,HB9CEV/P
-HB/GR-292,Switzerland,Graubünden,Calmut,2310,7579,8.6843,46.6591,8.68430,46.65910,8,3,01/12/2007,31/12/2099,132,22/02/2026,HB9BHU
+HB/GR-292,Switzerland,Graubünden,Calmut,2310,7579,8.6843,46.6591,8.68430,46.65910,8,3,01/12/2007,31/12/2099,133,28/06/2026,HB9HXG/P
 HB/GR-293,Switzerland,Graubünden,"Scima di Laghit",2308,7572,9.2518,46.2969,9.25180,46.29690,8,3,01/12/2007,31/12/2099,2,29/09/2024,HB9DQM/P
-HB/GR-294,Switzerland,Graubünden,Chrüz,2195,7201,9.7749,46.9549,9.77490,46.95490,8,3,01/12/2007,31/12/2099,57,07/06/2026,HB9HXJ/P
+HB/GR-294,Switzerland,Graubünden,Chrüz,2195,7201,9.7749,46.9549,9.77490,46.95490,8,3,01/12/2007,31/12/2099,58,20/06/2026,HB9HXG/P
 HB/GR-295,Switzerland,Graubünden,Muttans,1996,6549,9.4024,46.5755,9.40240,46.57550,6,3,01/12/2007,31/12/2099,25,18/07/2025,HB9CKV/P
 HB/GR-296,Switzerland,Graubünden,"Piz Timun/ Pizzo d'Emet",3209,10528,9.4094,46.4669,9.40940,46.46690,10,3,01/06/2010,31/01/2012,0,,
 HB/GR-297,Switzerland,Graubünden,Signalhorn,3207,10522,10.0969,46.8488,10.09690,46.84880,10,3,01/06/2010,31/12/2099,1,19/03/2022,HB9/DK3IT/P
@@ -21231,7 +21231,7 @@ HB/NW-007,Switzerland,Nidwalden,"Hoh Brisen",2413,7917,8.4656,46.8975,8.46560,46
 HB/NW-008,Switzerland,Nidwalden,Chaiserstuel,2400,7874,8.4679,46.8772,8.46790,46.87720,8,3,01/08/2005,31/12/2099,51,19/06/2025,HB9CYX/P
 HB/NW-009,Switzerland,Nidwalden,Nünalphorn,2385,7825,8.3255,46.8239,8.32550,46.82390,8,3,01/08/2005,31/12/2099,10,18/10/2025,HB9CEV/P
 HB/NW-010,Switzerland,Nidwalden,"Widderfeld Stock",2351,7713,8.3325,46.8336,8.33250,46.83360,8,3,01/08/2005,31/05/2015,4,26/09/2014,HB9AFH/P
-HB/NW-011,Switzerland,Nidwalden,Tomlishorn,2128,6982,8.2412,46.9739,8.24120,46.97390,8,3,01/08/2005,31/12/2099,137,30/06/2026,HB9EGZ/P
+HB/NW-011,Switzerland,Nidwalden,Tomlishorn,2128,6982,8.2412,46.9739,8.24120,46.97390,8,3,01/08/2005,31/12/2099,139,30/06/2026,HB9DIZ/P
 HB/NW-012,Switzerland,Nidwalden,Oberbauenstock,2117,6946,8.5443,46.9279,8.54430,46.92790,8,3,01/08/2005,31/12/2099,26,22/05/2026,HB9FRP/P
 HB/NW-013,Switzerland,Nidwalden,Schluchberg,2106,6909,8.3337,46.8668,8.33370,46.86680,8,3,01/08/2005,31/12/2099,20,24/05/2026,HB9HDC/P
 HB/NW-014,Switzerland,Nidwalden,"Niderbauen Chulm",1923,6309,8.5570,46.9477,8.55700,46.94770,6,3,01/08/2005,31/12/2099,109,30/05/2026,HB9GIV/P
@@ -21252,7 +21252,7 @@ HB/OW-005,Switzerland,Obwalden,Ruchstock,2812,9226,8.4731,46.8544,8.47310,46.854
 HB/OW-006,Switzerland,Obwalden,Barglen/Schiben,2669,8757,8.3320,46.7966,8.33200,46.79660,10,3,01/08/2005,31/12/2099,6,31/07/2023,HB9DQM/P
 HB/OW-007,Switzerland,Obwalden,Glogghüs,2534,8314,8.2626,46.7607,8.26260,46.76070,10,3,01/08/2005,31/12/2099,22,03/10/2025,HB9BQU/P
 HB/OW-008,Switzerland,Obwalden,"Gross Gemsispil",2518,8261,8.4631,46.8356,8.46310,46.83560,10,3,01/08/2005,31/05/2010,0,,
-HB/OW-009,Switzerland,Obwalden,Hochstollen,2480,8136,8.2385,46.7734,8.23850,46.77340,8,3,01/08/2005,31/12/2099,54,26/08/2025,HB9TWM/P
+HB/OW-009,Switzerland,Obwalden,Hochstollen,2480,8136,8.2385,46.7734,8.23850,46.77340,8,3,01/08/2005,31/12/2099,55,26/06/2026,HB9DOJ/P
 HB/OW-010,Switzerland,Obwalden,"Brienzer Rothorn",2348,7703,8.0469,46.7871,8.04690,46.78710,8,3,01/08/2005,31/12/2099,157,04/06/2026,HB9HCI
 HB/OW-011,Switzerland,Obwalden,Heitlistock,2146,7041,8.2507,46.8109,8.25070,46.81090,8,3,01/08/2005,31/12/2099,30,29/05/2025,HB9PIM
 HB/OW-012,Switzerland,Obwalden,Chingstuel,2120,6955,8.2080,46.7695,8.20800,46.76950,8,3,01/08/2005,31/12/2099,37,01/05/2026,HB9PIM
@@ -21288,7 +21288,7 @@ HB/SG-014,Switzerland,"St. Gallen",Gamsberg,2385,7824,9.3739,47.1352,9.37390,47.
 HB/SG-015,Switzerland,"St. Gallen",Guli,2355,7726,9.2949,47.0128,9.29490,47.01280,8,3,01/08/2005,31/12/2099,23,06/06/2023,HB9CEV/P
 HB/SG-016,Switzerland,"St. Gallen",Alvier,2342,7683,9.4148,47.1098,9.41480,47.10980,8,3,01/08/2005,31/12/2099,61,07/06/2026,HB9GFQ
 HB/SG-017,Switzerland,"St. Gallen",Hinderrugg,2306,7566,9.3052,47.1537,9.30520,47.15370,8,3,01/08/2005,31/12/2099,177,26/06/2026,HB9FHX/P
-HB/SG-018,Switzerland,"St. Gallen",Brisi,2278,7473,9.2772,47.1531,9.27720,47.15310,8,3,01/08/2005,31/12/2099,33,27/03/2025,HB9GFQ
+HB/SG-018,Switzerland,"St. Gallen",Brisi,2278,7473,9.2772,47.1531,9.27720,47.15310,8,3,01/08/2005,31/12/2099,34,02/07/2026,HB9GFQ
 HB/SG-019,Switzerland,"St. Gallen",Sichelchamm,2268,7439,9.3621,47.1337,9.36210,47.13370,8,3,01/08/2005,31/12/2099,8,16/06/2026,HB9GFQ
 HB/SG-020,Switzerland,"St. Gallen",Frümsel,2266,7432,9.2659,47.1523,9.26590,47.15230,8,3,01/08/2005,31/12/2099,25,21/11/2025,HB9GFQ
 HB/SG-021,Switzerland,"St. Gallen",Chrummenstein,2260,7414,9.4055,47.1158,9.40550,47.11580,8,3,01/08/2005,31/12/2099,15,04/08/2025,HB9GFQ
@@ -21389,7 +21389,7 @@ HB/SZ-024,Switzerland,Schwyz,"Gross Aubrig",1695,5561,8.8819,47.1114,8.88190,47.
 HB/SZ-025,Switzerland,Schwyz,Furggelenstock,1656,5433,8.7329,47.0385,8.73290,47.03850,4,3,01/08/2005,31/12/2099,181,01/05/2026,HB9CRY/P
 HB/SZ-026,Switzerland,Schwyz,"Chli Aubrig",1642,5387,8.8622,47.1075,8.86220,47.10750,4,3,01/08/2005,31/12/2099,146,21/05/2026,HB9CEV/P
 HB/SZ-027,Switzerland,Schwyz,Stock,1602,5256,8.8317,47.0550,8.83170,47.05500,4,3,01/08/2005,31/12/2099,85,27/04/2026,HB9LEK/P
-HB/SZ-028,Switzerland,Schwyz,Hochstuckli,1566,5138,8.6702,47.0582,8.67020,47.05820,4,3,01/08/2005,31/12/2099,133,08/06/2026,HB9EVF/P
+HB/SZ-028,Switzerland,Schwyz,Hochstuckli,1566,5138,8.6702,47.0582,8.67020,47.05820,4,3,01/08/2005,31/12/2099,134,02/07/2026,HB9HXG/P
 HB/SZ-029,Switzerland,Schwyz,Brüschtockbügel,1489,4885,8.9381,47.1083,8.93810,47.10830,2,0,01/08/2005,31/05/2010,1,28/11/2006,HB9BAB/P
 HB/SZ-030,Switzerland,Schwyz,Morgartenberg,1243,4078,8.6556,47.0999,8.65560,47.09990,2,0,01/08/2005,31/12/2099,112,22/05/2026,HB9JAY/P
 HB/SZ-031,Switzerland,Schwyz,Etzel,1098,3602,8.7678,47.1775,8.76780,47.17750,2,0,01/08/2005,31/05/2015,35,16/03/2015,HB9DPR/P
@@ -21406,7 +21406,7 @@ HB/TG-001,Switzerland,Thurgau,Grat,996,3268,8.9664,47.3856,8.96640,47.38560,1,0,
 HB/TG-002,Switzerland,Thurgau,Imebärg,707,2320,8.9760,47.5316,8.97600,47.53160,1,0,01/08/2005,31/12/2099,157,09/04/2026,HB9ELZ/P
 HB/TG-003,Switzerland,Thurgau,Ottebärg,683,2241,9.1374,47.5824,9.13740,47.58240,1,0,01/04/2007,30/09/2019,60,02/09/2019,HB9EVF/P
 HB/TG-004,Switzerland,Thurgau,Burstel,820,2690,8.9064,47.4651,8.90640,47.46510,1,0,01/11/2008,31/12/2099,125,24/05/2026,HB9VQS/P
-HB/TG-005,Switzerland,Thurgau,Hackenberg,745,2444,8.9535,47.4431,8.95350,47.44310,1,0,01/11/2008,31/12/2099,116,21/03/2026,HB9/LZ1EEA/P
+HB/TG-005,Switzerland,Thurgau,Hackenberg,745,2444,8.9535,47.4431,8.95350,47.44310,1,0,01/11/2008,31/12/2099,117,02/07/2026,HB9BHW/P
 HB/TG-006,Switzerland,Thurgau,Hensel,731,2398,8.9415,47.4726,8.94150,47.47260,1,0,01/11/2008,31/12/2099,121,29/04/2026,HB9CEV/P
 HB/TG-007,Switzerland,Thurgau,"Punkt 775 bei Obere Heid",775,2543,9.0843,47.4968,9.08430,47.49680,1,0,01/02/2012,31/12/2099,137,05/04/2026,HB9EIZ/P
 HB/TG-008,Switzerland,Thurgau,Rodebärg,589,1932,8.7774,47.6712,8.77740,47.67120,1,0,01/02/2012,31/12/2099,86,26/06/2026,HB9CZF/P
@@ -21633,7 +21633,7 @@ HB/UR-055,Switzerland,Uri,"Schwarz Stöckli",2568,8425,8.7328,46.8179,8.73280,46
 HB/UR-056,Switzerland,Uri,"Hoch Fulen",2506,8222,8.7066,46.8307,8.70660,46.83070,10,3,01/08/2005,31/12/2099,33,20/06/2026,HB9CYX/P
 HB/UR-057,Switzerland,Uri,Jakobiger,2505,8219,8.6125,46.7930,8.61250,46.79300,10,3,01/08/2005,31/12/2099,4,08/11/2024,HB9CEV/P
 HB/UR-058,Switzerland,Uri,Glatten,2505,8219,8.8593,46.8813,8.85930,46.88130,10,3,01/08/2005,31/12/2099,35,05/07/2025,HB9HDC/P
-HB/UR-059,Switzerland,Uri,Blinzi,2473,8114,8.7302,46.8423,8.73020,46.84230,8,3,01/08/2005,31/12/2099,6,24/06/2023,HB9DQM/P
+HB/UR-059,Switzerland,Uri,Blinzi,2473,8114,8.7302,46.8423,8.73020,46.84230,8,3,01/08/2005,31/12/2099,8,02/07/2026,HB9BQU/P
 HB/UR-060,Switzerland,Uri,Bälmeten,2415,7923,8.6805,46.8310,8.68050,46.83100,8,3,01/08/2005,31/12/2099,14,02/10/2025,HB9CEV/P
 HB/UR-061,Switzerland,Uri,Witenstock,2391,7844,8.6012,46.7511,8.60120,46.75110,8,3,01/08/2005,31/12/2099,6,25/09/2024,HB9DQM/P
 HB/UR-062,Switzerland,Uri,Burg,2286,7500,8.7139,46.8450,8.71390,46.84500,8,3,01/08/2005,31/05/2015,3,03/10/2014,HB9AFH/P
@@ -21998,7 +21998,7 @@ HB0/LI-005,Liechtenstein,Liechtenstein,Ochsenkopf,2286,7500,9.6247,47.1147,9.624
 HB0/LI-006,Liechtenstein,Liechtenstein,Rappastein,2222,7290,9.5656,47.0769,9.56560,47.07690,10,3,01/05/2008,30/11/2016,8,07/09/2014,HB0/SM0GNS/P
 HB0/LI-007,Liechtenstein,Liechtenstein,Galinakopf,2198,7211,9.6206,47.1517,9.62060,47.15170,8,3,01/05/2008,31/12/2099,27,18/08/2025,HB0/HB9BCK/P
 HB0/LI-008,Liechtenstein,Liechtenstein,Kuegrat,2123,6965,9.5608,47.1664,9.56080,47.16640,8,3,01/05/2008,31/12/2099,46,19/07/2025,HB0/SP9WLG/P
-HB0/LI-009,Liechtenstein,Liechtenstein,Schoenberg,2104,6906,9.593,47.1303,9.59300,47.13030,8,3,01/05/2008,31/12/2099,64,10/03/2026,HB0/DF7TR/P
+HB0/LI-009,Liechtenstein,Liechtenstein,Schoenberg,2104,6906,9.593,47.1303,9.59300,47.13030,8,3,01/05/2008,31/12/2099,65,02/07/2026,HB0/HB9BCK/P
 HB0/LI-010,Liechtenstein,Liechtenstein,Nospitz,2091,6860,9.5983,47.0933,9.59830,47.09330,8,3,01/05/2008,30/11/2016,17,11/09/2016,HB0/HB9DQM/P
 HB0/LI-011,Liechtenstein,Liechtenstein,Helwangspitz,2000,6562,9.5619,47.1486,9.56190,47.14860,8,3,01/05/2008,31/12/2099,114,27/05/2026,HB0/HB9CEV/P
 HB0/LI-012,Liechtenstein,Liechtenstein,Schellenberg,698,2290,9.566,47.2404,9.56600,47.24040,1,3,01/05/2016,31/12/2099,131,27/06/2026,HB0/DJ4MZ
@@ -25860,7 +25860,7 @@ I/AA-082,Italy,"Alto Adige","Croda della Cintola / Aschererspitz",2858,9377,11.1
 I/AA-083,Italy,"Alto Adige","Cima Piccola di Lavaredo / Kleine Zinne",2857,9374,12.3065,46.6192,12.30650,46.61920,10,3,01/10/2017,31/12/2099,1,13/09/2022,I/DK3IT/P
 I/AA-084,Italy,"Alto Adige","Cima Felbes / Felbe",2849,9347,11.6302,46.9462,11.63020,46.94620,10,3,01/10/2017,31/12/2099,1,07/10/2023,IN3ADF/P
 I/AA-085,Italy,"Alto Adige","Cima Bulla Sud / Südlicher Bullkopf",2848,9344,12.2609,46.6632,12.26090,46.66320,10,3,01/10/2017,31/12/2099,0,,
-I/AA-086,Italy,"Alto Adige","Monte Tavolino / Sefiarspitze",2848,9344,11.1048,46.7724,11.10480,46.77240,10,3,01/10/2017,31/12/2099,10,02/07/2025,IW3AGO/P
+I/AA-086,Italy,"Alto Adige","Monte Tavolino / Sefiarspitze",2848,9344,11.1048,46.7724,11.10480,46.77240,10,3,01/10/2017,31/12/2099,11,02/07/2026,IW3AGO/P
 I/AA-087,Italy,"Alto Adige","Cimòn del Latemar / Diamandiditurm",2842,9324,11.5753,46.3806,11.57530,46.38060,10,3,01/10/2017,31/12/2099,2,31/08/2024,IN3EHQ/P
 I/AA-088,Italy,"Alto Adige","Monte Grigio / Graunock",2827,9275,11.7890,46.8865,11.78900,46.88650,10,3,01/10/2017,31/12/2099,1,03/07/2021,IN3ADF/P
 I/AA-089,Italy,"Alto Adige","La Bianca / Ratschinger Weißen",2822,9259,11.2106,46.8755,11.21060,46.87550,10,3,01/10/2017,31/12/2099,6,14/10/2023,IN3ADF/P
@@ -26984,7 +26984,7 @@ I/FV-166,Italy,"Friuli Venezia Giulia","Monte Dobis",1034,3392,12.9831,46.4181,1
 I/FV-167,Italy,"Friuli Venezia Giulia","Monte Iauar",1005,3297,13.3800,46.1878,13.38000,46.18780,2,0,01/10/2017,31/12/2099,3,10/04/2025,IV3NGF/P
 I/FV-168,Italy,"Friuli Venezia Giulia","Monte San Martino",987,3238,13.5865,46.1716,13.58650,46.17160,2,0,01/10/2017,31/12/2099,7,11/06/2026,I/DL5AZZ/P
 I/FV-169,Italy,"Friuli Venezia Giulia","Monte Cum / Hum",912,2992,13.6312,46.1496,13.63120,46.14960,2,0,01/10/2017,31/12/2099,3,30/03/2025,IV3/9A2NB
-I/FV-170,Italy,"Friuli Venezia Giulia","Monti la Bernadia – Quota 878",878,2881,13.2555,46.2386,13.25550,46.23860,2,0,01/10/2017,31/12/2099,6,07/07/2025,OE6MRX
+I/FV-170,Italy,"Friuli Venezia Giulia","Monti la Bernadia – Quota 878",878,2881,13.2555,46.2386,13.25550,46.23860,2,0,01/10/2017,31/12/2099,7,02/07/2026,IV3HEH
 I/FV-171,Italy,"Friuli Venezia Giulia","Monte Palis – Quota 858",858,2815,13.1631,46.4097,13.16310,46.40970,2,0,01/10/2017,31/12/2099,2,03/01/2026,IV3HEH
 I/FV-172,Italy,"Friuli Venezia Giulia","Jôf di Muec / Zòuf di Muéz",845,2772,13.2138,46.4156,13.21380,46.41560,2,0,01/10/2017,31/12/2099,3,01/01/2026,IV3HEH
 I/FV-173,Italy,"Friuli Venezia Giulia","Monte Cladis",843,2766,13.3176,46.2384,13.31760,46.23840,2,0,01/10/2017,31/12/2099,1,13/02/2021,IV3NGF/P
@@ -28199,7 +28199,7 @@ I/PM-203,Italy,Piemonte,Muntacala,1475,4839,7.4872,44.2734,7.48720,44.27340,4,3,
 I/PM-204,Italy,Piemonte,"Monte Mazzocone",1424,4672,8.3508,45.8867,8.35080,45.88670,4,3,01/10/2017,31/12/2099,22,17/05/2026,IK2LEY/P
 I/PM-205,Italy,Piemonte,"Croce Praboccone",1422,4665,7.3117,44.4272,7.31170,44.42720,4,3,01/10/2017,31/12/2099,8,31/03/2026,I1WKN
 I/PM-206,Italy,Piemonte,"Monte Morissolino",1410,4626,8.6284,46.0168,8.62840,46.01680,4,3,01/10/2017,31/12/2099,30,25/02/2026,IK2LEY/P
-I/PM-207,Italy,Piemonte,"Monte Novesso",1409,4623,8.3251,45.8453,8.32510,45.84530,4,3,01/10/2017,31/12/2099,13,09/05/2026,IZ1UMJ
+I/PM-207,Italy,Piemonte,"Monte Novesso",1409,4623,8.3251,45.8453,8.32510,45.84530,4,3,01/10/2017,31/12/2099,14,02/07/2026,IK2LEY/P
 I/PM-208,Italy,Piemonte,"Monte Spinarda",1357,4452,8.0686,44.2272,8.06860,44.22720,4,3,01/10/2017,31/12/2099,9,22/02/2026,I1WKN
 I/PM-209,Italy,Piemonte,"Cima di Vaso",1342,4403,8.2284,45.8388,8.22840,45.83880,4,3,01/10/2017,31/12/2099,5,23/02/2025,I1WKN
 I/PM-210,Italy,Piemonte,"Monte Pian Bello",1325,4347,8.6481,46.0454,8.64810,46.04540,4,3,01/10/2017,31/12/2099,17,26/03/2026,IK2LEY/P
@@ -29022,7 +29022,7 @@ I/TN-312,Italy,Trentino,"Monte Vignola",1607,5271,10.9133,45.7689,10.91330,45.76
 I/TN-313,Italy,Trentino,"Monte Cauriol",2494,8180,11.6317,46.2153,11.63170,46.21530,8,3,15/03/2011,30/09/2017,3,26/09/2016,IN3/IT9PWM/P
 I/TN-314,Italy,Trentino,"Monte Viòz",3645,11959,10.6330,46.4015,10.63300,46.40150,10,3,01/07/2011,31/12/2099,4,19/07/2025,IN3EHQ/P
 I/TN-315,Italy,Trentino,"Cima Bocche",2745,9006,11.7528,46.3542,11.75280,46.35420,10,3,01/07/2011,31/12/2099,8,14/09/2025,DJ2FR
-I/TN-316,Italy,Trentino,"Corno Nero / Schwarzhorn",2439,8002,11.4544,46.3347,11.45440,46.33470,8,3,01/07/2011,31/12/2099,29,29/06/2026,IN3HKZ
+I/TN-316,Italy,Trentino,"Corno Nero / Schwarzhorn",2439,8002,11.4544,46.3347,11.45440,46.33470,8,3,01/07/2011,31/12/2099,30,02/07/2026,IN3EHQ/P
 I/TN-317,Italy,Trentino,"Cima Ombretta",2983,9787,11.8467,46.4242,11.84670,46.42420,10,3,01/07/2011,30/09/2017,0,,
 I/TN-318,Italy,Trentino,"Cima Presanella",3558,11673,10.6639,46.2200,10.66390,46.22000,10,3,01/07/2011,31/12/2099,0,,
 I/TN-319,Italy,Trentino,"Monte Penegal",1737,5699,11.2168,46.4386,11.21680,46.43860,6,3,01/07/2011,31/12/2099,90,21/06/2026,I/DG4SFF/P
@@ -31927,7 +31927,7 @@ JA/IK-030,"Japan - Honshu",Ishikawa,Kekachiyama,343,1125,136.8911,37.3620,136.89
 JA/IK-031,"Japan - Honshu",Ishikawa,Sabiyayama,342,1122,136.7745,37.3254,136.77451,37.32540,1,0,01/12/2016,31/12/2099,2,03/05/2023,JF2LRR
 JA/IK-032,"Japan - Honshu",Ishikawa,Bijyougaokakyukeijyo,224,735,136.851202,37.006126,136.85120,37.00613,1,0,01/12/2016,31/12/2099,5,06/11/2025,JA9ILH/9
 JA/IK-033,"Japan - Honshu",Ishikawa,Yomuradukayama,197,646,136.9747,37.1190,136.97470,37.11900,1,0,01/12/2016,31/12/2099,5,25/06/2025,JA9ILH/9
-JA/IT-001,"Japan - Honshu","Iwate Prefecture",Iwatesan,2038,6686,141.0010,39.8526,141.00101,39.85260,10,3,01/06/2015,31/12/2099,10,09/09/2024,JO7XBX/7
+JA/IT-001,"Japan - Honshu","Iwate Prefecture",Iwatesan,2038,6686,141.0010,39.8526,141.00101,39.85260,10,3,01/06/2015,31/12/2099,11,01/07/2026,JQ7FGB/7
 JA/IT-002,"Japan - Honshu","Iwate Prefecture",Hayachinesan,1917,6289,141.4890,39.5584,141.48900,39.55840,10,3,01/06/2015,31/12/2099,35,17/05/2026,JQ7DQO
 JA/IT-003,"Japan - Honshu","Iwate Prefecture",Yakushidake,1645,5397,141.4957,39.5299,141.49570,39.52990,10,3,01/06/2015,31/12/2099,19,06/10/2025,JA1CTC/P
 JA/IT-004,"Japan - Honshu","Iwate Prefecture",Gentagatake,1545,5069,140.8906,39.8808,140.89059,39.88080,10,3,01/06/2015,31/12/2099,9,04/10/2025,JQ7DQO
@@ -33533,7 +33533,7 @@ JA/SN-080,"Japan - Honshu",Shimane,Nakayama,557,1827,131.7325,34.5631,131.73250,
 JA/SN-081,"Japan - Honshu",Shimane,Kanmuriyama,556,1824,132.6342,34.9982,132.63420,34.99820,2,0,01/06/2015,31/12/2099,0,,
 JA/SN-082,"Japan - Honshu",Shimane,Hiranoyama,554,1818,131.9136,34.6116,131.91360,34.61160,2,0,01/06/2015,31/12/2099,0,,
 JA/SN-083,"Japan - Honshu",Shimane,Nirakusayama,544,1785,131.8898,34.6226,131.88980,34.62260,2,0,01/06/2015,31/12/2099,5,06/04/2022,JG4JIS/4
-JA/SN-084,"Japan - Honshu",Shimane,Misakayama,536,1759,133.1031,35.5415,133.10310,35.54150,2,0,01/06/2015,31/12/2099,7,25/10/2025,JA4RQO/4
+JA/SN-084,"Japan - Honshu",Shimane,Misakayama,536,1759,133.1031,35.5415,133.10310,35.54150,2,0,01/06/2015,31/12/2099,8,02/07/2026,JA4RQO/4
 JA/SN-085,"Japan - Honshu",Shimane,Hanatakasen,536,1759,132.7526,35.4126,132.75259,35.41260,2,0,01/06/2015,31/12/2099,23,24/01/2025,JA4RQO/4
 JA/SN-086,"Japan - Honshu",Shimane,Yagaigajyoyama,527,1729,132.5710,35.0219,132.57100,35.02190,2,0,01/06/2015,31/12/2099,0,,
 JA/SN-087,"Japan - Honshu",Shimane,Takamaruyama,526,1726,132.3352,34.9928,132.33521,34.99280,2,0,01/06/2015,31/12/2099,0,,
@@ -33890,13 +33890,13 @@ JA/TG-046,"Japan - Honshu","Tochigi Prefecture",Koyasudo,1134,3720,139.6331,36.8
 JA/TG-047,"Japan - Honshu","Tochigi Prefecture",Katsurousan,1124,3688,139.6753,36.9211,139.67529,36.92110,8,3,01/06/2015,31/12/2099,6,09/12/2023,JR8MHA/1
 JA/TG-048,"Japan - Honshu","Tochigi Prefecture",Nakimushiyama,1104,3622,139.5964,36.7304,139.59641,36.73040,8,3,01/06/2015,31/12/2099,28,09/05/2026,JG1WKM
 JA/TG-049,"Japan - Honshu","Tochigi Prefecture",JA/TG-049,1101,3612,139.5741,36.7025,139.57410,36.70250,8,3,01/06/2015,31/12/2099,7,08/12/2024,JJ1PIG/1
-JA/TG-050,"Japan - Honshu","Tochigi Prefecture","Near Keimeizan",970,3182,139.6441,36.6813,139.64410,36.68130,6,0,01/06/2015,31/12/2099,7,21/12/2024,JJ1PIG/1
+JA/TG-050,"Japan - Honshu","Tochigi Prefecture","Near Keimeizan",970,3182,139.6441,36.6813,139.64410,36.68130,6,0,01/06/2015,31/12/2099,8,30/06/2026,JJ1HWM/1
 JA/TG-051,"Japan - Honshu","Tochigi Prefecture",Oozasa,964,3163,139.6929,36.8332,139.69290,36.83320,6,0,01/06/2015,31/12/2099,1,11/04/2021,JQ1SDJ
 JA/TG-052,"Japan - Honshu","Tochigi Prefecture",Odeyama,933,3061,139.5203,36.5551,139.52029,36.55510,6,0,01/06/2015,31/12/2099,8,01/02/2026,JK1NRL/1
 JA/TG-053,"Japan - Honshu","Tochigi Prefecture",JA/TG-053,892,2927,139.6168,36.7194,139.61681,36.71940,6,0,01/06/2015,31/12/2099,3,14/12/2024,JJ1PIG/1
 JA/TG-054,"Japan - Honshu","Tochigi Prefecture",Kamiterashima,892,2927,139.7934,36.8393,139.79340,36.83930,6,0,01/06/2015,31/12/2099,2,21/03/2026,JA1CTC/P
 JA/TG-055,"Japan - Honshu","Tochigi Prefecture",Ootoyasan(Ooshio),811,2661,139.5947,36.6247,139.59470,36.62470,4,0,01/06/2015,31/12/2099,8,24/05/2025,JQ1SDJ
-JA/TG-056,"Japan - Honshu","Tochigi Prefecture",Sasamekurayama,800,2625,139.6412,36.6561,139.64120,36.65610,4,0,01/06/2015,31/12/2099,7,15/06/2024,JJ1PIG/1
+JA/TG-056,"Japan - Honshu","Tochigi Prefecture",Sasamekurayama,800,2625,139.6412,36.6561,139.64120,36.65610,4,0,01/06/2015,31/12/2099,8,30/06/2026,JJ1HWM/1
 JA/TG-057,"Japan - Honshu","Tochigi Prefecture",JA/TG-057,777,2549,139.6457,36.6322,139.64571,36.63220,4,0,01/06/2015,31/10/2021,2,19/12/2020,JF1UPK
 JA/TG-058,"Japan - Honshu","Tochigi Prefecture",Yagurasan,747,2451,139.5448,36.5575,139.54480,36.55750,4,0,01/06/2015,31/12/2099,8,01/02/2026,JK1NRL/1
 JA/TG-059,"Japan - Honshu","Tochigi Prefecture",Nakimushiyama,725,2379,139.6239,36.6117,139.62390,36.61170,4,0,01/06/2015,31/12/2099,7,11/05/2024,JJ1OKW
@@ -33957,7 +33957,7 @@ JA/TG-113,"Japan - Honshu","Tochigi Prefecture",Suwadake,324,1062,139.6174,36.37
 JA/TG-114,"Japan - Honshu","Tochigi Prefecture",Mikamoyama(Seiryugatake),229,751,139.6292,36.3160,139.62920,36.31600,1,0,01/12/2016,31/12/2099,58,26/05/2026,JH1VUI/1
 JA/TG-115,"Japan - Honshu","Tochigi Prefecture",Takaseyama,1277,4189,139.6654,36.9554,139.66541,36.95540,8,3,01/11/2021,31/12/2099,1,20/03/2022,JQ1SDJ
 JA/TG-116,"Japan - Honshu","Tochigi Prefecture",JA/TG-116,954,3129,139.5879,36.6640,139.58791,36.66400,6,0,01/11/2021,31/12/2099,3,22/06/2024,JJ1PIG/1
-JA/TG-117,"Japan - Honshu","Tochigi Prefecture",Tenkyuyama(Tenkiyama),786,2578,139.6429,36.6347,139.64290,36.63470,4,0,01/11/2021,31/12/2099,7,09/06/2024,JJ1PIG/1
+JA/TG-117,"Japan - Honshu","Tochigi Prefecture",Tenkyuyama(Tenkiyama),786,2578,139.6429,36.6347,139.64290,36.63470,4,0,01/11/2021,31/12/2099,8,01/07/2026,JJ1HWM/1
 JA/TG-118,"Japan - Honshu","Tochigi Prefecture",Takousan,608,1994,139.4441,36.4547,139.44411,36.45470,2,0,01/11/2021,31/12/2099,17,01/02/2026,JK1JLX/1
 JA/TG-119,"Japan - Honshu","Tochigi Prefecture",Oosawayama,328,1076,139.7082,36.5347,139.70821,36.53470,1,0,01/11/2021,31/12/2099,11,05/05/2026,JJ1WTL/1
 JA/TG-120,"Japan - Honshu","Tochigi Prefecture",Daisyouyama(Myougisan),314,1030,139.5171,36.3335,139.51711,36.33350,1,0,01/11/2021,31/12/2099,35,26/05/2026,JL1GVG
@@ -60679,7 +60679,7 @@ LA/MR-130,Norway,"Møre og Romsdal",Jurtinden,857,2812,8.0989,63.1714,8.09890,63
 LA/MR-131,Norway,"Møre og Romsdal",Litløra,637,2090,8.2875,63.1844,8.28750,63.18440,2,3,01/06/2008,31/12/2099,1,28/06/2023,LB4MI/P
 LA/MR-132,Norway,"Møre og Romsdal",Sinnsettuva,326,1070,8.0025,63.1647,8.00250,63.16470,1,0,01/06/2008,31/12/2099,2,12/04/2026,LB4MI/P
 LA/MR-133,Norway,"Møre og Romsdal",Freikollen,629,2064,7.76,63.0511,7.76000,63.05110,2,3,01/06/2008,31/12/2099,10,21/12/2025,LB4MI/P
-LA/MR-134,Norway,"Møre og Romsdal",Breilia,343,1125,7.8103,63.0733,7.81030,63.07330,1,0,01/06/2008,31/12/2099,9,26/09/2025,LB4MI/P
+LA/MR-134,Norway,"Møre og Romsdal",Breilia,343,1125,7.8103,63.0733,7.81030,63.07330,1,0,01/06/2008,31/12/2099,10,02/07/2026,LB4MI/P
 LA/MR-135,Norway,"Møre og Romsdal",Kvernberget,210,689,7.8092,63.1178,7.80920,63.11780,1,0,01/06/2008,31/12/2099,17,22/02/2025,LB4MI/P
 LA/MR-136,Norway,"Møre og Romsdal",Valfjellet,526,1726,8.0569,63.0817,8.05690,63.08170,2,3,01/06/2008,31/12/2099,2,12/11/2023,LB4MI/P
 LA/MR-137,Norway,"Møre og Romsdal",Hundan,435,1427,8.0936,63.0586,8.09360,63.05860,1,0,01/06/2008,31/12/2099,2,12/05/2024,LB0VG/P
@@ -64975,7 +64975,7 @@ LA/TN-450,Norway,"Troms North",Nattsmålfjellet,297,974,18.6286,69.6852,18.62860
 LA/TN-451,Norway,"Troms North",Brusen,288,944,20.9744,70.0537,20.97440,70.05370,1,0,01/05/2022,31/12/2099,0,,
 LA/TN-452,Norway,"Troms North",Sansvárri,286,938,21.3833,69.8773,21.38330,69.87730,1,0,01/05/2022,31/12/2099,0,,
 LA/TN-453,Norway,"Troms North","Angstauren (Høgøya)",280,918,18.1486,69.6942,18.14860,69.69420,1,0,01/05/2022,31/12/2099,0,,
-LA/TN-454,Norway,"Troms North","Kvitfloget (Storåsen)",274,898,19.0241,69.5379,19.02410,69.53790,1,0,01/05/2022,31/12/2099,0,,
+LA/TN-454,Norway,"Troms North","Kvitfloget (Storåsen)",274,898,19.0241,69.5379,19.02410,69.53790,1,0,01/05/2022,31/12/2099,1,02/07/2026,LB1VJ
 LA/TN-455,Norway,"Troms North",Røknesfjellet,269,882,18.1108,69.6587,18.11080,69.65870,1,0,01/05/2022,31/12/2099,0,,
 LA/TN-456,Norway,"Troms North",Tenneshaugen,269,882,19.3265,69.3177,19.32650,69.31770,1,0,01/05/2022,31/12/2099,3,25/03/2025,LA9PJA/P
 LA/TN-457,Norway,"Troms North","Rødøya (Rávddá)",266,874,21.3324,70.1069,21.33240,70.10690,1,0,01/05/2022,31/12/2099,0,,
@@ -70456,7 +70456,7 @@ OE/KT-180,Austria,Kärnten,Gauerstall,1129,3704,14.3067,46.7769,14.30670,46.7769
 OE/KT-181,Austria,Kärnten,Rastenkogel,1115,3658,12.9000,46.7500,12.90000,46.75000,4,0,01/04/2004,31/12/2015,0,,
 OE/KT-182,Austria,Kärnten,"Windische Höhe",1110,3642,13.5333,46.6333,13.53330,46.63330,4,0,01/04/2004,31/12/2015,12,15/11/2015,OE/S57MS/P
 OE/KT-183,Austria,Kärnten,Wachsenberg,1091,3579,14.1019,46.7686,14.10190,46.76860,4,0,01/04/2004,31/12/2099,12,30/03/2026,OE1YLS/P
-OE/KT-184,Austria,Kärnten,Lippekogel,1079,3540,14.4986,46.7319,14.49860,46.73190,4,0,01/04/2004,31/12/2099,6,27/12/2025,OE1YLS/P
+OE/KT-184,Austria,Kärnten,Lippekogel,1079,3540,14.4986,46.7319,14.49860,46.73190,4,0,01/04/2004,31/12/2099,8,02/07/2026,OE6STD/P
 OE/KT-185,Austria,Kärnten,Steinbruchkogel,1078,3537,14.4639,46.7194,14.46390,46.71940,4,0,01/04/2004,31/12/2099,6,27/12/2025,OE1YLS/P
 OE/KT-186,Austria,Kärnten,Taubenbühel,1069,3507,14.0544,46.6608,14.05440,46.66080,4,0,01/04/2004,31/12/2099,15,08/06/2025,OE8YYY/P
 OE/KT-187,Austria,Kärnten,Burgstall,1065,3494,12.8833,46.8500,12.88330,46.85000,4,0,01/04/2004,31/12/2015,1,11/06/2013,OE5HCE/P
@@ -70526,7 +70526,7 @@ OE/KT-250,Austria,Kärnten,Rabenstein,490,1608,14.9833,46.6000,14.98330,46.60000
 OE/KT-251,Austria,Kärnten,Eselsberg,489,1604,14.3833,46.6500,14.38330,46.65000,1,0,01/04/2004,31/12/2015,2,18/12/2013,OE/S56LXN/P
 OE/KT-252,Austria,Kärnten,Pleschauka,484,1588,14.4333,46.6500,14.43330,46.65000,1,0,01/04/2004,31/03/2011,1,26/08/2009,OE8SPW/P
 OE/KT-253,Austria,Kärnten,Straßenkogel,470,1542,14.5000,46.6333,14.50000,46.63330,1,0,01/04/2004,31/03/2011,2,23/02/2011,OE8SPW/P
-OE/KT-254,Austria,Kärnten,Breitriegel,1553,5095,14.6322,46.7839,14.63220,46.78390,6,3,01/04/2011,31/12/2099,12,22/05/2026,OE8YYY7P
+OE/KT-254,Austria,Kärnten,Breitriegel,1553,5095,14.6322,46.7839,14.63220,46.78390,6,3,01/04/2011,31/12/2099,14,02/07/2026,OE6STD/P
 OE/KT-255,Austria,Kärnten,"Großer Hafner",3076,10092,13.4008,47.0697,13.40080,47.06970,10,3,01/10/2015,31/12/2099,2,03/08/2024,OE5YYN/P
 OE/KT-256,Austria,Kärnten,Staff,2217,7273,13.4379,46.7359,13.43790,46.73590,10,3,01/10/2015,31/12/2099,9,12/10/2025,OE8GSY/P
 OE/KT-257,Austria,Kärnten,"Möschacher Wipfel (Mitterwipfel)",1911,6270,13.3892,46.6637,13.38920,46.66370,8,3,01/10/2015,31/12/2099,1,15/08/2018,OE3VBU/8
@@ -70993,7 +70993,7 @@ OE/NO-305,Austria,Niederösterreich,Dreieckberg,876,2874,15.1083,47.9325,15.1083
 OE/NO-306,Austria,Niederösterreich,Vorderberg,873,2864,15.0508,47.9442,15.05080,47.94420,2,0,01/10/2015,31/12/2099,3,14/06/2021,OE3WHU/P
 OE/NO-307,Austria,Niederösterreich,Schloßalm,871,2857,14.9958,47.9658,14.99580,47.96580,2,0,01/10/2015,31/12/2099,4,09/04/2026,OE3KME/P
 OE/NO-308,Austria,Niederösterreich,Holzerberg,867,2844,15.3142,47.9583,15.31420,47.95830,2,0,01/10/2015,31/12/2099,2,15/05/2019,OE/HA1DTQ/P
-OE/NO-309,Austria,Niederösterreich,Hirschberg,857,2812,14.6975,47.9583,14.69750,47.95830,2,0,01/10/2015,31/12/2099,5,25/05/2026,OE5HKT/P
+OE/NO-309,Austria,Niederösterreich,Hirschberg,857,2812,14.6975,47.9583,14.69750,47.95830,2,0,01/10/2015,31/12/2099,6,02/07/2026,OE3KME/P
 OE/NO-310,Austria,Niederösterreich,Briefberg,837,2746,14.6125,47.9583,14.61250,47.95830,2,0,01/10/2015,31/12/2099,16,22/03/2026,OE3KME/P
 OE/NO-311,Austria,Niederösterreich,Hochreithspitz,835,2739,15.1867,47.9492,15.18670,47.94920,2,0,01/10/2015,31/12/2099,2,11/06/2026,OE3KME/P
 OE/NO-312,Austria,Niederösterreich,Richtereck,841,2759,14.9611,47.9883,14.96110,47.98830,2,0,01/10/2015,31/12/2099,27,25/05/2026,OE5HKT/P
@@ -71003,7 +71003,7 @@ OE/NO-315,Austria,Niederösterreich,Eibenberg,786,2578,15.4717,48.0133,15.47170,
 OE/NO-316,Austria,Niederösterreich,Eibenberg,779,2556,14.8078,47.9328,14.80780,47.93280,2,0,01/10/2015,31/12/2099,1,01/05/2017,OE3GGS/P
 OE/NO-317,Austria,Niederösterreich,Hubberg,765,2509,14.8992,47.9675,14.89920,47.96750,2,0,01/10/2015,31/12/2099,17,31/05/2026,OE3JPD/P
 OE/NO-318,Austria,Niederösterreich,Geisberg,752,2467,15.5219,48.0411,15.52190,48.04110,2,0,01/10/2015,31/12/2099,11,26/12/2025,OE1SQA/P
-OE/NO-319,Austria,Niederösterreich,Friedrichfelsen,732,2402,15.4375,48.3433,15.43750,48.34330,2,0,01/10/2015,31/12/2099,38,19/11/2025,OE1EKG/P
+OE/NO-319,Austria,Niederösterreich,Friedrichfelsen,732,2402,15.4375,48.3433,15.43750,48.34330,2,0,01/10/2015,31/12/2099,39,06/06/2026,W6DER
 OE/NO-320,Austria,Niederösterreich,Buchenberg,730,2395,14.6542,47.9883,14.65420,47.98830,2,0,01/10/2015,31/12/2099,31,02/05/2026,OE5XVL/P
 OE/NO-321,Austria,Niederösterreich,Hengstberg,571,1873,15.0008,48.1825,15.00080,48.18250,1,0,01/10/2015,31/12/2099,43,17/03/2026,OE3KME/P
 OE/NO-322,Austria,Niederösterreich,Hiesberg,558,1830,15.312,48.1854,15.31200,48.18540,1,0,01/10/2015,31/12/2099,35,08/02/2026,OE5EEP/P
@@ -71302,14 +71302,14 @@ OE/OO-287,Austria,Oberösterreich,Viehberg,1112,3648,14.6233,48.5603,14.62330,48
 OE/OO-288,Austria,Oberösterreich,Kolowratshöhe,1109,3638,13.6594,47.6872,13.65940,47.68720,4,0,01/11/2004,31/12/2015,5,16/09/2012,OE5EEP/P
 OE/OO-289,Austria,Oberösterreich,"Lindauer Berg",1084,3556,14.6661,47.9169,14.66610,47.91690,4,0,01/11/2004,31/03/2011,1,01/09/2009,OE5EIN/P
 OE/OO-290,Austria,Oberösterreich,Hirschkogel,1078,3537,14.7686,47.8789,14.76860,47.87890,4,0,01/11/2004,31/12/2015,2,18/10/2012,OE5JKL/P
-OE/OO-291,Austria,Oberösterreich,Spindeleben,1066,3497,14.6953,47.9275,14.69530,47.92750,4,0,01/11/2004,31/12/2099,6,09/03/2025,OE3TTW-P
+OE/OO-291,Austria,Oberösterreich,Spindeleben,1066,3497,14.6953,47.9275,14.69530,47.92750,4,0,01/11/2004,31/12/2099,7,02/07/2026,OE5HWM/P
 OE/OO-292,Austria,Oberösterreich,Sulzberg,1041,3415,13.9675,48.7011,13.96750,48.70110,4,0,01/11/2004,31/03/2011,6,29/03/2011,OE5VIP/P
 OE/OO-293,Austria,Oberösterreich,Richtberg,1036,3399,13.6548,47.8908,13.65480,47.89080,4,0,01/11/2004,31/12/2099,67,25/04/2026,OE5BAE/P
 OE/OO-294,Austria,Oberösterreich,Almkogel,1030,3379,13.3653,47.8056,13.36530,47.80560,4,0,01/11/2004,31/12/2015,8,10/12/2014,OE5HWM/P
 OE/OO-295,Austria,Oberösterreich,Herndleck,1026,3366,14.3278,47.9275,14.32780,47.92750,4,0,01/11/2004,31/03/2011,9,25/03/2011,OE5PEN/P
 OE/OO-296,Austria,Oberösterreich,Hirschenstein,1026,3366,14.2144,48.5792,14.21440,48.57920,4,0,01/11/2004,31/12/2015,28,06/12/2015,OE5EIN/P
 OE/OO-297,Austria,Oberösterreich,Kruckenbrettl,1020,3346,14.2969,47.9372,14.29690,47.93720,4,0,01/11/2004,31/12/2015,27,03/11/2015,OE5MOM/P
-OE/OO-298,Austria,Oberösterreich,Spadenberg,1000,3281,14.5278,47.9553,14.52780,47.95530,4,0,01/11/2004,31/12/2099,40,25/05/2026,OE5HKT/P
+OE/OO-298,Austria,Oberösterreich,Spadenberg,1000,3281,14.5278,47.9553,14.52780,47.95530,4,0,01/11/2004,31/12/2099,41,02/07/2026,OE3KME/P
 OE/OO-299,Austria,Oberösterreich,Kammererberg,980,3215,14.7706,48.4914,14.77060,48.49140,2,0,01/11/2004,31/12/2015,14,29/06/2015,OE5HFM/P
 OE/OO-300,Austria,Oberösterreich,Alpenberg,973,3192,13.6642,47.9225,13.66420,47.92250,2,0,01/11/2004,31/12/2099,66,18/04/2026,OE5DHO/P
 OE/OO-301,Austria,Oberösterreich,Glasenberg,971,3186,14.5722,47.945,14.57220,47.94500,2,0,01/11/2004,31/03/2011,5,13/03/2011,OE5IRO/P
@@ -71859,7 +71859,7 @@ OE/SB-392,Austria,Salzburg,Kramkogel,2454,8051,13.0364,47.1886,13.03640,47.18860
 OE/SB-393,Austria,Salzburg,Glaserer,2434,7985,13.2152,47.1214,13.21520,47.12140,10,3,01/12/2016,31/12/2099,1,25/09/2021,OE6ADE/P
 OE/SB-394,Austria,Salzburg,Großeck,2427,7962,13.5119,47.1156,13.51190,47.11560,10,3,01/12/2016,31/12/2099,0,,
 OE/SB-395,Austria,Salzburg,"Laderdinger Gamskarspitz",2413,7916,13.1476,47.1909,13.14760,47.19090,10,3,01/12/2016,31/12/2099,1,31/10/2022,OE6ADE/P
-OE/SB-396,Austria,Salzburg,Kalkbretterkopf,2412,7913,13.0301,47.12,13.03010,47.12000,10,3,01/12/2016,31/12/2099,4,21/03/2026,OE6ADE/P
+OE/SB-396,Austria,Salzburg,Kalkbretterkopf,2412,7913,13.0301,47.12,13.03010,47.12000,10,3,01/12/2016,31/12/2099,5,02/07/2026,OE3SPR
 OE/SB-397,Austria,Salzburg,Lärchwand,2388,7834,12.6139,47.2319,12.61390,47.23190,10,3,01/12/2016,31/12/2099,1,01/10/2023,OE5FFE/P
 OE/SB-398,Austria,Salzburg,Gamskrägen,2362,7749,12.6395,47.2329,12.63950,47.23290,10,3,01/12/2016,31/12/2099,1,14/06/2023,OE6ADE/P
 OE/SB-399,Austria,Salzburg,Fritzerkogel,2360,7742,13.3295,47.5099,13.32950,47.50990,10,3,01/12/2016,31/12/2099,3,08/09/2023,OE/DF4KJ/P
@@ -72224,7 +72224,7 @@ OE/ST-295,Austria,Steiermark,Buchkogel,907,2976,15.805,47.2703,15.80500,47.27030
 OE/ST-296,Austria,Steiermark,Kreilkogel,869,2851,15.76,47.2606,15.76000,47.26060,2,0,01/04/2007,31/03/2011,1,14/11/2009,OE5EEP/P
 OE/ST-297,Austria,Steiermark,Fresenkogel,852,2795,15.7314,47.2697,15.73140,47.26970,2,0,01/04/2007,31/03/2011,0,,
 OE/ST-298,Austria,Steiermark,Ringkogel,789,2589,15.9514,47.2975,15.95140,47.29750,2,0,01/04/2007,31/12/2015,31,12/09/2015,OE6WIG/P
-OE/ST-299,Austria,Steiermark,Fürstenstand,754,2474,15.3856,47.0903,15.38560,47.09030,2,0,01/04/2007,31/12/2099,184,29/06/2026,OE6JBG/P
+OE/ST-299,Austria,Steiermark,Fürstenstand,754,2474,15.3856,47.0903,15.38560,47.09030,2,0,01/04/2007,31/12/2099,185,01/07/2026,OE6JBG/P
 OE/ST-300,Austria,Steiermark,Landschakogel,726,2382,15.6222,47.2367,15.62220,47.23670,2,0,01/04/2007,31/03/2011,0,,
 OE/ST-301,Austria,Steiermark,Wartbergkogel,717,2352,15.4761,47.5217,15.47610,47.52170,2,0,01/04/2007,31/03/2011,0,,
 OE/ST-302,Austria,Steiermark,Demmerkogel,671,2201,15.4297,46.7858,15.42970,46.78580,2,0,01/04/2007,31/12/2099,135,11/04/2026,OE6BAU/P
@@ -73553,7 +73553,7 @@ OE/TL-026,Austria,Tirol,"Spitziger Brand",1816,5958,10.8917,47.4617,10.89170,47.
 OE/TL-027,Austria,Tirol,Veitsberg,1787,5863,11.9733,47.5742,11.97330,47.57420,6,3,01/10/2015,31/12/2099,7,19/04/2024,OE7RGF/P
 OE/TL-028,Austria,Tirol,Kienberg,1786,5860,11.9492,47.5158,11.94920,47.51580,6,3,01/10/2015,31/12/2099,9,11/12/2025,OE7RGF/P
 OE/TL-029,Austria,Tirol,Geierkogel,1753,5752,12.6392,47.4967,12.63920,47.49670,6,3,01/10/2015,31/12/2099,2,29/03/2016,OE/DK3CW/P
-OE/TL-030,Austria,Tirol,Zinsberg,1680,5512,12.2492,47.4767,12.24920,47.47670,6,3,01/10/2015,31/12/2099,30,08/02/2026,OE7RDI/P
+OE/TL-030,Austria,Tirol,Zinsberg,1680,5512,12.2492,47.4767,12.24920,47.47670,6,3,01/10/2015,31/12/2099,31,02/07/2026,OE8DSQ/P
 OE/TL-031,Austria,Tirol,Kühlberg,1677,5502,11.9733,47.5325,11.97330,47.53250,6,3,01/10/2015,31/12/2099,1,24/06/2016,OE/DK7MG/P
 OE/TL-032,Austria,Tirol,Sellesköpfe,1650,5414,10.485,46.905,10.48500,46.90500,6,3,01/10/2015,31/12/2099,33,08/03/2026,OE7RDI/P
 OE/TL-033,Austria,Tirol,"Rosskopf  - Brandenberger",1632,5355,11.885,47.5375,11.88500,47.53750,6,3,01/10/2015,31/12/2099,1,07/05/2016,OE/DK7MG/P
@@ -74106,7 +74106,7 @@ OE/VB-521,Austria,Vorarlberg,Schweizberg,923,3028,9.9206,47.4714,9.92060,47.4714
 OE/VB-522,Austria,Vorarlberg,Geserberg,918,3012,9.8094,47.5078,9.80940,47.50780,2,0,01/07/2007,31/03/2011,0,,
 OE/VB-523,Austria,Vorarlberg,Brentenkopf,837,2746,9.7658,47.3864,9.76580,47.38640,2,0,01/07/2007,31/12/2015,5,04/07/2015,OE9TKH/P
 OE/VB-524,Austria,Vorarlberg,Zwurms,745,2444,9.6542,47.3300,9.65420,47.33000,2,0,01/07/2007,31/12/2099,31,13/05/2025,OE/HB9CRY/P
-OE/VB-525,Austria,Vorarlberg,Kummenberg,667,2188,9.6167,47.3361,9.61670,47.33610,2,0,01/07/2007,31/12/2099,45,13/03/2026,OE9TKH/P
+OE/VB-525,Austria,Vorarlberg,Kummenberg,667,2188,9.6167,47.3361,9.61670,47.33610,2,0,01/07/2007,31/12/2099,46,30/06/2026,OE9FWV/P
 OE/VB-526,Austria,Vorarlberg,Ardetzenberg,631,2070,9.6025,47.2517,9.60250,47.25170,2,0,01/10/2015,31/12/2099,56,24/06/2026,OE/9A2GA/P
 OE/VB-527,Austria,Vorarlberg,Kreuzspitze,1944,6378,9.8066,47.2448,9.80660,47.24480,8,3,01/10/2015,31/12/2099,1,07/05/2016,OE/HB9FVF/P
 OE/VB-528,Austria,Vorarlberg,"Großer Drusenturm",2830,9284,9.81,47.0248,9.81000,47.02480,10,3,01/10/2015,31/12/2099,2,17/10/2023,OE/HB9CEV/P
@@ -74444,11 +74444,11 @@ OH/SL-070,Finland,Saariselkä-Lemmenjoki,Akku,326,1069,27.4764,68.7964,27.47640,
 OH/SL-071,Finland,Saariselkä-Lemmenjoki,Lehtivaara,315,1033,26.9013,68.9889,26.90130,68.98890,1,0,01/05/2010,31/12/2099,0,,
 OH/SL-072,Finland,Saariselkä-Lemmenjoki,Akupää,405,1328,27.7532,68.6204,27.75320,68.62040,2,3,01/03/2015,31/12/2099,3,18/10/2021,OH3KRH
 OH/SL-073,Finland,Saariselkä-Lemmenjoki,Sovintovaara,320,1049,27.4596,68.7231,27.45960,68.72310,1,0,01/03/2015,31/12/2099,4,21/10/2016,OH3TIA/P
-OK/JC-001,Czechia,Jihočeský,Plechý,1378,4521,13.8573,48.7713,13.85730,48.77130,10,3,01/05/2007,31/12/2099,155,08/06/2026,OK/OE3MHU/P
+OK/JC-001,Czechia,Jihočeský,Plechý,1378,4521,13.8573,48.7713,13.85730,48.77130,10,3,01/05/2007,31/12/2099,156,25/06/2026,OK1DDQ/P
 OK/JC-002,Czechia,Jihočeský,Boubín,1362,4469,13.8176,48.9912,13.81760,48.99120,10,3,01/05/2007,31/12/2099,105,26/06/2026,OK1IF/P
 OK/JC-003,Czechia,Jihočeský,Třístoličník,1343,4406,13.8036,48.7809,13.80360,48.78090,10,3,01/05/2007,31/07/2020,81,28/06/2019,OK2PDT/P
 OK/JC-004,Czechia,Jihočeský,Smrčina,1332,4370,13.9211,48.737,13.92110,48.73700,10,3,01/05/2007,31/07/2020,60,21/07/2020,OK/OE5LXR/P
-OK/JC-005,Czechia,Jihočeský,Bobík,1264,4147,13.8653,48.959,13.86530,48.95900,10,3,01/05/2007,31/12/2099,75,25/06/2026,OK1DU/P
+OK/JC-005,Czechia,Jihočeský,Bobík,1264,4147,13.8653,48.959,13.86530,48.95900,10,3,01/05/2007,31/12/2099,76,25/06/2026,OK1DU/P
 OK/JC-006,Czechia,Jihočeský,Tetřev,1260,4134,13.55,49.016,13.55000,49.01600,10,3,01/05/2007,31/07/2020,41,30/07/2020,OK1USP/P
 OK/JC-007,Czechia,Jihočeský,"Vysoký stolec",1252,4108,13.609,48.988,13.60900,48.98800,10,3,01/05/2007,31/07/2020,19,14/06/2018,OK/DL3HJG/P
 OK/JC-008,Czechia,Jihočeský,Lysá,1228,4029,14.034,48.849,14.03400,48.84900,10,3,01/05/2007,31/07/2020,6,22/07/2018,OK/OM2TW/P
@@ -74458,13 +74458,13 @@ OK/JC-011,Czechia,Jihočeský,Chlum,1191,3907,14.0908,48.8837,14.09080,48.88370,
 OK/JC-012,Czechia,Jihočeský,Obrovec,1146,3760,13.7522,48.9857,13.75220,48.98570,10,3,01/05/2007,31/07/2020,75,21/06/2020,OK1DU/P
 OK/JC-013,Czechia,Jihočeský,"Polecký vrch",1120,3675,13.672,48.952,13.67200,48.95200,10,3,01/05/2007,31/07/2020,22,07/10/2018,OK/DL6FBK/P
 OK/JC-014,Czechia,Jihočeský,Strážný,1115,3658,13.6986,48.9206,13.69860,48.92060,10,3,01/05/2007,31/07/2020,23,28/06/2019,OK2PDT/P
-OK/JC-015,Czechia,Jihočeský,Libín,1095,3593,14.0112,48.9785,14.01120,48.97850,10,3,01/05/2007,31/12/2099,138,26/06/2026,OK1DU/P
+OK/JC-015,Czechia,Jihočeský,Libín,1095,3593,14.0112,48.9785,14.01120,48.97850,10,3,01/05/2007,31/12/2099,139,26/06/2026,OK1DDQ/P
 OK/JC-016,Czechia,Jihočeský,"Dlouhý hřbet",1089,3573,13.982,48.863,13.98200,48.86300,10,3,01/05/2007,31/07/2020,8,04/05/2018,OK/SQ9MDF/P
 OK/JC-017,Czechia,Jihočeský,Křemenná,1085,3560,13.937,48.879,13.93700,48.87900,10,3,01/05/2007,31/07/2020,7,15/08/2017,OK1USP/P
 OK/JC-018,Czechia,Jihočeský,Kleť,1084,3556,14.2836,48.8651,14.28360,48.86510,10,3,01/05/2007,31/12/2099,98,28/02/2026,OK2PDT/P
 OK/JC-019,Czechia,Jihočeský,"Žlebský vrch",1080,3543,13.767,48.875,13.76700,48.87500,10,3,01/05/2007,31/12/2099,80,23/06/2026,OK1DU/P
 OK/JC-020,Czechia,Jihočeský,Kamenec,1072,3517,14.6697,48.5852,14.66970,48.58520,10,3,01/05/2007,31/12/2099,157,14/06/2026,OK/OE5DHO/P
-OK/JC-021,Czechia,Jihočeský,"Jelenská hora",1068,3504,13.8821,48.8289,13.88210,48.82890,10,3,01/05/2007,31/12/2099,77,26/06/2026,OK1DU/P
+OK/JC-021,Czechia,Jihočeský,"Jelenská hora",1068,3504,13.8821,48.8289,13.88210,48.82890,10,3,01/05/2007,31/12/2099,78,26/06/2026,OK1DU/P
 OK/JC-022,Czechia,Jihočeský,"Velký Plešný",1066,3497,14.118,48.875,14.11800,48.87500,10,3,01/05/2007,31/07/2020,5,17/08/2013,OK1IF/P
 OK/JC-023,Czechia,Jihočeský,Stožec,1065,3494,13.8277,48.8805,13.82770,48.88050,10,3,01/05/2007,31/12/2099,61,23/06/2026,OK1DU/P
 OK/JC-024,Czechia,Jihočeský,Javorník,1066,3497,13.653,49.1383,13.65300,49.13830,10,3,01/05/2007,31/12/2099,125,22/06/2026,OK1DU/P
@@ -75747,9 +75747,9 @@ OM/ZA-009,Slovakia,Žilinský,"Krakova hoľa",1752,5748,19.6330,48.9849,19.63300
 OM/ZA-010,Slovakia,Žilinský,"Veľký Bok",1727,5666,19.8778,48.9434,19.87780,48.94340,8,3,01/12/2011,31/12/2099,8,10/11/2024,OM/SP9MPZ/P
 OM/ZA-011,Slovakia,Žilinský,"Babia hora",1723,5653,19.5293,49.5730,19.52930,49.57300,8,3,01/12/2011,30/09/2017,60,24/08/2017,OM3KHE/P
 OM/ZA-012,Slovakia,Žilinský,"Rovná hoľa",1723,5653,19.7137,48.9403,19.71370,48.94030,8,3,01/12/2011,31/12/2099,17,21/09/2025,OM/IN3JIB/P
-OM/ZA-013,Slovakia,Žilinský,"Veľký Kriváň",1709,5607,19.0307,49.1876,19.03070,49.18760,8,3,01/12/2011,31/12/2099,139,01/03/2026,OM6AN/P
+OM/ZA-013,Slovakia,Žilinský,"Veľký Kriváň",1709,5607,19.0307,49.1876,19.03070,49.18760,8,3,01/12/2011,31/12/2099,140,27/06/2026,OM4WY/P
 OM/ZA-014,Slovakia,Žilinský,Osobitá,1687,5535,19.7215,49.2613,19.72150,49.26130,8,3,01/12/2011,31/12/2099,15,30/09/2025,OM1ALT/P
-OM/ZA-015,Slovakia,Žilinský,"Malý Kriváň",1671,5482,18.9932,49.1814,18.99320,49.18140,8,3,01/12/2011,31/12/2099,98,29/11/2025,OM4WY/P
+OM/ZA-015,Slovakia,Žilinský,"Malý Kriváň",1671,5482,18.9932,49.1814,18.99320,49.18140,8,3,01/12/2011,31/12/2099,99,27/06/2026,OM4WY/P
 OM/ZA-016,Slovakia,Žilinský,Salatin,1630,5348,19.3625,48.9802,19.36250,48.98020,8,3,01/12/2011,31/12/2099,38,04/10/2025,OM1ST/P
 OM/ZA-017,Slovakia,Žilinský,"Veľký Rozsutec",1609,5279,19.0987,49.2317,19.09870,49.23170,8,3,01/12/2011,31/12/2099,90,03/02/2026,OM/OK1CHP/P
 OM/ZA-018,Slovakia,Žilinský,"Veľký Choč",1608,5276,19.3427,49.1515,19.34270,49.15150,8,3,01/12/2011,31/12/2099,80,03/04/2026,OM1ST/P
@@ -90350,7 +90350,7 @@ S5/CP-018,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje","Miklav
 S5/CP-019,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje",Mohor,952,3123,14.2406,46.2358,14.24060,46.23580,4,0,15/06/2008,31/12/2099,100,10/05/2026,S57KOP/P
 S5/CP-020,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje",Strmec,935,3067,14.1756,46.2072,14.17560,46.20720,4,0,15/06/2008,31/12/2099,51,13/05/2026,S57MS/P
 S5/CP-021,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje",Kucelj,920,3018,14.0861,46.1308,14.08610,46.13080,4,0,15/06/2008,31/12/2099,61,27/06/2026,S52O
-S5/CP-022,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje",Osolnik,857,2811,14.3342,46.1319,14.33420,46.13190,4,0,15/06/2008,31/12/2099,134,23/06/2026,S58MT/P
+S5/CP-022,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje",Osolnik,857,2811,14.3342,46.1319,14.33420,46.13190,4,0,15/06/2008,31/12/2099,135,02/07/2026,S56LXN/P
 S5/CP-023,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje","Jošt nad Kranjem",847,2778,14.3033,46.2428,14.30330,46.24280,4,0,15/06/2008,31/12/2099,161,09/06/2026,S53YL/P
 S5/CP-024,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje","Polhograjska Gora",824,2703,14.2986,46.0708,14.29860,46.07080,4,0,15/06/2008,31/12/2099,84,01/05/2026,S52O/P
 S5/CP-025,Slovenia,"Škofjeloško, Cerkljansko in Polhograjsko hribovje",Planica,823,2700,14.2769,46.2122,14.27690,46.21220,4,0,15/06/2008,31/12/2099,104,09/06/2026,S53YL/P
@@ -91997,7 +91997,7 @@ SP/BZ-049,Poland,"Beskidy Zachodnie",Jaworz,921,3022,20.5208,49.7207,20.52080,49
 SP/BZ-050,Poland,"Beskidy Zachodnie",Lubomir,904,2966,20.0596,49.7669,20.05960,49.76690,6,0,01/04/2008,31/12/2099,256,06/06/2026,SO6K/P
 SP/BZ-051,Poland,"Beskidy Zachodnie",Ochodzita,894,2933,18.9542,49.5458,18.95420,49.54580,6,0,01/04/2008,01/08/2018,89,27/07/2018,SQ9TCK/P
 SP/BZ-052,Poland,"Beskidy Zachodnie","Wysokie Bereście",894,2933,21.0264,49.3661,21.02640,49.36610,6,0,01/04/2008,31/12/2099,31,06/06/2026,SQ1GPR/P
-SP/BZ-053,Poland,"Beskidy Zachodnie","Wielka Góra (Kocierz)",884,2900,19.2847,49.7781,19.28470,49.77810,6,0,01/04/2008,31/12/2099,155,28/06/2026,SO9TA/P
+SP/BZ-053,Poland,"Beskidy Zachodnie","Wielka Góra (Kocierz)",884,2900,19.2847,49.7781,19.28470,49.77810,6,0,01/04/2008,31/12/2099,156,28/06/2026,SO9TA/P
 SP/BZ-054,Poland,"Beskidy Zachodnie",Równica,884,2900,18.8567,49.7244,18.85670,49.72440,6,0,01/04/2008,31/12/2099,266,24/06/2026,SP9MSO
 SP/BZ-055,Poland,"Beskidy Zachodnie",Magurka,872,2861,19.5717,49.7019,19.57170,49.70190,6,0,01/04/2008,31/12/2099,128,18/04/2026,SO6K/P
 SP/BZ-056,Poland,"Beskidy Zachodnie","Butorówka (Łosek)",868,2848,19.3751,49.6425,19.37510,49.64250,6,0,01/04/2008,31/12/2099,86,11/06/2026,SP9AGC/P
@@ -92058,7 +92058,7 @@ SP/SS-009,Poland,"Sudety Środkowe",Chełmiec,851,2792,16.2104,50.7791,16.21040,
 SP/SS-010,Poland,"Sudety Środkowe","Stożek Wielki",841,2759,16.2273,50.7024,16.22730,50.70240,4,0,01/04/2008,31/12/2099,43,29/12/2025,SQ9PPW/P
 SP/SS-011,Poland,"Sudety Środkowe",Dzikowiec,836,2743,16.2083,50.725,16.20830,50.72500,4,0,01/04/2008,31/05/2013,2,08/01/2011,SQ6JNX/P
 SP/SS-012,Poland,"Sudety Środkowe",Trójgarb,778,2552,16.1637,50.8127,16.16370,50.81270,4,0,01/04/2008,31/12/2099,59,18/02/2026,SQ7SW
-SP/SS-013,Poland,"Sudety Środkowe","Szeroka Góra (Kłodzka Góra)",765,2510,16.7586,50.4537,16.75860,50.45370,4,0,01/04/2008,31/12/2099,78,20/06/2026,SQ9BQW/P
+SP/SS-013,Poland,"Sudety Środkowe","Szeroka Góra (Kłodzka Góra)",765,2510,16.7586,50.4537,16.75860,50.45370,4,0,01/04/2008,31/12/2099,79,30/06/2026,SP6F/P
 SP/SS-014,Poland,"Sudety Środkowe","Święta Góra (Święta Góra Lubawska)",701,2300,16.0129,50.7028,16.01290,50.70280,4,0,01/04/2008,31/12/2099,35,29/12/2025,SQ9PPW/P
 SP/SS-015,Poland,"Sudety Środkowe",Dziób,693,2274,16.1481,50.6699,16.14810,50.66990,2,0,01/04/2008,31/01/2021,15,29/08/2020,SQ9OZM/P
 SP/SS-016,Poland,"Sudety Środkowe",Krąglak,692,2270,16.0581,50.8414,16.05810,50.84140,2,0,01/04/2008,31/12/2099,31,25/11/2025,SP6FEN/P
@@ -92069,7 +92069,7 @@ SP/SW-001,Poland,"Sudety Wschodnie",Śnieżnik,1425,4675,16.8474,50.2075,16.8474
 SP/SW-002,Poland,"Sudety Wschodnie","Czarna Góra",1205,3953,16.8050,50.2520,16.80500,50.25200,8,3,01/04/2008,31/12/2099,104,19/06/2026,SQ9BQW/P
 SP/SW-003,Poland,"Sudety Wschodnie",Borówkowa,900,2953,16.9030,50.3906,16.90300,50.39060,6,0,01/04/2008,31/12/2099,90,18/06/2026,SQ9BQW/P
 SP/SW-004,Poland,"Sudety Wschodnie","Biskupia Kopa",878,2881,17.4292,50.2563,17.42920,50.25630,6,0,01/04/2008,31/12/2099,117,27/06/2026,SQ9STO/P
-SP/SW-005,Poland,"Sudety Wschodnie","Jawornik Wielki",872,2861,16.8511,50.4068,16.85110,50.40680,6,0,01/04/2008,31/12/2099,85,20/06/2026,SQ9BQW/P
+SP/SW-005,Poland,"Sudety Wschodnie","Jawornik Wielki",872,2861,16.8511,50.4068,16.85110,50.40680,6,0,01/04/2008,31/12/2099,86,02/07/2026,SP6F/P
 SP/SW-006,Poland,"Sudety Wschodnie","Kobyla Kopa (Kaniczek)",860,2822,16.9389,50.3417,16.93890,50.34170,6,0,01/04/2008,30/09/2017,22,07/07/2017,SP9MA/P
 SP/SZ-001,Poland,"Sudety Zachodnie","Wysoka Kopa",1126,3694,15.4201,50.8499,15.42010,50.84990,8,3,01/04/2008,31/12/2099,80,03/05/2026,SP/OE5YYN/P
 SP/SZ-002,Poland,"Sudety Zachodnie",Kamienica,973,3192,15.4419,50.8839,15.44190,50.88390,6,0,01/04/2008,31/12/2099,54,12/11/2025,SQ9MDF/P
@@ -92101,7 +92101,7 @@ SP/TA-015,Poland,Tatry,"Magura Witowska",1232,4042,19.7944,49.2958,19.79440,49.2
 SP/TA-016,Poland,Tatry,"Palenica (Palenica Kościeliska)",1199,3934,19.8869,49.3039,19.88690,49.30390,8,3,01/04/2008,31/12/2099,101,27/05/2026,SQ5JP/P
 SP/WS-001,Poland,"Wyżyna Śląska",Grodzisko,513,1683,19.7736,50.2014,19.77360,50.20140,1,0,01/04/2008,31/05/2013,7,29/04/2013,SQ9OZH/P
 SP/WS-002,Poland,"Wyżyna Śląska","Góra Świętej Anny",400,1312,18.1692,50.4558,18.16920,50.45580,1,0,01/04/2008,31/12/2099,84,01/03/2026,SP9PND/P
-SP/WS-003,Poland,"Wyżyna Śląska","Góra Zamkowa (Góra Janowskiego)",516,1691,19.5536,50.4511,19.55360,50.45110,1,0,01/06/2013,31/12/2099,123,18/06/2026,SQ9OKG/P
+SP/WS-003,Poland,"Wyżyna Śląska","Góra Zamkowa (Góra Janowskiego)",516,1691,19.5536,50.4511,19.55360,50.45110,1,0,01/06/2013,31/12/2099,124,18/06/2026,SQ9OKG/P
 SV/AA-001,Greece,"Mt. Athos",Athos,2027,6650,24.3275,40.1586,24.32750,40.15860,10,3,03/08/2003,31/12/2099,0,,
 SV/AG-001,Greece,"Aegean Islands",Zas,1001,3284,25.5025000000,37.0311111100,25.50250,37.03111,4,0,03/08/2003,31/12/2099,8,23/09/2023,SV/K4ZSR
 SV/AG-002,Greece,"Aegean Islands",Ataviros,1216,3990,27.8638888900,36.2100000000,27.86389,36.21000,4,0,01/05/2006,31/12/2099,16,04/03/2026,SV5/OE5JKL/P
@@ -115520,7 +115520,7 @@ VY2/PE-002,"Canada - PEI","Prince Edward Island",Caledonia,130,426,-62.7219,46.0
 W0C/FR-001,"USA - Colorado","CO-Front Range","Mount Lincoln",4354,14286,-106.1112,39.3514,-106.11120,39.35140,10,3,01/05/2010,31/12/2099,30,04/08/2025,W0RTA
 W0C/FR-002,"USA - Colorado","CO-Front Range","Grays Peak",4349,14270,-105.8175,39.6338,-105.81750,39.63380,10,3,01/05/2010,31/12/2099,29,01/08/2025,WV0X
 W0C/FR-003,"USA - Colorado","CO-Front Range","Mount Blue Sky",4348,14264,-105.6434,39.5884,-105.64340,39.58840,10,3,01/05/2010,31/12/2099,158,21/06/2026,KF0QGT
-W0C/FR-004,"USA - Colorado","CO-Front Range","Pikes Peak",4301,14110,-105.0444,38.8406,-105.04440,38.84060,10,3,01/05/2010,31/12/2099,279,01/07/2026,KM7EDA
+W0C/FR-004,"USA - Colorado","CO-Front Range","Pikes Peak",4301,14110,-105.0444,38.8406,-105.04440,38.84060,10,3,01/05/2010,31/12/2099,280,01/07/2026,KF0RIG
 W0C/FR-005,"USA - Colorado","CO-Front Range","Mount Silverheels",4213,13822,-106.0053,39.3394,-106.00530,39.33940,10,3,01/05/2010,31/12/2099,13,24/05/2026,KF0QGT
 W0C/FR-006,"USA - Colorado","CO-Front Range","Bard Peak",4158,13641,-105.8042,39.7203,-105.80420,39.72030,10,3,01/05/2010,31/12/2099,24,12/07/2025,WV0X
 W0C/FR-007,"USA - Colorado","CO-Front Range","Rosalie Peak",4138,13575,-105.6065,39.5561,-105.60650,39.55610,10,3,01/05/2010,31/12/2099,44,21/06/2026,KF0QGT
@@ -115529,7 +115529,7 @@ W0C/FR-009,"USA - Colorado","CO-Front Range","Ypsilon Mountain",4119,13514,-105.
 W0C/FR-010,"USA - Colorado","CO-Front Range","Fairchild Mountain",4115,13502,-105.6643,40.4685,-105.66430,40.46850,10,3,01/05/2010,31/12/2099,6,05/08/2023,N0BCB
 W0C/FR-011,"USA - Colorado","CO-Front Range","Apache Peak",4097,13441,-105.6509,40.0584,-105.65090,40.05840,8,3,01/05/2010,31/12/2099,2,25/08/2017,KX0R
 W0C/FR-012,"USA - Colorado","CO-Front Range","Mount Alice",4057,13310,-105.6635,40.2392,-105.66350,40.23920,8,3,01/05/2010,31/12/2099,2,06/09/2021,K0MOS
-W0C/FR-013,"USA - Colorado","CO-Front Range","Mount Audubon",4030,13223,-105.6162,40.0990,-105.61620,40.09900,8,3,01/05/2010,31/12/2099,17,14/10/2025,W4LZZ
+W0C/FR-013,"USA - Colorado","CO-Front Range","Mount Audubon",4030,13223,-105.6162,40.0990,-105.61620,40.09900,8,3,01/05/2010,31/12/2099,18,27/06/2026,KK6SQ
 W0C/FR-014,"USA - Colorado","CO-Front Range","Copeland Mountain",4016,13176,-105.6464,40.1820,-105.64640,40.18200,8,3,01/05/2010,31/12/2099,3,13/06/2026,KF0QGT
 W0C/FR-015,"USA - Colorado","CO-Front Range","Mount Jasper",3939,12923,-105.6831,39.9947,-105.68310,39.99470,8,3,01/05/2010,31/12/2099,3,16/07/2023,N0QLR
 W0C/FR-016,"USA - Colorado","CO-Front Range","Mount Ida",3932,12900,-105.7792,40.3717,-105.77920,40.37170,8,3,01/05/2010,31/12/2099,22,06/09/2024,K0MOS
@@ -116515,7 +116515,7 @@ W0C/SC-098,"USA - Colorado","CO-Sangre De Christo",8462,2579,8462,-105.3988,38.3
 W0C/SC-099,"USA - Colorado","CO-Sangre De Christo","Mitchell Mountain",2573,8440,-105.4482,38.2366,-105.44820,38.23660,2,0,01/08/2011,31/12/2099,0,,
 W0C/SC-100,"USA - Colorado","CO-Sangre De Christo","Laviz Benchmark",2565,8416,-104.8216,37.2699,-104.82160,37.26990,2,0,01/08/2011,31/12/2099,0,,
 W0C/SC-101,"USA - Colorado","CO-Sangre De Christo",8385,2556,8385,-105.4548,38.5981,-105.45480,38.59810,2,0,01/08/2011,31/12/2099,0,,
-W0C/SC-102,"USA - Colorado","CO-Sangre De Christo",8380,2554,8380,-105.8801,38.4947,-105.88010,38.49470,2,0,01/08/2011,31/12/2099,2,13/05/2023,K0JJW
+W0C/SC-102,"USA - Colorado","CO-Sangre De Christo",8380,2554,8380,-105.8801,38.4947,-105.88010,38.49470,2,0,01/08/2011,31/12/2099,3,02/07/2026,KE0PWR
 W0C/SC-103,"USA - Colorado","CO-Sangre De Christo",8260,2518,8260,-105.4547,38.4243,-105.45470,38.42430,2,0,01/08/2011,31/12/2099,0,,
 W0C/SC-104,"USA - Colorado","CO-Sangre De Christo",8234,2510,8234,-105.3852,38.2648,-105.38520,38.26480,2,0,01/08/2011,31/12/2099,1,28/05/2022,AE0QC
 W0C/SC-105,"USA - Colorado","CO-Sangre De Christo",8108,2471,8108,-105.0547,38.1658,-105.05470,38.16580,2,0,01/08/2011,31/12/2099,2,31/05/2025,W0CNX
@@ -116868,7 +116868,7 @@ W0C/SP-030,"USA - Colorado","CO-South Park","Boreas Mountain",3987,13082,-105.94
 W0C/SP-031,"USA - Colorado","CO-South Park",13078,3986,13078,-106.3321,38.7394,-106.33210,38.73940,8,3,01/08/2011,31/12/2099,3,10/06/2026,KE0PWR
 W0C/SP-032,"USA - Colorado","CO-South Park","Whale Peak",3986,13078,-105.8664,39.4944,-105.86640,39.49440,8,3,01/08/2011,31/12/2099,11,01/09/2025,N0IPA
 W0C/SP-033,"USA - Colorado","CO-South Park",13050,3978,13050,-106.3964,38.7133,-106.39640,38.71330,8,3,01/08/2011,31/12/2099,0,,
-W0C/SP-034,"USA - Colorado","CO-South Park","Pennsylvania Mountain",3964,13006,-106.1420,39.2647,-106.14200,39.26470,8,3,01/08/2011,31/12/2099,34,29/06/2026,KE0PWR
+W0C/SP-034,"USA - Colorado","CO-South Park","Pennsylvania Mountain",3964,13006,-106.1420,39.2647,-106.14200,39.26470,8,3,01/08/2011,31/12/2099,36,02/07/2026,N0IPA
 W0C/SP-035,"USA - Colorado","CO-South Park",12956,3949,12956,-106.3707,38.8384,-106.37070,38.83840,8,3,01/08/2011,31/12/2099,2,19/06/2025,W0XC
 W0C/SP-036,"USA - Colorado","CO-South Park",12954,3948,12954,-106.4293,38.6513,-106.42930,38.65130,8,3,01/08/2011,31/12/2099,0,,
 W0C/SP-037,"USA - Colorado","CO-South Park",12934,3942,12934,-106.5662,38.9938,-106.56620,38.99380,8,3,01/08/2011,31/12/2099,0,,
@@ -116957,7 +116957,7 @@ W0C/SP-119,"USA - Colorado","CO-South Park",9472,2887,9472,-105.5643,38.7493,-10
 W0C/SP-120,"USA - Colorado","CO-South Park",9420,2871,9420,-105.3698,38.8271,-105.36980,38.82710,4,3,01/08/2011,31/12/2099,0,,
 W0C/SP-121,"USA - Colorado","CO-South Park","Sulphur Mountain",2847,9339,-105.6415,39.0330,-105.64150,39.03300,4,3,01/08/2011,31/12/2099,64,24/06/2026,KI0KN
 W0C/SP-122,"USA - Colorado","CO-South Park",9260,2822,9260,-105.4248,39.4632,-105.42480,39.46320,4,3,01/08/2011,31/12/2099,0,,
-W0C/SP-123,"USA - Colorado","CO-South Park","Blue Mountain",2813,9230,-105.3533,38.9299,-105.35330,38.92990,4,3,01/08/2011,31/12/2099,110,26/06/2026,NM5S
+W0C/SP-123,"USA - Colorado","CO-South Park","Blue Mountain",2813,9230,-105.3533,38.9299,-105.35330,38.92990,4,3,01/08/2011,31/12/2099,111,30/06/2026,K0WAY
 W0C/SP-124,"USA - Colorado","CO-South Park",9083,2768,9083,-105.3634,39.0414,-105.36340,39.04140,4,3,01/08/2011,31/12/2099,48,24/05/2026,W0XC
 W0C/SP-125,"USA - Colorado","CO-South Park",9036,2754,9036,-105.3591,39.0780,-105.35910,39.07800,4,3,01/08/2011,31/12/2099,63,24/05/2026,W0XC
 W0C/SP-126,"USA - Colorado","CO-South Park",8722,2658,8722,-105.4137,39.3835,-105.41370,39.38350,2,0,01/08/2011,31/12/2099,1,25/05/2016,KX0R
@@ -117360,7 +117360,7 @@ W0D/BB-035,"USA - Dakotas","SD-Black Hills - Badlands",6740,2054,6740,-103.6946,
 W0D/BB-036,"USA - Dakotas","SD-Black Hills - Badlands",6735,2053,6735,-103.5117,43.8461,-103.51170,43.84610,8,3,04/01/2014,31/12/2099,1,03/05/2015,KT0A
 W0D/BB-037,"USA - Dakotas","SD-Black Hills - Badlands","Atlantic Hill",1949,6393,-103.6743,43.8131,-103.67430,43.81310,8,3,04/01/2014,31/12/2099,29,26/06/2026,W0HG
 W0D/BB-038,"USA - Dakotas","SD-Black Hills - Badlands",6380,1945,6380,-103.6118,43.8107,-103.61180,43.81070,8,3,04/01/2014,31/12/2099,3,12/06/2025,W0HG
-W0D/BB-039,"USA - Dakotas","SD-Black Hills - Badlands",6361,1939,6361,-103.7465,43.7587,-103.74650,43.75870,8,3,04/01/2014,31/12/2099,25,27/02/2026,KT0A
+W0D/BB-039,"USA - Dakotas","SD-Black Hills - Badlands",6361,1939,6361,-103.7465,43.7587,-103.74650,43.75870,8,3,04/01/2014,31/12/2099,27,02/07/2026,W0HG
 W0D/BB-040,"USA - Dakotas","SD-Black Hills - Badlands","Castle Peak",1938,6358,-103.7227,44.0879,-103.72270,44.08790,8,3,04/01/2014,31/12/2099,13,24/10/2025,WV0X
 W0D/BB-041,"USA - Dakotas","SD-Black Hills - Badlands",6340,1932,6340,-103.5048,43.8720,-103.50480,43.87200,8,3,04/01/2014,31/12/2099,1,02/09/2019,KT0A
 W0D/BB-042,"USA - Dakotas","SD-Black Hills - Badlands",6205,1891,6205,-103.7143,44.1355,-103.71430,44.13550,8,3,04/01/2014,31/12/2099,11,24/10/2025,WV0X
@@ -117372,7 +117372,7 @@ W0D/BB-047,"USA - Dakotas","SD-Black Hills - Badlands","Lowden Mountain",1846,60
 W0D/BB-048,"USA - Dakotas","SD-Black Hills - Badlands",6048,1843,6048,-103.6099,43.9140,-103.60990,43.91400,8,3,04/01/2014,31/12/2099,12,21/03/2026,KT0A
 W0D/BB-049,"USA - Dakotas","SD-Black Hills - Badlands",6043,1842,6043,-103.5677,44.0232,-103.56770,44.02320,8,3,04/01/2014,31/12/2099,9,01/07/2025,W0HG
 W0D/BB-050,"USA - Dakotas","SD-Black Hills - Badlands",6020,1835,6020,-103.5828,44.0432,-103.58280,44.04320,8,3,04/01/2014,31/12/2099,8,04/07/2025,W0HG
-W0D/BB-051,"USA - Dakotas","SD-Black Hills - Badlands","Twin Sisters North",1811,5940,-103.7060,43.7138,-103.70600,43.71380,6,3,04/01/2014,31/12/2099,10,09/10/2025,K0ORK
+W0D/BB-051,"USA - Dakotas","SD-Black Hills - Badlands","Twin Sisters North",1811,5940,-103.7060,43.7138,-103.70600,43.71380,6,3,04/01/2014,31/12/2099,13,02/07/2026,W0HG
 W0D/BB-052,"USA - Dakotas","SD-Black Hills - Badlands","Scruton Mountain",1805,5922,-103.5263,44.0430,-103.52630,44.04300,6,3,04/01/2014,31/12/2099,8,04/07/2025,W0HG
 W0D/BB-053,"USA - Dakotas","SD-Black Hills - Badlands",5900,1798,5900,-103.6610,43.6817,-103.66100,43.68170,6,3,04/01/2014,31/12/2099,10,05/02/2026,KT0A
 W0D/BB-054,"USA - Dakotas","SD-Black Hills - Badlands","Smith Mountain",1797,5897,-103.6163,43.9555,-103.61630,43.95550,6,3,04/01/2014,31/12/2099,9,10/09/2025,KT0A
@@ -119839,7 +119839,7 @@ W4C/CM-005,"USA - Carolinas","NC-Central Mountains","Black Balsam Knob",1894,621
 W4C/CM-006,"USA - Carolinas","NC-Central Mountains","Big Cataloochee Mountain",1876,6155,-83.1761,35.6720,-83.17610,35.67200,10,3,01/02/2011,31/12/2099,9,25/09/2022,K2JB
 W4C/CM-007,"USA - Carolinas","NC-Central Mountains","Craggy Dome",1859,6100,-82.3667,35.7060,-82.36670,35.70600,10,3,01/02/2011,31/12/2099,109,11/06/2026,K4MEW
 W4C/CM-008,"USA - Carolinas","NC-Central Mountains","Cold Mountain",1838,6030,-82.8569,35.4099,-82.85690,35.40990,10,3,01/02/2011,31/12/2099,9,29/08/2025,W0AIL
-W4C/CM-009,"USA - Carolinas","NC-Central Mountains","Big Butt",1811,5940,-82.3465,35.7867,-82.34650,35.78670,10,3,01/02/2011,31/12/2099,29,01/07/2026,W4RRJ
+W4C/CM-009,"USA - Carolinas","NC-Central Mountains","Big Butt",1811,5940,-82.3465,35.7867,-82.34650,35.78670,10,3,01/02/2011,31/12/2099,30,01/07/2026,K2JB
 W4C/CM-010,"USA - Carolinas","NC-Central Mountains","Mount Sterling",1781,5842,-83.1222,35.7025,-83.12220,35.70250,10,3,01/02/2011,31/12/2099,27,11/04/2026,K2JB
 W4C/CM-011,"USA - Carolinas","NC-Central Mountains","Mount Pisgah",1744,5721,-82.7569,35.4257,-82.75690,35.42570,10,3,01/02/2011,31/12/2099,157,29/06/2026,K4LI
 W4C/CM-012,"USA - Carolinas","NC-Central Mountains","Lickstone Bald",1737,5700,-82.9718,35.4255,-82.97180,35.42550,10,3,01/02/2011,31/12/2099,6,06/07/2023,WW4D
@@ -121097,12 +121097,12 @@ W4V/BR-005,"USA - Virginia","VA-Blue Ridge","Pleasant, Mount",1237,4060,-79.1712
 W4V/BR-006,"USA - Virginia","VA-Blue Ridge","Cole Mountain",1225,4020,-79.2052,37.7510,-79.20520,37.75100,10,3,01/02/2011,31/12/2099,135,30/05/2026,AB8CI
 W4V/BR-007,"USA - Virginia","VA-Blue Ridge","Three Ridges",1210,3970,-78.9840,37.8584,-78.98400,37.85840,8,3,01/02/2011,31/12/2099,19,08/06/2025,N0QLR
 W4V/BR-008,"USA - Virginia","VA-Blue Ridge",3490,1064,3490,-79.1527,37.8812,-79.15270,37.88120,8,3,01/02/2011,31/12/2099,40,26/03/2026,AG4VA
-W4V/BR-009,"USA - Virginia","VA-Blue Ridge","Big Flat Mountain",1033,3389,-78.6705,38.2475,-78.67050,38.24750,8,3,01/02/2011,31/12/2099,161,30/06/2026,AG4VA
+W4V/BR-009,"USA - Virginia","VA-Blue Ridge","Big Flat Mountain",1033,3389,-78.6705,38.2475,-78.67050,38.24750,8,3,01/02/2011,31/12/2099,162,01/07/2026,WN1E
 W4V/BR-010,"USA - Virginia","VA-Blue Ridge","Bluff Mountain",1028,3372,-79.3465,37.6600,-79.34650,37.66000,8,3,01/02/2011,31/12/2099,35,28/03/2026,K4RXL
 W4V/BR-011,"USA - Virginia","VA-Blue Ridge","Friar, The",1023,3357,-79.1064,37.7697,-79.10640,37.76970,8,3,01/02/2011,31/12/2099,3,21/12/2024,N0QLR
 W4V/BR-012,"USA - Virginia","VA-Blue Ridge","Cedar Mountain",1015,3330,-78.7083,38.2173,-78.70830,38.21730,8,3,01/02/2011,31/12/2099,9,01/03/2025,W4GO
 W4V/BR-013,"USA - Virginia","VA-Blue Ridge","Bucks Elbow Mountain",966,3170,-78.7440,38.1051,-78.74400,38.10510,6,3,01/02/2011,31/12/2099,13,04/11/2023,AG4VA
-W4V/BR-014,"USA - Virginia","VA-Blue Ridge",3100,945,3100,-78.7753,38.1417,-78.77530,38.14170,6,3,01/02/2011,31/12/2099,120,20/06/2026,KQ4EVK
+W4V/BR-014,"USA - Virginia","VA-Blue Ridge",3100,945,3100,-78.7753,38.1417,-78.77530,38.14170,6,3,01/02/2011,31/12/2099,121,02/07/2026,N0QLR
 W4V/BR-015,"USA - Virginia","VA-Blue Ridge","Calf Mountain",906,2974,-78.7822,38.0808,-78.78220,38.08080,6,3,01/02/2011,31/12/2099,119,20/06/2026,KQ4EVK
 W4V/BR-016,"USA - Virginia","VA-Blue Ridge","High Peak",894,2932,-79.1904,37.5654,-79.19040,37.56540,6,3,01/02/2011,31/12/2099,7,01/10/2025,N0QLR
 W4V/BR-017,"USA - Virginia","VA-Blue Ridge","Pasture Fence Mountain",884,2900,-78.7229,38.1792,-78.72290,38.17920,6,3,01/02/2011,31/12/2099,0,,
@@ -121153,8 +121153,8 @@ W4V/BR-061,"USA - Virginia","VA-Blue Ridge","Piney Mountain",340,1116,-78.4194,3
 W4V/BR-062,"USA - Virginia","VA-Blue Ridge","The Cardinal",1125,3690,-79.1387,37.7812,-79.13870,37.78120,8,3,01/05/2026,31/12/2099,1,02/05/2026,N0QLR
 W4V/BR-063,"USA - Virginia","VA-Blue Ridge","Archer Mountain",575,1885,-78.7764,37.8986,-78.77640,37.89860,2,0,01/05/2026,31/12/2099,0,,
 W4V/BR-064,"USA - Virginia","VA-Blue Ridge","Turkey Mountain",387,1268,-79.046,37.6687,-79.04600,37.66870,1,0,01/05/2026,31/12/2099,0,,
-W4V/FC-001,"USA - Virginia",VA-Fincastle,"Salt Pond Mountain",1329,4361,-80.5373,37.3501,-80.53730,37.35010,10,3,01/02/2011,31/12/2099,70,01/01/2026,KC4WXB
-W4V/FC-002,"USA - Virginia",VA-Fincastle,"Butt Mountain",1283,4210,-80.6220,37.3696,-80.62200,37.36960,10,3,01/02/2011,31/12/2099,48,23/05/2026,K4KDJ
+W4V/FC-001,"USA - Virginia",VA-Fincastle,"Salt Pond Mountain",1329,4361,-80.5373,37.3501,-80.53730,37.35010,10,3,01/02/2011,31/12/2099,71,02/07/2026,WF7I
+W4V/FC-002,"USA - Virginia",VA-Fincastle,"Butt Mountain",1283,4210,-80.6220,37.3696,-80.62200,37.36960,10,3,01/02/2011,31/12/2099,49,02/07/2026,WF7I
 W4V/FC-003,"USA - Virginia",VA-Fincastle,"Sugar Run Mountain",1246,4087,-80.8540,37.2475,-80.85400,37.24750,10,3,01/02/2011,31/12/2099,48,14/06/2026,N6T
 W4V/FC-004,"USA - Virginia",VA-Fincastle,"Wrights Peak",1241,4073,-80.5247,37.4769,-80.52470,37.47690,10,3,01/02/2011,31/12/2099,1,29/10/2023,W4GO
 W4V/FC-005,"USA - Virginia",VA-Fincastle,"Buffalo Mountain",1210,3971,-80.4775,36.7960,-80.47750,36.79600,8,3,01/02/2011,31/12/2099,35,19/04/2025,N0QLR
@@ -121298,7 +121298,7 @@ W4V/HB-025,"USA - Virginia",VA-Harrisonburg,"Devils Benchmark",995,3266,-78.7315
 W4V/HB-026,"USA - Virginia",VA-Harrisonburg,"Walker Mountain",982,3221,-79.4399,38.1557,-79.43990,38.15570,6,3,01/02/2011,31/12/2099,2,22/08/2025,W3QP
 W4V/HB-027,"USA - Virginia",VA-Harrisonburg,"Little North Mountain",957,3140,-79.2845,38.0857,-79.28450,38.08570,6,3,01/02/2011,31/12/2099,1,11/05/2022,W4GO
 W4V/HB-028,"USA - Virginia",VA-Harrisonburg,"Buffalo Clover Knob",920,3020,-78.9853,38.7322,-78.98530,38.73220,6,3,01/02/2011,31/12/2099,5,01/01/2024,W4GO
-W4V/HB-029,"USA - Virginia",VA-Harrisonburg,"Turk Mountain",909,2981,-78.8010,38.1255,-78.80100,38.12550,6,3,01/02/2011,31/12/2099,98,24/06/2026,WN2G
+W4V/HB-029,"USA - Virginia",VA-Harrisonburg,"Turk Mountain",909,2981,-78.8010,38.1255,-78.80100,38.12550,6,3,01/02/2011,31/12/2099,99,02/07/2026,N0QLR
 W4V/HB-030,"USA - Virginia",VA-Harrisonburg,"Short Mountain",857,2811,-78.5409,38.7801,-78.54090,38.78010,6,3,01/02/2011,31/12/2099,51,20/06/2026,WN3F
 W4V/HB-031,"USA - Virginia",VA-Harrisonburg,2810,856,2810,-78.5675,39.0357,-78.56750,39.03570,6,3,01/02/2011,31/12/2099,18,16/05/2026,K4AKA
 W4V/HB-032,"USA - Virginia",VA-Harrisonburg,"Elkhorn Mountain",856,2810,-79.2223,38.3394,-79.22230,38.33940,6,3,01/02/2011,31/12/2099,15,11/01/2026,K4RXL
@@ -122480,7 +122480,7 @@ W5N/PW-008,"USA - New Mexico","Pecos Wilderness","Lake Peak",3782,12409,-105.771
 W5N/PW-009,"USA - New Mexico","Pecos Wilderness","Redondo Peak",3766,12357,-105.7453,35.8621,-105.74530,35.86210,10,3,01/07/2010,31/12/2099,2,12/09/2021,K6TAA
 W5N/PW-010,"USA - New Mexico","Pecos Wilderness","Trampas Peak",3709,12170,-105.6331,36.0389,-105.63310,36.03890,10,3,01/07/2010,31/12/2099,5,31/08/2023,K6TAA
 W5N/PW-011,"USA - New Mexico","Pecos Wilderness",11821,3603,11821,-105.7440,35.9169,-105.74400,35.91690,10,3,01/07/2010,31/12/2099,0,,
-W5N/PW-012,"USA - New Mexico","Pecos Wilderness","Elk Mountain",3554,11661,-105.5535,35.7672,-105.55350,35.76720,10,3,01/07/2010,31/12/2099,103,20/06/2026,K5DEZ
+W5N/PW-012,"USA - New Mexico","Pecos Wilderness","Elk Mountain",3554,11661,-105.5535,35.7672,-105.55350,35.76720,10,3,01/07/2010,31/12/2099,103,20/06/2026,WB5USB
 W5N/PW-013,"USA - New Mexico","Pecos Wilderness","Thompson Peak",3217,10554,-105.8066,35.6723,-105.80660,35.67230,10,3,01/07/2010,31/12/2099,74,12/07/2025,AK5SD
 W5N/PW-014,"USA - New Mexico","Pecos Wilderness","Bear Benchmark",3177,10423,-105.5037,35.6473,-105.50370,35.64730,10,3,01/07/2010,31/12/2099,40,23/08/2024,K1JD
 W5N/PW-015,"USA - New Mexico","Pecos Wilderness","Hermit Peak",3127,10260,-105.4155,35.7446,-105.41550,35.74460,10,3,01/07/2010,31/12/2099,40,30/08/2024,N0MTN
@@ -122538,7 +122538,7 @@ W5N/SC-003,"USA - New Mexico","Sacramento Mountains","Capitan Peak",3073,10083,-
 W5N/SC-004,"USA - New Mexico","Sacramento Mountains","Nogal Peak",3035,9957,-105.8037,33.4975,-105.80370,33.49750,8,3,01/07/2010,31/12/2099,7,06/02/2021,K6TAA
 W5N/SC-005,"USA - New Mexico","Sacramento Mountains","Benson Ridge",2957,9700,-105.7627,32.8598,-105.76270,32.85980,8,3,01/07/2010,31/12/2099,56,06/04/2026,KE5AKL
 W5N/SC-006,"USA - New Mexico","Sacramento Mountains",9695,2955,9695,-105.7706,32.7742,-105.77060,32.77420,8,3,01/07/2010,31/12/2099,40,06/04/2026,KE5AKL
-W5N/SC-007,"USA - New Mexico","Sacramento Mountains","Monjeau Peak",2939,9641,-105.7316,33.4308,-105.73160,33.43080,8,3,01/07/2010,31/12/2099,55,08/04/2026,KE5AKL
+W5N/SC-007,"USA - New Mexico","Sacramento Mountains","Monjeau Peak",2939,9641,-105.7316,33.4308,-105.73160,33.43080,8,3,01/07/2010,31/12/2099,56,02/07/2026,KB2SLO
 W5N/SC-008,"USA - New Mexico","Sacramento Mountains","Carrizo Peak",2932,9620,-105.7285,33.6924,-105.72850,33.69240,8,3,01/07/2010,31/12/2099,0,,
 W5N/SC-009,"USA - New Mexico","Sacramento Mountains","Cow Mountain",2864,9396,-105.7488,33.3720,-105.74880,33.37200,8,3,01/07/2010,31/12/2099,0,,
 W5N/SC-010,"USA - New Mexico","Sacramento Mountains","Sunset Peak",2845,9335,-105.2367,33.5865,-105.23670,33.58650,8,3,01/07/2010,31/12/2099,0,,
@@ -123549,7 +123549,7 @@ W5T/VH-015,"USA - Texas","Van Horn Mountains","Sixty Six Benchmark",1189,3900,-1
 W5T/VH-016,"USA - Texas","Van Horn Mountains",4868,1484,4868,-104.9234,30.9799,-104.92340,30.97990,4,3,01/02/2022,31/12/2099,0,,
 W6/CC-001,"USA - California","Coastal Ranges","Mount Eddy",2751,9025,-122.4792,41.3197,-122.47920,41.31970,8,0,01/07/2009,31/12/2099,9,10/11/2025,AG7GP
 W6/CC-002,"USA - California","Coastal Ranges","Mount Pinos",2692,8831,-119.1455,34.8128,-119.14550,34.81280,8,0,01/07/2009,31/12/2099,232,08/06/2026,K6RIN
-W6/CC-003,"USA - California","Coastal Ranges","Frazier Mountain",2442,8013,-118.9692,34.7749,-118.96920,34.77490,8,0,01/07/2009,31/12/2099,195,27/06/2026,N7DA
+W6/CC-003,"USA - California","Coastal Ranges","Frazier Mountain",2442,8013,-118.9692,34.7749,-118.96920,34.77490,8,0,01/07/2009,31/12/2099,196,27/06/2026,N7DA
 W6/CC-004,"USA - California","Coastal Ranges","North Yolla Bolly",2397,7864,-122.9737,40.1961,-122.97370,40.19610,8,0,01/07/2009,31/12/2099,2,02/10/2018,W1EJ
 W6/CC-005,"USA - California","Coastal Ranges","Reyes Peak",2290,7514,-119.2815,34.6308,-119.28150,34.63080,8,0,01/07/2009,31/12/2099,48,11/06/2026,K6RIN
 W6/CC-006,"USA - California","Coastal Ranges","Black Butte",2270,7448,-122.8725,39.7268,-122.87250,39.72680,6,0,01/07/2009,31/12/2099,11,05/10/2023,W1EJ
@@ -123646,7 +123646,7 @@ W6/CD-020,"USA - California","Desert Ranges","Superstition Mtn",231,759,-115.825
 W6/CD-021,"USA - California","Desert Ranges","Superstition Mountain",247,810,-115.8390,32.9581,-115.83900,32.95810,1,3,01/05/2016,31/12/2099,1,27/11/2020,KN6IPZ
 W6/CN-001,"USA - California","Northern Ranges","Mount Shasta",4317,14162,-122.1949,41.4090,-122.19490,41.40900,10,3,01/07/2009,31/12/2099,13,24/06/2026,K7HLC
 W6/CN-002,"USA - California","Northern Ranges","Lassen Peak",3187,10457,-121.5048,40.4882,-121.50480,40.48820,8,3,01/07/2009,31/12/2099,28,05/09/2025,K6TOR
-W6/CN-003,"USA - California","Northern Ranges","Brokeoff Mountain",2815,9235,-121.5595,40.4456,-121.55950,40.44560,8,3,01/07/2009,31/12/2099,5,26/06/2026,KK7GXS
+W6/CN-003,"USA - California","Northern Ranges","Brokeoff Mountain",2815,9235,-121.5595,40.4456,-121.55950,40.44560,8,3,01/07/2009,31/12/2099,6,28/06/2026,K6TOR
 W6/CN-004,"USA - California","Northern Ranges","Crater Peak",2647,8683,-121.6189,40.6980,-121.61890,40.69800,8,3,01/07/2009,31/12/2099,2,29/07/2025,KG7LBY
 W6/CN-005,"USA - California","Northern Ranges","Mount Ingalls",2552,8372,-120.6274,39.9941,-120.62740,39.99410,8,3,01/07/2009,31/12/2099,22,01/08/2025,KH2TJ
 W6/CN-006,"USA - California","Northern Ranges","Dixie Mountain",2538,8327,-120.2852,39.9388,-120.28520,39.93880,8,3,01/07/2009,31/12/2099,24,13/06/2026,W7DLZ
@@ -123676,7 +123676,7 @@ W6/CT-001,"USA - California","Transverse Ranges","San Gorgonio Mountain",3505,11
 W6/CT-002,"USA - California","Transverse Ranges","San Jacinto Peak",3293,10804,-116.6795,33.8147,-116.67950,33.81470,8,3,01/07/2009,31/12/2099,69,16/05/2026,K6MII
 W6/CT-003,"USA - California","Transverse Ranges","Mount San Antonio",3068,10064,-117.6462,34.2891,-117.64620,34.28910,8,3,01/07/2009,31/12/2099,89,28/06/2026,KE6TH
 W6/CT-004,"USA - California","Transverse Ranges","Mount Baden-Powell",2865,9399,-117.7644,34.3586,-117.76440,34.35860,8,3,01/07/2009,31/12/2099,169,17/05/2026,KD7WPJ
-W6/CT-005,"USA - California","Transverse Ranges","Throop Peak",2785,9138,-117.7992,34.3506,-117.79920,34.35060,8,3,01/07/2009,31/12/2099,194,16/05/2026,KD7WPJ
+W6/CT-005,"USA - California","Transverse Ranges","Throop Peak",2785,9138,-117.7992,34.3506,-117.79920,34.35060,8,3,01/07/2009,31/12/2099,195,02/07/2026,KE6TH
 W6/CT-006,"USA - California","Transverse Ranges","Cucamonga Peak",2700,8859,-117.5853,34.2228,-117.58530,34.22280,8,3,01/07/2009,31/12/2099,65,03/05/2026,KO6JAU
 W6/CT-007,"USA - California","Transverse Ranges","Tahquitz Peak",2696,8846,-116.6770,33.7553,-116.67700,33.75530,8,3,01/07/2009,31/12/2099,76,15/06/2026,KE6SRO
 W6/CT-008,"USA - California","Transverse Ranges","Toro Peak",2657,8716,-116.4258,33.5234,-116.42580,33.52340,8,3,01/07/2009,31/12/2099,21,11/12/2024,W6TED
@@ -123899,7 +123899,7 @@ W6/CT-224,"USA - California","Transverse Ranges",1890,576,1890,-116.2106,33.5064
 W6/CT-225,"USA - California","Transverse Ranges","Flint Peak",576,1889,-118.1967,34.1636,-118.19670,34.16360,1,0,01/08/2012,31/12/2099,540,25/04/2026,K6STR
 W6/CT-226,"USA - California","Transverse Ranges","Cerro Negro Benchmark",575,1887,-118.2077,34.1875,-118.20770,34.18750,1,0,01/08/2012,31/12/2099,373,19/06/2026,NR7Y
 W6/CT-227,"USA - California","Transverse Ranges",1844,562,1844,-117.0984,33.3445,-117.09840,33.34450,1,0,01/08/2012,31/12/2099,0,,
-W6/CT-228,"USA - California","Transverse Ranges",1821,555,1821,-118.7983,34.1772,-118.79830,34.17720,1,0,01/08/2012,31/12/2099,76,11/03/2026,KN6CX
+W6/CT-228,"USA - California","Transverse Ranges",1821,555,1821,-118.7983,34.1772,-118.79830,34.17720,1,0,01/08/2012,31/12/2099,79,02/07/2026,KE6SRN
 W6/CT-229,"USA - California","Transverse Ranges","Red Mountain",552,1812,-117.0792,33.2468,-117.07920,33.24680,1,0,01/08/2012,31/12/2099,2,28/03/2023,K6KMH
 W6/CT-230,"USA - California","Transverse Ranges","San Juan Hill",543,1781,-117.7380,33.9138,-117.73800,33.91380,1,0,01/08/2012,31/12/2099,82,23/05/2026,KE6SRO
 W6/CT-231,"USA - California","Transverse Ranges",1768,539,1768,-117.4731,34.0305,-117.47310,34.03050,1,0,01/08/2012,31/12/2099,18,27/03/2026,KO6TX
@@ -124266,7 +124266,7 @@ W6/NC-238,"USA - California","Northern Coastal Ranges","Edgar Peak",688,2256,-12
 W6/NC-239,"USA - California","Northern Coastal Ranges",2225,678,2225,-122.5816,38.8714,-122.58160,38.87140,1,0,01/08/2012,31/12/2099,0,,
 W6/NC-240,"USA - California","Northern Coastal Ranges","Baldy Mountain",677,2220,-122.4006,38.929,-122.40060,38.92900,1,0,01/08/2012,31/12/2099,0,,
 W6/NC-241,"USA - California","Northern Coastal Ranges","Pine Mountain",673,2208,-122.2268,37.1545,-122.22680,37.15450,1,0,01/08/2012,31/12/2099,10,01/06/2025,AB6D
-W6/NC-242,"USA - California","Northern Coastal Ranges","Pole Mountain",672,2204,-123.1201,38.5052,-123.12010,38.50520,1,0,01/08/2012,31/12/2099,5,19/06/2023,AA0BV
+W6/NC-242,"USA - California","Northern Coastal Ranges","Pole Mountain",672,2204,-123.1201,38.5052,-123.12010,38.50520,1,0,01/08/2012,31/12/2099,6,01/07/2026,KC8YEK
 W6/NC-243,"USA - California","Northern Coastal Ranges","Tip Top Ridge",671,2200,-123.9678,40.9332,-123.96780,40.93320,1,0,01/08/2012,31/12/2099,0,,
 W6/NC-244,"USA - California","Northern Coastal Ranges","Sunol Peak",668,2191,-121.9225,37.6199,-121.92250,37.61990,1,0,01/08/2012,31/12/2099,48,23/05/2026,AA6XA
 W6/NC-245,"USA - California","Northern Coastal Ranges",2184,666,2184,-122.2189,38.3993,-122.21890,38.39930,1,0,01/08/2012,31/12/2099,0,,
@@ -124458,7 +124458,7 @@ W6/NC-430,"USA - California","Northern Coastal Ranges","Little Mountain",250,820
 W6/NC-431,"USA - California","Northern Coastal Ranges",820,250,820,-123.8289,39.7523,-123.82890,39.75230,1,0,01/08/2012,31/12/2099,0,,
 W6/NC-432,"USA - California","Northern Coastal Ranges","Chabot 2 Benchmark",246,808,-122.1194,37.7245,-122.11940,37.72450,1,0,01/08/2012,31/12/2099,147,28/06/2026,AA6XA
 W6/NC-433,"USA - California","Northern Coastal Ranges",795,242,795,-123.6831,39.3064,-123.68310,39.30640,1,0,01/08/2012,31/12/2099,0,,
-W6/NC-434,"USA - California","Northern Coastal Ranges","Bay Hill",232,761,-123.026,38.3442,-123.02600,38.34420,1,0,01/08/2012,31/12/2099,37,14/04/2026,KC6X
+W6/NC-434,"USA - California","Northern Coastal Ranges","Bay Hill",232,761,-123.026,38.3442,-123.02600,38.34420,1,0,01/08/2012,31/12/2099,38,02/07/2026,KC8YEK
 W6/NC-435,"USA - California","Northern Coastal Ranges","Tiburon Peninsula",228,748,-122.4617,37.8905,-122.46170,37.89050,1,0,01/08/2012,31/12/2099,55,10/04/2026,KN6ZUK
 W6/NC-436,"USA - California","Northern Coastal Ranges",730,223,730,-122.9328,38.347,-122.93280,38.34700,1,0,01/08/2012,31/12/2099,0,,
 W6/NC-437,"USA - California","Northern Coastal Ranges",660,201,660,-122.9761,38.5081,-122.97610,38.50810,1,0,01/08/2012,31/12/2099,0,,
@@ -124975,7 +124975,7 @@ W6/NE-003,"USA - California","Northeastern Ranges","Mount Diller",2769,9085,-121
 W6/NE-004,"USA - California","Northeastern Ranges","Emerson Peak",2740,8989,-120.1639,41.2379,-120.16390,41.23790,8,3,01/08/2012,31/12/2099,1,02/09/2017,AA6XA
 W6/NE-005,"USA - California","Northeastern Ranges","Cole Peak",2734,8971,-120.1676,41.2770,-120.16760,41.27700,8,3,01/08/2012,31/12/2099,1,02/09/2017,AA6XA
 W6/NE-006,"USA - California","Northeastern Ranges","Hat Mountain",2663,8737,-120.1266,41.1491,-120.12660,41.14910,8,3,01/08/2012,31/12/2099,1,03/09/2017,AA6XA
-W6/NE-007,"USA - California","Northeastern Ranges","Reading Peak",2656,8714,-121.4648,40.4705,-121.46480,40.47050,8,3,01/08/2012,31/12/2099,2,03/08/2025,KG6YJ
+W6/NE-007,"USA - California","Northeastern Ranges","Reading Peak",2656,8714,-121.4648,40.4705,-121.46480,40.47050,8,3,01/08/2012,31/12/2099,3,26/06/2026,K6TOR
 W6/NE-008,"USA - California","Northeastern Ranges","Loomis Peak",2639,8658,-121.5440,40.4877,-121.54400,40.48770,8,3,01/08/2012,31/12/2099,0,,
 W6/NE-009,"USA - California","Northeastern Ranges","Middle Chaos Crags",2603,8540,-121.5227,40.5244,-121.52270,40.52440,8,3,01/08/2012,31/12/2099,0,,
 W6/NE-010,"USA - California","Northeastern Ranges","The Whaleback",2599,8528,-122.1406,41.5282,-122.14060,41.52820,8,3,01/08/2012,31/12/2099,2,20/06/2024,K6TOR
@@ -124988,7 +124988,7 @@ W6/NE-016,"USA - California","Northeastern Ranges",Goosenest,2524,8280,-122.2228
 W6/NE-017,"USA - California","Northeastern Ranges","Bald Mountain",2521,8270,-120.2701,41.6099,-120.27010,41.60990,8,3,01/08/2012,31/12/2099,1,03/09/2018,AA6XA
 W6/NE-018,"USA - California","Northeastern Ranges","Mount Vida",2507,8225,-120.2251,41.9347,-120.22510,41.93470,8,3,01/08/2012,31/12/2099,0,,
 W6/NE-019,"USA - California","Northeastern Ranges","Mount Conard",2501,8204,-121.5017,40.4288,-121.50170,40.42880,8,3,01/08/2012,31/12/2099,1,10/06/2020,N6IZ
-W6/NE-020,"USA - California","Northeastern Ranges","West Prospect Peak",2491,8174,-121.3795,40.5940,-121.37950,40.59400,8,3,01/08/2012,31/12/2099,9,04/09/2025,K6TOR
+W6/NE-020,"USA - California","Northeastern Ranges","West Prospect Peak",2491,8174,-121.3795,40.5940,-121.37950,40.59400,8,3,01/08/2012,31/12/2099,10,27/06/2026,K6TOR
 W6/NE-021,"USA - California","Northeastern Ranges",8122,2476,8122,-122.1141,41.5325,-122.11410,41.53250,8,3,01/08/2012,31/12/2099,3,20/06/2024,K6TOR
 W6/NE-022,"USA - California","Northeastern Ranges","Haight Mountain",2463,8081,-121.9632,41.5303,-121.96320,41.53030,8,3,01/08/2012,31/12/2099,1,14/09/2024,AG7GP
 W6/NE-023,"USA - California","Northeastern Ranges","West Haight Mountain",2444,8020,-122.0035,41.5409,-122.00350,41.54090,8,3,01/08/2012,31/12/2099,0,,
@@ -125058,7 +125058,7 @@ W6/NE-086,"USA - California","Northeastern Ranges","Mahogany Mountain",2122,6962
 W6/NE-087,"USA - California","Northeastern Ranges","Whaleback Mountain",2117,6945,-120.8677,40.6319,-120.86770,40.63190,6,3,01/08/2012,31/12/2099,3,25/03/2026,KG7LBY
 W6/NE-088,"USA - California","Northeastern Ranges","Grouse Mountain",2113,6931,-120.8497,41.3277,-120.84970,41.32770,6,3,01/08/2012,31/12/2099,2,17/05/2018,KJ6QDU
 W6/NE-089,"USA - California","Northeastern Ranges",6923,2110,6923,-120.0492,40.3754,-120.04920,40.37540,6,3,01/08/2012,31/12/2099,0,,
-W6/NE-090,"USA - California","Northeastern Ranges","Table Mountain",2105,6906,-121.5504,40.5568,-121.55040,40.55680,6,3,01/08/2012,31/12/2099,4,04/09/2025,K6TOR
+W6/NE-090,"USA - California","Northeastern Ranges","Table Mountain",2105,6906,-121.5504,40.5568,-121.55040,40.55680,6,3,01/08/2012,31/12/2099,5,27/06/2026,K6TOR
 W6/NE-091,"USA - California","Northeastern Ranges","Kelly Mountain",2103,6900,-121.3515,40.4116,-121.35150,40.41160,6,3,01/08/2012,31/12/2099,0,,
 W6/NE-092,"USA - California","Northeastern Ranges","Turner Mountain",2101,6893,-121.6171,40.2989,-121.61710,40.29890,6,3,01/08/2012,31/12/2099,4,12/08/2016,KJ6QDU
 W6/NE-093,"USA - California","Northeastern Ranges","Patterson Mountain",2101,6893,-121.1184,40.7532,-121.11840,40.75320,6,3,01/08/2012,31/12/2099,0,,
@@ -125403,7 +125403,7 @@ W6/NS-107,"USA - California","Northern Sierra",9269,2825,9269,-120.1294,38.9836,
 W6/NS-108,"USA - California","Northern Sierra","Ralston Peak",2815,9235,-120.1016,38.8330,-120.10160,38.83300,8,3,01/08/2012,31/12/2099,25,20/06/2026,N6RUN
 W6/NS-109,"USA - California","Northern Sierra",9205,2806,9205,-119.9623,38.5917,-119.96230,38.59170,8,3,01/08/2012,31/12/2099,2,26/08/2018,KK6YYD
 W6/NS-110,"USA - California","Northern Sierra","Daff Dome",2790,9153,-119.4129,37.8806,-119.41290,37.88060,8,3,01/08/2012,31/12/2099,0,,
-W6/NS-111,"USA - California","Northern Sierra","Mount Lola",2788,9148,-120.3651,39.4330,-120.36510,39.43300,8,3,01/08/2012,31/12/2099,15,21/08/2025,AE7I
+W6/NS-111,"USA - California","Northern Sierra","Mount Lola",2788,9148,-120.3651,39.4330,-120.36510,39.43300,8,3,01/08/2012,31/12/2099,16,01/07/2026,W7DLZ
 W6/NS-112,"USA - California","Northern Sierra","East Falls Ridge",2784,9134,-119.4343,37.9051,-119.43430,37.90510,8,3,01/08/2012,31/12/2099,0,,
 W6/NS-113,"USA - California","Northern Sierra",9115,2778,9115,-119.9625,38.5108,-119.96250,38.51080,8,3,01/08/2012,31/12/2099,8,29/07/2025,KF6SML
 W6/NS-114,"USA - California","Northern Sierra","Da-ek Dow Go-et Mountain",2763,9065,-119.8965,38.6366,-119.89650,38.63660,8,3,01/08/2012,31/12/2099,1,10/11/2018,N6JFD/P
@@ -125422,7 +125422,7 @@ W6/NS-126,"USA - California","Northern Sierra","The Dardanelles West",2713,8900,
 W6/NS-127,"USA - California","Northern Sierra","Echo Peak",2711,8895,-120.0733,38.8565,-120.07330,38.85650,8,3,01/08/2012,31/12/2099,9,04/09/2023,KN6KJA
 W6/NS-128,"USA - California","Northern Sierra","East Twin Peaks",2706,8878,-120.2317,39.1124,-120.23170,39.11240,8,3,01/08/2012,31/12/2099,9,04/11/2025,W7DLZ
 W6/NS-129,"USA - California","Northern Sierra","Bush Mountain",2697,8848,-119.3940,38.3228,-119.39400,38.32280,8,3,01/08/2012,31/12/2099,0,,
-W6/NS-130,"USA - California","Northern Sierra",8812,2686,8812,-120.3679,39.4140,-120.36790,39.41400,8,3,01/08/2012,31/12/2099,10,21/08/2025,AE7I
+W6/NS-130,"USA - California","Northern Sierra",8812,2686,8812,-120.3679,39.4140,-120.36790,39.41400,8,3,01/08/2012,31/12/2099,11,01/07/2026,W7DLZ
 W6/NS-131,"USA - California","Northern Sierra",8802,2683,8802,-119.5839,38.5529,-119.58390,38.55290,8,3,01/08/2012,31/12/2099,1,13/06/2021,N6JFD/P
 W6/NS-132,"USA - California","Northern Sierra","Babbitt Peak",2670,8760,-120.1057,39.6023,-120.10570,39.60230,8,3,01/08/2012,31/12/2099,32,09/06/2026,W6DT
 W6/NS-133,"USA - California","Northern Sierra","Ellis Peak",2664,8740,-120.1980,39.0684,-120.19800,39.06840,8,3,01/08/2012,31/12/2099,19,05/10/2025,AE7I
@@ -125458,7 +125458,7 @@ W6/NS-162,"USA - California","Northern Sierra","Haskell Peak",2471,8107,-120.552
 W6/NS-163,"USA - California","Northern Sierra","Webber Peak",2467,8093,-120.4455,39.4803,-120.44550,39.48030,8,3,01/08/2012,31/12/2099,18,05/06/2026,W7DLZ
 W6/NS-164,"USA - California","Northern Sierra",8090,2466,8090,-119.6839,38.6479,-119.68390,38.64790,8,3,01/08/2012,31/12/2099,17,15/06/2026,W7DLZ
 W6/NS-165,"USA - California","Northern Sierra","Pickle Benchmark",2464,8084,-119.4825,38.3502,-119.48250,38.35020,8,3,01/08/2012,31/12/2099,2,24/06/2023,N6JFD/P
-W6/NS-166,"USA - California","Northern Sierra",8060,2457,8060,-120.4609,39.5566,-120.46090,39.55660,8,3,01/08/2012,31/12/2099,11,24/05/2026,W7DLZ
+W6/NS-166,"USA - California","Northern Sierra",8060,2457,8060,-120.4609,39.5566,-120.46090,39.55660,8,3,01/08/2012,31/12/2099,13,01/07/2026,W6DT
 W6/NS-167,"USA - California","Northern Sierra","Mount Ina Coolbrith",2456,8058,-120.1434,39.7026,-120.14340,39.70260,8,3,01/08/2012,31/12/2099,2,02/08/2025,AE7I
 W6/NS-168,"USA - California","Northern Sierra",8041,2451,8041,-119.5425,38.5510,-119.54250,38.55100,8,3,01/08/2012,31/12/2099,2,13/05/2020,KB7XL
 W6/NS-169,"USA - California","Northern Sierra","Land Peak",2448,8030,-120.1903,39.5567,-120.19030,39.55670,8,3,01/08/2012,31/12/2099,20,09/06/2026,W6DT
@@ -125469,7 +125469,7 @@ W6/NS-173,"USA - California","Northern Sierra","Bell Mountain",2423,7950,-119.92
 W6/NS-174,"USA - California","Northern Sierra","Cherry Ridge",2420,7940,-119.8758,38.1024,-119.87580,38.10240,8,3,01/08/2012,31/12/2099,2,14/06/2026,KE6X
 W6/NS-175,"USA - California","Northern Sierra","McKinstry Peak",2418,7933,-120.3466,39.0521,-120.34660,39.05210,8,3,01/08/2012,31/12/2099,7,04/08/2024,AF6SA
 W6/NS-176,"USA - California","Northern Sierra","Butt Mountain",2399,7870,-121.3861,40.2176,-121.38610,40.21760,8,3,01/08/2012,31/12/2099,1,20/07/2020,K6EYE
-W6/NS-177,"USA - California","Northern Sierra",7860,2396,7860,-120.3840,39.4998,-120.38400,39.49980,8,3,01/08/2012,31/12/2099,50,23/05/2026,W6IWN
+W6/NS-177,"USA - California","Northern Sierra",7860,2396,7860,-120.3840,39.4998,-120.38400,39.49980,8,3,01/08/2012,31/12/2099,52,01/07/2026,W6DT
 W6/NS-178,"USA - California","Northern Sierra","Whittakers Dardanelles",2396,7860,-119.9996,38.3693,-119.99960,38.36930,8,3,01/08/2012,31/12/2099,1,14/06/2020,W6BRY
 W6/NS-179,"USA - California","Northern Sierra","Signal Peak",2390,7841,-120.5354,39.3390,-120.53540,39.33900,8,3,01/08/2012,31/12/2099,45,14/12/2025,KD6FIL
 W6/NS-180,"USA - California","Northern Sierra","Kettle Benchmark",2386,7829,-120.7206,40.1464,-120.72060,40.14640,8,3,01/08/2012,31/12/2099,5,03/11/2025,AE7I
@@ -125487,7 +125487,7 @@ W6/NS-191,"USA - California","Northern Sierra","Diamond Mountain",2359,7738,-120
 W6/NS-192,"USA - California","Northern Sierra",7730,2356,7730,-119.7413,38.6328,-119.74130,38.63280,8,3,01/08/2012,31/12/2099,5,01/11/2024,W7DLZ
 W6/NS-193,"USA - California","Northern Sierra","Sagehen Hills",2354,7722,-120.2537,39.4069,-120.25370,39.40690,8,3,01/08/2012,31/12/2099,29,03/11/2025,KC6X
 W6/NS-194,"USA - California","Northern Sierra","Mount Fillmore",2352,7715,-120.8525,39.7302,-120.85250,39.73020,8,3,01/08/2012,31/12/2099,3,01/08/2025,KJ6CEH
-W6/NS-195,"USA - California","Northern Sierra","Grouse Ridge",2351,7712,-120.6126,39.3863,-120.61260,39.38630,8,3,01/08/2012,31/12/2099,97,28/06/2026,K6ABM
+W6/NS-195,"USA - California","Northern Sierra","Grouse Ridge",2351,7712,-120.6126,39.3863,-120.61260,39.38630,8,3,01/08/2012,31/12/2099,98,02/07/2026,W6DER
 W6/NS-196,"USA - California","Northern Sierra","Grizzly Peak",2350,7711,-120.8005,40.0153,-120.80050,40.01530,8,3,01/08/2012,31/12/2099,8,06/06/2026,N6MTB
 W6/NS-197,"USA - California","Northern Sierra","Devils Peak",2348,7704,-120.4406,39.2824,-120.44060,39.28240,8,3,01/08/2012,31/12/2099,4,18/12/2025,KO6COW
 W6/NS-198,"USA - California","Northern Sierra","Smith Peak",2345,7693,-120.5305,39.8674,-120.53050,39.86740,8,3,01/08/2012,31/12/2099,24,01/06/2026,N6MTB
@@ -126540,7 +126540,7 @@ W6/SC-374,"USA - California","Southern Coastal Ranges","San Nicholas Island",276
 W6/SC-375,"USA - California","Southern Coastal Ranges","Camarillo Hills",271,890,-119.0341,34.2545,-119.03410,34.25450,1,0,01/08/2012,31/12/2099,61,25/04/2026,K6CPR
 W6/SC-376,"USA - California","Southern Coastal Ranges","San Miguel Island",253,831,-120.3644,34.0330,-120.36440,34.03300,1,0,01/08/2012,31/12/2099,3,06/07/2025,KO6BGB
 W6/SC-377,"USA - California","Southern Coastal Ranges","Valley View Benchmark",224,735,-120.7132,35.1795,-120.71320,35.17950,1,0,01/08/2012,31/12/2099,31,17/01/2026,AJ6X
-W6/SC-378,"USA - California","Southern Coastal Ranges","Black Hill",201,661,-120.8314,35.3585,-120.83140,35.35850,1,0,01/08/2012,31/12/2099,43,03/06/2026,KB9ENS
+W6/SC-378,"USA - California","Southern Coastal Ranges","Black Hill",201,661,-120.8314,35.3585,-120.83140,35.35850,1,0,01/08/2012,31/12/2099,44,03/06/2026,KB9ENS
 W6/SC-379,"USA - California","Southern Coastal Ranges","Signal Peak",193,634,-119.0412,33.4720,-119.04120,33.47200,1,0,01/08/2012,31/12/2099,3,21/07/2013,K7SO
 W6/SC-380,"USA - California","Southern Coastal Ranges","Morro Rock",176,578,-120.8673,35.3694,-120.86730,35.36940,1,0,01/08/2012,31/12/2099,0,,
 W6/SC-381,"USA - California","Southern Coastal Ranges","Round Mountain",169,554,-119.0566,34.1625,-119.05660,34.16250,1,0,01/08/2012,31/12/2099,16,20/04/2026,K6MII
@@ -127185,7 +127185,7 @@ W6/SN-029,"USA - California","Sierra Nevada","Olancha Peak",3695,12123,-118.1181
 W6/SN-030,"USA - California","Sierra Nevada","Leavitt Peak",3526,11569,-119.6512,38.2862,-119.65120,38.28620,10,3,01/07/2009,31/12/2099,12,27/06/2026,KD7WPJ
 W6/SN-031,"USA - California","Sierra Nevada","Kern Peak",3505,11500,-118.2878,36.3084,-118.28780,36.30840,10,3,01/07/2009,31/12/2099,2,04/08/2023,NJ6Q
 W6/SN-032,"USA - California","Sierra Nevada","Sonora Peak",3493,11459,-119.6355,38.3539,-119.63550,38.35390,10,3,01/07/2009,31/12/2099,24,21/06/2026,KD7WPJ
-W6/SN-033,"USA - California","Sierra Nevada","Mammoth Mountain",3362,11030,-119.0329,37.6304,-119.03290,37.63040,10,3,01/07/2009,31/12/2099,74,20/06/2026,KO6EQN
+W6/SN-033,"USA - California","Sierra Nevada","Mammoth Mountain",3362,11030,-119.0329,37.6304,-119.03290,37.63040,10,3,01/07/2009,31/12/2099,75,02/07/2026,KN6BAZ
 W6/SN-034,"USA - California","Sierra Nevada","Freel Peak",3317,10881,-119.9000,38.8574,-119.90000,38.85740,8,3,01/07/2009,31/12/2099,16,28/08/2025,AE7I
 W6/SN-035,"USA - California","Sierra Nevada","Tryon Peak",3039,9970,-119.7880,38.5219,-119.78800,38.52190,8,3,01/07/2009,31/12/2099,2,08/10/2017,WC6J
 W6/SN-036,"USA - California","Sierra Nevada","Mount Tallac",2967,9735,-120.0990,38.9058,-120.09900,38.90580,8,3,01/07/2009,31/12/2099,19,22/09/2025,W7DLZ
@@ -127869,7 +127869,7 @@ W6/WH-004,"USA - California","White Mountains","Campito Mountain",3530,11580,-11
 W6/WH-005,"USA - California","White Mountains","Blanco Mountain",3444,11300,-118.1631,37.4657,-118.16310,37.46570,10,3,01/08/2012,31/12/2099,11,28/09/2024,AD6VT
 W6/WH-006,"USA - California","White Mountains","County Line Hill",3432,11260,-118.1846,37.4724,-118.18460,37.47240,10,3,01/08/2012,31/12/2099,23,09/08/2025,N6KM
 W6/WH-007,"USA - California","White Mountains","Clem Nelson Peak",3371,11060,-118.1732,37.3952,-118.17320,37.39520,10,3,01/08/2012,31/12/2099,33,23/09/2025,KE6SRO
-W6/WH-008,"USA - California","White Mountains",10940,3335,10940,-118.1964,37.439,-118.19640,37.43900,8,3,01/08/2012,31/12/2099,66,23/09/2025,KE6SRO
+W6/WH-008,"USA - California","White Mountains",10940,3335,10940,-118.1964,37.439,-118.19640,37.43900,8,3,01/08/2012,31/12/2099,67,27/06/2026,W6LOR
 W6/WH-009,"USA - California","White Mountains",10660,3249,10660,-118.1778,37.3782,-118.17780,37.37820,8,3,01/08/2012,31/12/2099,52,08/10/2025,W6PNG
 W6/WH-010,"USA - California","White Mountains","Station Peak",3144,10316,-118.1078,37.5131,-118.10780,37.51310,8,3,01/08/2012,31/12/2099,8,05/07/2025,W6LOR
 W6/WH-011,"USA - California","White Mountains",10140,3091,10140,-118.221,37.4395,-118.22100,37.43950,8,3,01/08/2012,31/12/2099,2,15/08/2021,KI7ADV
@@ -128006,7 +128006,7 @@ W7A/AW-002,"USA - Arizona","AZ-Western Arizona","Mica Mountain",2641,8664,-110.5
 W7A/AW-003,"USA - Arizona","AZ-Western Arizona","Bigelow Mount",2604,8540,-110.7144,32.4155,-110.71440,32.41550,10,3,01/08/2010,31/12/2099,336,24/06/2026,N1IDN
 W7A/AW-004,"USA - Arizona","AZ-Western Arizona","Rincon Peak",2586,8482,-110.5230,32.1198,-110.52300,32.11980,10,3,01/08/2010,31/12/2099,4,19/03/2026,KF7LIL
 W7A/AW-005,"USA - Arizona","AZ-Western Arizona","Hualapai Peak",2566,8417,-113.8978,35.0751,-113.89780,35.07510,10,3,01/08/2010,31/12/2099,10,01/10/2024,KI6M
-W7A/AW-006,"USA - Arizona","AZ-Western Arizona","Mount Union",2433,7979,-112.4043,34.4150,-112.40430,34.41500,10,3,01/08/2010,31/12/2099,182,27/06/2026,N7CW
+W7A/AW-006,"USA - Arizona","AZ-Western Arizona","Mount Union",2433,7979,-112.4043,34.4150,-112.40430,34.41500,10,3,01/08/2010,31/12/2099,183,02/07/2026,KK7NR
 W7A/AW-007,"USA - Arizona","AZ-Western Arizona","Mazatzal Peak",2409,7903,-111.4615,34.0625,-111.46150,34.06250,10,3,01/08/2010,31/12/2099,1,01/10/2020,KG5AUU
 W7A/AW-008,"USA - Arizona","AZ-Western Arizona","Woodchute Mountain",2396,7860,-112.1753,34.7498,-112.17530,34.74980,10,3,01/08/2010,31/12/2099,87,23/06/2026,N6KZ
 W7A/AW-009,"USA - Arizona","AZ-Western Arizona","Pinal Peak",2393,7848,-110.8212,33.2823,-110.82120,33.28230,10,3,01/08/2010,31/12/2099,154,27/03/2026,KK7BCO
@@ -133830,7 +133830,7 @@ W7M/FN-180,"USA - Montana","MT - Flathead-North","Apgar Mountains HP",2027,6651,
 W7M/FN-181,"USA - Montana","MT - Flathead-North",6613,2016,6613,-114.1259,48.5930,-114.12590,48.59300,4,3,01/10/2010,31/12/2099,3,31/03/2025,KK7SDH
 W7M/FN-182,"USA - Montana","MT - Flathead-North","Wedge Mountain",1985,6514,-114.4997,48.8908,-114.49970,48.89080,4,3,01/10/2010,31/12/2099,0,,
 W7M/FN-183,"USA - Montana","MT - Flathead-North","Forks Lookout",1980,6497,-114.3454,48.5980,-114.34540,48.59800,2,3,01/10/2010,31/12/2099,0,,
-W7M/FN-184,"USA - Montana","MT - Flathead-North","Desert Mountain",1962,6436,-113.9663,48.4314,-113.96630,48.43140,2,3,01/10/2010,31/12/2099,8,25/06/2026,WB7BWZ
+W7M/FN-184,"USA - Montana","MT - Flathead-North","Desert Mountain",1962,6436,-113.9663,48.4314,-113.96630,48.43140,2,3,01/10/2010,31/12/2099,9,25/06/2026,WB7BWZ
 W7M/FN-185,"USA - Montana","MT - Flathead-North",6430,1960,6430,-114.3668,48.6325,-114.36680,48.63250,2,3,01/10/2010,31/12/2099,0,,
 W7M/FN-186,"USA - Montana","MT - Flathead-North",6418,1956,6418,-113.7902,48.5287,-113.79020,48.52870,2,3,01/10/2010,31/12/2099,0,,
 W7M/FN-187,"USA - Montana","MT - Flathead-North","Riverview Mountain",1948,6390,-113.6162,48.3669,-113.61620,48.36690,2,3,01/10/2010,31/12/2099,0,,
@@ -134055,7 +134055,7 @@ W7M/FS-157,"USA - Montana","MT - Flathead-South",6427,1959,6427,-114.8909,47.898
 W7M/FS-158,"USA - Montana","MT - Flathead-South","Mud Lake Mountain",1939,6361,-113.3136,47.6422,-113.31360,47.64220,2,3,01/10/2010,31/12/2099,0,,
 W7M/FS-159,"USA - Montana","MT - Flathead-South","Bold Peak",1932,6339,-114.8277,47.9227,-114.82770,47.92270,2,3,01/10/2010,31/12/2099,1,13/08/2024,KF7PXT
 W7M/FS-160,"USA - Montana","MT - Flathead-South","Bar Z Peak",1921,6304,-114.9277,47.9966,-114.92770,47.99660,2,3,01/10/2010,31/12/2099,0,,
-W7M/FS-161,"USA - Montana","MT - Flathead-South","Haskill Mountain",1917,6290,-114.5555,48.0448,-114.55550,48.04480,2,3,01/10/2010,31/12/2099,7,28/06/2025,KK7SDH
+W7M/FS-161,"USA - Montana","MT - Flathead-South","Haskill Mountain",1917,6290,-114.5555,48.0448,-114.55550,48.04480,2,3,01/10/2010,31/12/2099,8,23/05/2026,KF7PXT
 W7M/FS-162,"USA - Montana","MT - Flathead-South","Strawberry Mountain",1909,6264,-113.9821,48.2131,-113.98210,48.21310,2,3,01/10/2010,31/12/2099,0,,
 W7M/FS-163,"USA - Montana","MT - Flathead-South",6241,1902,6241,-113.2410,48.1419,-113.24100,48.14190,2,3,01/10/2010,31/12/2099,0,,
 W7M/FS-164,"USA - Montana","MT - Flathead-South",6154,1876,6154,-113.7047,47.9750,-113.70470,47.97500,2,3,01/10/2010,31/12/2099,0,,
@@ -134896,7 +134896,7 @@ W7M/LM-091,"USA - Montana","MT - Lake-Missoula","Skookum Butte",2199,7215,-114.3
 W7M/LM-092,"USA - Montana","MT - Lake-Missoula","Gold Creek Peak",2197,7207,-113.6994,47.0668,-113.69940,47.06680,4,3,01/10/2010,31/12/2099,0,,
 W7M/LM-093,"USA - Montana","MT - Lake-Missoula",7168,2185,7168,-113.8608,47.1719,-113.86080,47.17190,4,3,01/10/2010,31/12/2099,0,,
 W7M/LM-094,"USA - Montana","MT - Lake-Missoula",7140,2176,7140,-113.6943,47.3200,-113.69430,47.32000,4,3,01/10/2010,31/12/2099,0,,
-W7M/LM-095,"USA - Montana","MT - Lake-Missoula",7113,2168,7113,-113.7126,47.7938,-113.71260,47.79380,4,3,01/10/2010,31/12/2099,12,24/07/2025,W7EE
+W7M/LM-095,"USA - Montana","MT - Lake-Missoula",7113,2168,7113,-113.7126,47.7938,-113.71260,47.79380,4,3,01/10/2010,31/12/2099,14,02/07/2026,KF7PXT
 W7M/LM-096,"USA - Montana","MT - Lake-Missoula",7112,2168,7112,-114.6873,47.2744,-114.68730,47.27440,4,3,01/10/2010,31/12/2099,3,19/06/2021,K7VK
 W7M/LM-097,"USA - Montana","MT - Lake-Missoula","Spring Slide Mountain",2167,7108,-113.7503,47.9213,-113.75030,47.92130,4,3,01/10/2010,31/12/2099,2,01/06/2025,N3XFD
 W7M/LM-098,"USA - Montana","MT - Lake-Missoula",7052,2149,7052,-113.7330,47.9178,-113.73300,47.91780,4,3,01/10/2010,31/12/2099,0,,
@@ -135052,7 +135052,7 @@ W7M/LO-058,"USA - Montana","MT - Lolo",6636,2023,6636,-115.6903,47.6025,-115.690
 W7M/LO-059,"USA - Montana","MT - Lolo","White Mountain",1989,6524,-114.6447,46.7839,-114.64470,46.78390,4,3,01/10/2010,31/12/2099,1,23/07/2025,K7VK
 W7M/LO-060,"USA - Montana","MT - Lolo","Billiard Table",2018,6622,-115.9431,48.1210,-115.94310,48.12100,4,3,01/10/2010,31/12/2099,0,,
 W7M/LO-061,"USA - Montana","MT - Lolo","Sacajawea Peak",2015,6612,-115.0870,47.4771,-115.08700,47.47710,4,3,01/10/2010,31/12/2099,1,20/08/2024,KF7PXT
-W7M/LO-062,"USA - Montana","MT - Lolo","Tepee Mountain",2009,6590,-114.8289,47.8756,-114.82890,47.87560,4,3,01/10/2010,31/12/2099,5,18/06/2026,WB7BWZ
+W7M/LO-062,"USA - Montana","MT - Lolo","Tepee Mountain",2009,6590,-114.8289,47.8756,-114.82890,47.87560,4,3,01/10/2010,31/12/2099,6,18/06/2026,KF7PXT
 W7M/LO-063,"USA - Montana","MT - Lolo","Glidden Ridge",1998,6554,-115.7021,47.5343,-115.70210,47.53430,4,3,01/10/2010,31/12/2012,0,,
 W7M/LO-064,"USA - Montana","MT - Lolo","Black Peak",1995,6546,-115.7421,47.7115,-115.74210,47.71150,4,3,01/10/2010,31/12/2012,0,,
 W7M/LO-065,"USA - Montana","MT - Lolo",6540,1993,6540,-114.8346,47.2726,-114.83460,47.27260,4,3,01/10/2010,31/12/2099,1,19/06/2021,K7VK
@@ -140420,7 +140420,7 @@ W7O/WV-016,"USA - Oregon","OR-Willamette Valley","Baty Butte",1542,5060,-122.201
 W7O/WV-017,"USA - Oregon","OR-Willamette Valley","Holland Point",1542,5060,-122.5765,43.6638,-122.57650,43.66380,4,3,01/07/2010,31/12/2099,9,03/07/2019,NS7P
 W7O/WV-018,"USA - Oregon","OR-Willamette Valley","Scar Mountain",1531,5022,-122.1087,44.563,-122.10870,44.56300,4,3,01/07/2010,31/12/2099,1,23/07/2017,KF7SEY
 W7O/WV-019,"USA - Oregon","OR-Willamette Valley","Lucky Butte",1529,5016,-122.1839,44.6256,-122.18390,44.62560,4,3,01/07/2010,31/12/2099,3,06/10/2024,NE7ET
-W7O/WV-020,"USA - Oregon","OR-Willamette Valley","Rocky Top",1528,5014,-122.2924,44.7884,-122.29240,44.78840,4,3,01/07/2010,31/12/2099,52,30/06/2026,KX6I
+W7O/WV-020,"USA - Oregon","OR-Willamette Valley","Rocky Top",1528,5014,-122.2924,44.7884,-122.29240,44.78840,4,3,01/07/2010,31/12/2099,54,02/07/2026,WJ7WJ
 W7O/WV-021,"USA - Oregon","OR-Willamette Valley","Timbered Knoll",1518,4980,-122.5636,43.6438,-122.56360,43.64380,2,0,01/07/2010,31/12/2099,1,24/07/2025,WJ7V
 W7O/WV-022,"USA - Oregon","OR-Willamette Valley","Galena Mountain",1516,4974,-122.2912,44.5411,-122.29120,44.54110,2,0,01/07/2010,31/12/2099,0,,
 W7O/WV-023,"USA - Oregon","OR-Willamette Valley","Saddleblanket Mountain",1515,4969,-122.5106,43.8939,-122.51060,43.89390,2,0,01/07/2010,31/12/2099,1,30/07/2025,N6MTB
@@ -140534,7 +140534,7 @@ W7O/WV-130,"USA - Oregon","OR-Willamette Valley",2860,872,2860,-122.5976,44.0089
 W7O/WV-131,"USA - Oregon","OR-Willamette Valley",2700,823,2700,-122.6049,43.8739,-122.60490,43.87390,1,0,01/10/2010,31/12/2099,0,,
 W7O/WV-132,"USA - Oregon","OR-Willamette Valley",2564,782,2564,-122.5914,44.738,-122.59140,44.73800,1,0,01/10/2010,31/12/2099,0,,
 W7O/WV-133,"USA - Oregon","OR-Willamette Valley",2402,732,2402,-122.7216,43.919,-122.72160,43.91900,1,0,01/10/2010,31/12/2099,0,,
-W7O/WV-134,"USA - Oregon","OR-Willamette Valley",2140,652,2140,-122.5182,44.7819,-122.51820,44.78190,1,0,01/10/2010,31/12/2099,16,20/01/2026,WJ7WJ
+W7O/WV-134,"USA - Oregon","OR-Willamette Valley",2140,652,2140,-122.5182,44.7819,-122.51820,44.78190,1,0,01/10/2010,31/12/2099,18,02/07/2026,WJ7WJ
 W7O/WV-135,"USA - Oregon","OR-Willamette Valley",1160,354,1160,-122.8185,44.5312,-122.81850,44.53120,1,0,01/10/2010,31/12/2099,0,,
 W7O/WV-136,"USA - Oregon","OR-Willamette Valley",1129,344,1129,-122.4535,45.4552,-122.45350,45.45520,1,0,01/10/2010,31/12/2099,2,29/05/2019,K7AHR
 W7O/WV-137,"USA - Oregon","OR-Willamette Valley",1095,334,1095,-122.9958,44.7826,-122.99580,44.78260,1,0,01/10/2010,31/12/2099,5,29/03/2026,NT3S
@@ -141731,7 +141731,7 @@ W7U/SU-006,"USA - Utah","South Utah","Delano Peak",3709,12169,-112.3713,38.3691,
 W7U/SU-007,"USA - Utah","South Utah","Belknap Mount",3699,12137,-112.4125,38.4194,-112.41250,38.41940,10,3,01/07/2010,31/12/2099,0,,
 W7U/SU-008,"USA - Utah","South Utah","Baldy Mount",3695,12122,-112.4338,38.4016,-112.43380,38.40160,10,3,01/07/2010,31/12/2099,0,,
 W7U/SU-009,"USA - Utah","South Utah","Fish Lake Hightop",3546,11633,-111.7394,38.608,-111.73940,38.60800,10,3,01/07/2010,31/12/2099,4,21/05/2026,KI7QCF
-W7U/SU-010,"USA - Utah","South Utah","Terrill Mount",3520,11547,-111.6469,38.7123,-111.64690,38.71230,10,3,01/07/2010,31/12/2099,0,,
+W7U/SU-010,"USA - Utah","South Utah","Terrill Mount",3520,11547,-111.6469,38.7123,-111.64690,38.71230,10,3,01/07/2010,31/12/2099,1,01/07/2026,KT7N
 W7U/SU-011,"USA - Utah","South Utah","Hilgard Mountain",3515,11533,-111.5438,38.6841,-111.54380,38.68410,10,3,01/07/2010,31/12/2099,0,,
 W7U/SU-012,"USA - Utah","South Utah","Ellen Mount",3512,11522,-110.8133,38.1089,-110.81330,38.10890,10,3,01/07/2010,31/12/2099,2,13/09/2025,WY7N
 W7U/SU-013,"USA - Utah","South Utah","Pennell Mount",3481,11420,-110.7907,37.9567,-110.79070,37.95670,10,3,01/07/2010,31/12/2099,0,,
@@ -142505,7 +142505,7 @@ W7W/FR-004,"USA - Washington",WA-Ferry,"Wapaloosie Mountain",2139,7018,-118.4642
 W7W/FR-005,"USA - Washington",WA-Ferry,"Sherman Peak",2137,7011,-118.4790,48.5967,-118.47900,48.59670,8,3,01/12/2010,31/12/2099,18,23/08/2025,KF7RQ
 W7W/FR-006,"USA - Washington",WA-Ferry,"Bald Mountain",2115,6940,-118.5023,48.5591,-118.50230,48.55910,8,3,01/12/2010,31/12/2099,6,06/06/2025,K2VFZ
 W7W/FR-007,"USA - Washington",WA-Ferry,"White Mountain",2110,6923,-118.4533,48.5113,-118.45330,48.51130,8,3,01/12/2010,31/12/2099,3,13/09/2020,K7DJL
-W7W/FR-008,"USA - Washington",WA-Ferry,"Columbia Mountain",2067,6782,-118.4825,48.6207,-118.48250,48.62070,8,3,01/12/2010,31/12/2099,29,24/08/2025,KD7LX
+W7W/FR-008,"USA - Washington",WA-Ferry,"Columbia Mountain",2067,6782,-118.4825,48.6207,-118.48250,48.62070,8,3,01/12/2010,31/12/2099,30,01/07/2026,NE7ET
 W7W/FR-009,"USA - Washington",WA-Ferry,"Midnight Mountain",2030,6660,-118.4659,48.7261,-118.46590,48.72610,8,3,01/12/2010,31/12/2099,13,25/08/2025,W70D0
 W7W/FR-010,"USA - Washington",WA-Ferry,"King Mountain",2022,6634,-118.4023,48.6768,-118.40230,48.67680,8,3,01/12/2010,31/12/2099,5,06/07/2025,WW7D
 W7W/FR-011,"USA - Washington",WA-Ferry,"Edds Mountain",2006,6580,-118.5374,48.5577,-118.53740,48.55770,8,3,01/12/2010,31/12/2099,4,06/06/2025,K2VFZ
@@ -142862,7 +142862,7 @@ W7W/LC-062,"USA - Washington","WA-Lower Columbia","4340 Mt Continuity",1323,4340
 W7W/LC-063,"USA - Washington","WA-Lower Columbia","Calamity Peak",1307,4287,-122.1271,45.9162,-122.12710,45.91620,4,0,01/12/2010,31/12/2099,2,06/07/2024,KD7QOW
 W7W/LC-064,"USA - Washington","WA-Lower Columbia","Sister Rocks",1301,4268,-122.0440,45.9352,-122.04400,45.93520,4,0,01/12/2010,31/12/2099,16,17/10/2025,ND7Y
 W7W/LC-065,"USA - Washington","WA-Lower Columbia","Spencer Butte",1294,4247,-121.9416,46.1607,-121.94160,46.16070,4,0,01/12/2010,31/12/2099,5,15/10/2025,WJ7WJ
-W7W/LC-066,"USA - Washington","WA-Lower Columbia","Lookout Mountain",1287,4222,-122.1043,45.7997,-122.10430,45.79970,4,0,01/12/2010,31/12/2099,45,23/05/2026,KX7DMR
+W7W/LC-066,"USA - Washington","WA-Lower Columbia","Lookout Mountain",1287,4222,-122.1043,45.7997,-122.10430,45.79970,4,0,01/12/2010,31/12/2099,46,19/06/2026,ND7Y
 W7W/LC-067,"USA - Washington","WA-Lower Columbia","4220 D-Layer Mtn",1286,4220,-122.0857,45.8173,-122.08570,45.81730,4,0,01/12/2010,31/12/2099,20,02/05/2026,KD7QOW
 W7W/LC-068,"USA - Washington","WA-Lower Columbia","Big Bull",1283,4208,-122.4056,46.1774,-122.40560,46.17740,4,0,01/12/2010,31/12/2099,3,29/06/2024,K7WXW
 W7W/LC-069,"USA - Washington","WA-Lower Columbia","Big Huckleberry Mountain",1281,4203,-121.7836,45.8472,-121.78360,45.84720,4,0,01/12/2010,31/12/2099,31,20/04/2026,KX6I
@@ -142884,7 +142884,7 @@ W7W/LC-084,"USA - Washington","WA-Lower Columbia","Termination Point",1213,3980,
 W7W/LC-085,"USA - Washington","WA-Lower Columbia","3977 Discriminator Pk",1212,3977,-122.2226,45.7609,-122.22260,45.76090,4,0,01/12/2010,31/12/2099,23,03/04/2026,KX6I
 W7W/LC-086,"USA - Washington","WA-Lower Columbia","Mann Butte",1212,3976,-121.6432,45.9415,-121.64320,45.94150,4,0,01/12/2010,31/12/2099,3,16/05/2026,KD7LX
 W7W/LC-087,"USA - Washington","WA-Lower Columbia","3970 Contest Pk",1210,3970,-122.1715,46.0283,-122.17150,46.02830,4,0,01/12/2010,31/12/2099,0,,
-W7W/LC-088,"USA - Washington","WA-Lower Columbia","McKinley Ridge",1206,3957,-122.1702,45.7919,-122.17020,45.79190,4,0,01/12/2010,31/12/2099,21,30/04/2026,KX6I
+W7W/LC-088,"USA - Washington","WA-Lower Columbia","McKinley Ridge",1206,3957,-122.1702,45.7919,-122.17020,45.79190,4,0,01/12/2010,31/12/2099,22,19/06/2026,ND7Y
 W7W/LC-089,"USA - Washington","WA-Lower Columbia","Saturday Rock",1201,3940,-122.1630,45.8512,-122.16300,45.85120,4,0,01/12/2010,31/12/2099,15,31/05/2026,KD7LX
 W7W/LC-090,"USA - Washington","WA-Lower Columbia","Lakeview Peak",1179,3868,-122.4028,46.0676,-122.40280,46.06760,4,0,01/12/2010,31/12/2099,5,04/02/2024,K7AGL
 W7W/LC-091,"USA - Washington","WA-Lower Columbia","3860 Mt Binary",1177,3860,-122.4316,46.1681,-122.43160,46.16810,4,0,01/12/2010,31/12/2099,3,29/06/2024,K7WXW
@@ -146113,7 +146113,7 @@ W7Y/TT-118,"USA - Wyoming",Teton,9370,2856,9370,-110.6857,43.4787,-110.68570,43.
 W7Y/TT-119,"USA - Wyoming",Teton,"Overlook Mountain",2856,9370,-110.3818,44.2502,-110.38180,44.25020,6,3,01/11/2010,31/12/2099,0,,
 W7Y/TT-120,"USA - Wyoming",Teton,9365,2854,9365,-110.9499,43.3408,-110.94990,43.34080,6,3,01/11/2010,31/12/2099,0,,
 W7Y/TT-121,"USA - Wyoming",Teton,9305,2836,9305,-110.6585,43.4228,-110.65850,43.42280,6,3,01/11/2010,31/12/2099,0,,
-W7Y/TT-122,"USA - Wyoming",Teton,"Pass Benchmark",2828,9279,-110.95,43.4769,-110.95000,43.47690,6,3,01/11/2010,31/12/2099,45,10/06/2026,K7GUD
+W7Y/TT-122,"USA - Wyoming",Teton,"Pass Benchmark",2828,9279,-110.95,43.4769,-110.95000,43.47690,6,3,01/11/2010,31/12/2099,46,02/07/2026,K7GUD
 W7Y/TT-123,"USA - Wyoming",Teton,"Survey Peak",2828,9277,-110.8502,44.0399,-110.85020,44.03990,6,3,01/11/2010,31/12/2099,0,,
 W7Y/TT-124,"USA - Wyoming",Teton,9237,2815,9237,-110.3486,43.9347,-110.34860,43.93470,6,3,01/11/2010,31/12/2099,0,,
 W7Y/TT-125,"USA - Wyoming",Teton,9236,2815,9235,-110.3717,43.9352,-110.37170,43.93520,6,3,01/11/2010,31/12/2099,0,,
@@ -146270,7 +146270,7 @@ W8M/UP-061,"USA - Michigan","Michigan Upper Peninsula","Chippewa County HP",334,
 W8M/UP-062,"USA - Michigan","Michigan Upper Peninsula","Sugarloaf Mountain",326,1070,-87.455,46.6046,-87.45500,46.60460,1,0,01/08/2013,31/12/2099,15,25/05/2026,KE9EMF
 W8M/UP-063,"USA - Michigan","Michigan Upper Peninsula","Mackinac County HP",306,1005,-84.523,46.1204,-84.52300,46.12040,1,0,01/08/2013,31/12/2099,0,,
 W8M/UP-064,"USA - Michigan","Michigan Upper Peninsula","Grand Island",301,989,-86.691,46.5258,-86.69100,46.52580,1,0,01/08/2013,31/12/2099,1,02/08/2021,WG4I
-W8O/CT-001,"USA - Ohio",Central,"Campbell Hill",472,1549,-83.7201,40.3703,-83.72010,40.37030,4,0,01/09/2013,31/12/2099,94,28/06/2026,NW7MT
+W8O/CT-001,"USA - Ohio",Central,"Campbell Hill",472,1549,-83.7201,40.3703,-83.72010,40.37030,4,0,01/09/2013,31/12/2099,95,30/06/2026,KF8JAB
 W8O/CT-002,"USA - Ohio",Central,"Flint Ridge",381,1250,-82.2891,39.9845,-82.28910,39.98450,2,0,01/09/2013,31/12/2099,29,29/05/2026,K8ARE
 W8O/CT-003,"USA - Ohio",Central,"Fairfield County HP",380,1246,-82.6759,39.6756,-82.67590,39.67560,2,0,01/09/2013,31/12/2099,13,16/06/2026,W9OOO
 W8O/NE-001,"USA - Ohio",Northeast,"Noblet Benchmark",462,1515,-82.6169,40.7273,-82.61690,40.72730,4,0,01/09/2013,31/12/2099,34,16/06/2026,KF8JAB
@@ -146603,7 +146603,7 @@ W8V/PH-078,"USA - West Virginia","Potomac Highlands",3337,1017,3337,38.6213,-79.
 W8V/PH-079,"USA - West Virginia","Potomac Highlands","Bears Hell",1014,3327,39.0287,-78.8700,-78.87000,39.02870,8,3,01/09/2012,31/12/2099,0,,
 W8V/PH-080,"USA - West Virginia","Potomac Highlands","Brushy Mountain",1009,3312,38.6744,-79.3684,-79.36840,38.67440,8,3,01/09/2012,31/12/2099,0,,
 W8V/PH-081,"USA - West Virginia","Potomac Highlands","River Hill",1006,3300,38.5917,-79.5352,-79.53520,38.59170,8,3,01/09/2012,31/12/2099,0,,
-W8V/PH-082,"USA - West Virginia","Potomac Highlands","Watoga Benchmark",1006,3300,38.1252,-80.1164,-80.11640,38.12520,8,3,01/09/2012,31/12/2099,16,07/03/2026,N4LXP
+W8V/PH-082,"USA - West Virginia","Potomac Highlands","Watoga Benchmark",1006,3300,38.1252,-80.1164,-80.11640,38.12520,8,3,01/09/2012,31/12/2099,17,29/06/2026,N8JEP
 W8V/PH-083,"USA - West Virginia","Potomac Highlands","High Knob",1001,3287,38.5464,-79.3185,-79.31850,38.54640,6,3,01/09/2012,31/12/2099,0,,
 W8V/PH-084,"USA - West Virginia","Potomac Highlands","Peters Mountain",996,3268,38.6760,-79.3917,-79.39170,38.67600,6,3,01/09/2012,31/12/2099,2,28/09/2023,KD8MIB
 W8V/PH-085,"USA - West Virginia","Potomac Highlands","Elliott Ridge",993,3260,38.8504,-79.8037,-79.80370,38.85040,6,3,01/09/2012,31/12/2099,0,,
@@ -170817,7 +170817,7 @@ ZL1/AK-023,"New Zealand - North Island",Auckland,"Maungawhau / Mount Eden",196,6
 ZL1/AK-024,"New Zealand - North Island",Auckland,"Mitre Peak",185,606,175.3258,-36.18,175.32581,-36.18000,1,0,01/12/2015,31/12/2099,1,27/10/2019,ZL1CNB
 ZL1/AK-025,"New Zealand - North Island",Auckland,"Grey Heights",182,597,174.868,-36.4357,174.86800,-36.43570,1,0,01/12/2015,31/12/2099,1,16/09/2022,ZL1CNB
 ZL1/AK-026,"New Zealand - North Island",Auckland,Ponui,173,567,175.1881,-36.8717,175.18810,-36.87170,1,0,01/12/2015,31/12/2099,1,12/10/2019,ZL1CNB
-ZL1/AK-027,"New Zealand - North Island",Auckland,"Pukekohe Hill",222,728,174.8932,-37.2289,174.89320,-37.22890,1,0,01/08/2020,31/12/2099,141,29/06/2026,ZL1BYZ
+ZL1/AK-027,"New Zealand - North Island",Auckland,"Pukekohe Hill",222,728,174.8932,-37.2289,174.89320,-37.22890,1,0,01/08/2020,31/12/2099,142,02/07/2026,ZL1BYZ
 ZL1/AK-028,"New Zealand - North Island",Auckland,ZL1/AK-028,396,1299,174.6621,-36.3226,174.66209,-36.32260,1,0,01/06/2024,31/12/2099,7,04/05/2026,ZL1BYZ
 ZL1/AK-029,"New Zealand - North Island",Auckland,ZL1/AK-029,210,689,175.3273,-36.2124,175.32730,-36.21240,1,0,01/06/2024,31/12/2099,0,,
 ZL1/AK-030,"New Zealand - North Island",Auckland,"Aiguilles Island",154,505,175.4116,-36.0313,175.41161,-36.03130,1,0,01/06/2024,31/12/2099,0,,
@@ -170979,7 +170979,7 @@ ZL1/BP-155,"New Zealand - North Island","Bay of Plenty",ZL1/BP-155,760,2493,177.
 ZL1/BP-156,"New Zealand - North Island","Bay of Plenty",ZL1/BP-156,756,2480,177.7695,-37.7864,177.76950,-37.78640,4,0,01/12/2015,31/12/2099,0,,
 ZL1/BP-157,"New Zealand - North Island","Bay of Plenty",ZL1/BP-157,749,2457,177.3820,-38.2070,177.38200,-38.20700,4,0,01/12/2015,31/12/2099,0,,
 ZL1/BP-158,"New Zealand - North Island","Bay of Plenty","Te Tapuae",748,2454,176.9755,-38.5153,176.97549,-38.51530,4,0,01/12/2015,31/12/2099,0,,
-ZL1/BP-159,"New Zealand - North Island","Bay of Plenty",Maungakakaramea,743,2438,176.3882,-38.3193,176.38820,-38.31930,4,0,01/12/2015,31/12/2099,12,10/05/2026,ZL2AJ
+ZL1/BP-159,"New Zealand - North Island","Bay of Plenty",Maungakakaramea,743,2438,176.3882,-38.3193,176.38820,-38.31930,4,0,01/12/2015,31/12/2099,13,01/07/2026,ZL2JML
 ZL1/BP-160,"New Zealand - North Island","Bay of Plenty",Okehu,732,2402,177.1501,-38.2738,177.15010,-38.27380,4,0,01/12/2015,31/12/2099,0,,
 ZL1/BP-161,"New Zealand - North Island","Bay of Plenty",Pukepohatu,730,2395,177.0468,-38.3767,177.04680,-38.37670,4,0,01/12/2015,31/12/2099,0,,
 ZL1/BP-162,"New Zealand - North Island","Bay of Plenty","Otamatuna Ridge Tk",729,2392,177.1451,-38.3345,177.14510,-38.33450,4,0,01/12/2015,31/12/2099,2,24/05/2026,ZL2AJ
@@ -171846,7 +171846,7 @@ ZL1/WK-058,"New Zealand - North Island",Waikato,ZL1/WK-058,774,2539,176.0238,-38
 ZL1/WK-059,"New Zealand - North Island",Waikato,ZL1/WK-059,773,2536,175.7169,-37.0291,175.71690,-37.02910,4,0,01/12/2015,31/12/2099,0,,
 ZL1/WK-060,"New Zealand - North Island",Waikato,"The Pinnacles",773,2536,175.7170,-37.0481,175.71700,-37.04810,4,0,01/12/2015,31/12/2099,14,23/02/2026,ZL1BYZ
 ZL1/WK-061,"New Zealand - North Island",Waikato,"Te Weraiti",765,2510,175.9058,-37.8285,175.90581,-37.82850,4,0,01/12/2015,31/12/2099,1,22/04/2026,ZL1DBH
-ZL1/WK-062,"New Zealand - North Island",Waikato,Ngongotaha,757,2484,176.1979,-38.1183,176.19791,-38.11830,4,0,01/12/2015,31/12/2099,36,17/02/2026,ZL1IM
+ZL1/WK-062,"New Zealand - North Island",Waikato,Ngongotaha,757,2484,176.1979,-38.1183,176.19791,-38.11830,4,0,01/12/2015,31/12/2099,37,02/07/2026,ZL2JML
 ZL1/WK-063,"New Zealand - North Island",Waikato,"Mount Karioi",756,2480,174.8018,-37.8648,174.80180,-37.86480,4,0,01/12/2015,31/12/2099,33,17/03/2026,ZL1BYZ
 ZL1/WK-064,"New Zealand - North Island",Waikato,Whakamoehau,750,2461,175.7935,-37.3207,175.79350,-37.32070,4,0,01/12/2015,31/12/2099,0,,
 ZL1/WK-065,"New Zealand - North Island",Waikato,Pukekaikiore,748,2454,175.7297,-38.8927,175.72971,-38.89270,4,0,01/12/2015,31/12/2099,0,,
@@ -171931,7 +171931,7 @@ ZL1/WK-143,"New Zealand - North Island",Waikato,ZL1/WK-143,444,1457,175.6379,-36
 ZL1/WK-144,"New Zealand - North Island",Waikato,ZL1/WK-144,431,1414,175.3129,-38.3394,175.31290,-38.33940,1,0,01/12/2015,31/12/2099,1,27/04/2026,ZL2AJ
 ZL1/WK-145,"New Zealand - North Island",Waikato,ZL1/WK-145,420,1378,175.4564,-36.8741,175.45641,-36.87410,1,0,01/12/2015,31/12/2099,0,,
 ZL1/WK-146,"New Zealand - North Island",Waikato,"Te Iringa",418,1371,174.7458,-38.2622,174.74580,-38.26220,1,0,01/12/2015,31/12/2099,0,,
-ZL1/WK-147,"New Zealand - North Island",Waikato,Klondyke,403,1322,174.8084,-37.3547,174.80840,-37.35470,1,0,01/12/2015,31/12/2099,42,25/04/2026,ZL2AJ
+ZL1/WK-147,"New Zealand - North Island",Waikato,Klondyke,403,1322,174.8084,-37.3547,174.80840,-37.35470,1,0,01/12/2015,31/12/2099,43,02/07/2026,ZL1KB
 ZL1/WK-148,"New Zealand - North Island",Waikato,ZL1/WK-148,398,1306,174.7056,-38.5299,174.70560,-38.52990,1,0,01/12/2015,31/12/2099,2,21/09/2024,ZL2AJ
 ZL1/WK-149,"New Zealand - North Island",Waikato,ZL1/WK-149,396,1299,175.4614,-38.159,175.46140,-38.15900,1,0,01/12/2015,31/12/2099,1,01/03/2024,ZL2AJ
 ZL1/WK-150,"New Zealand - North Island",Waikato,Momoparaua,395,1296,175.7848,-37.1022,175.78481,-37.10220,1,0,01/12/2015,31/12/2099,0,,
@@ -173861,7 +173861,7 @@ ZL3/FL-753,"New Zealand - South Island",Fiordland,ZL3/FL-753,978,3208,167.3528,-
 ZL3/FL-754,"New Zealand - South Island",Fiordland,"Mount Wales",974,3195,166.6686,-45.6375,166.66859,-45.63750,2,3,01/05/2016,31/12/2099,1,28/03/2022,ZL4NVW
 ZL3/FL-755,"New Zealand - South Island",Fiordland,ZL3/FL-755,973,3192,167.3576,-45.7581,167.35760,-45.75810,2,3,01/05/2016,31/12/2099,1,30/06/2026,ZL4NVW
 ZL3/FL-756,"New Zealand - South Island",Fiordland,"Mount Prospect",969,3179,167.9494,-45.4129,167.94940,-45.41290,2,3,01/05/2016,31/12/2099,0,,
-ZL3/FL-757,"New Zealand - South Island",Fiordland,"Woodhen Hill",969,3179,167.9191,-45.5949,167.91910,-45.59490,2,3,01/05/2016,31/12/2099,0,,
+ZL3/FL-757,"New Zealand - South Island",Fiordland,"Woodhen Hill",969,3179,167.9191,-45.5949,167.91910,-45.59490,2,3,01/05/2016,31/12/2099,1,01/07/2026,ZL4NVW
 ZL3/FL-758,"New Zealand - South Island",Fiordland,ZL3/FL-758,968,3175,167.7355,-45.0402,167.73550,-45.04020,2,3,01/05/2016,31/12/2099,0,,
 ZL3/FL-759,"New Zealand - South Island",Fiordland,ZL3/FL-759,966,3169,166.8834,-45.3904,166.88341,-45.39040,2,3,01/05/2016,31/12/2099,0,,
 ZL3/FL-760,"New Zealand - South Island",Fiordland,ZL3/FL-760,966,3169,166.9460,-45.4828,166.94600,-45.48280,2,3,01/05/2016,31/12/2099,0,,
@@ -173903,7 +173903,7 @@ ZL3/FL-795,"New Zealand - South Island",Fiordland,ZL3/FL-795,772,2532,167.7183,-
 ZL3/FL-796,"New Zealand - South Island",Fiordland,ZL3/FL-796,767,2516,166.8873,-45.4070,166.88730,-45.40700,2,3,01/05/2016,31/12/2099,0,,
 ZL3/FL-797,"New Zealand - South Island",Fiordland,ZL3/FL-797,767,2516,167.6833,-44.6440,167.68330,-44.64400,2,3,01/05/2016,31/12/2099,0,,
 ZL3/FL-798,"New Zealand - South Island",Fiordland,"Danby Hill",724,2375,167.9196,-45.4463,167.91960,-45.44630,2,3,01/05/2016,31/12/2099,0,,
-ZL3/FL-799,"New Zealand - South Island",Fiordland,ZL3/FL-799,707,2319,168.0253,-45.5210,168.02530,-45.52100,2,3,01/05/2016,31/12/2099,0,,
+ZL3/FL-799,"New Zealand - South Island",Fiordland,ZL3/FL-799,707,2319,168.0253,-45.5210,168.02530,-45.52100,2,3,01/05/2016,31/12/2099,1,02/07/2026,ZL4NVW
 ZL3/FL-800,"New Zealand - South Island",Fiordland,"Mount McGulsh",684,2244,167.9181,-44.4499,167.91811,-44.44990,1,0,01/05/2016,31/12/2099,0,,
 ZL3/FL-801,"New Zealand - South Island",Fiordland,"Foliage Hill",682,2237,167.9022,-44.9525,167.90221,-44.95250,1,0,01/05/2016,31/12/2099,0,,
 ZL3/FL-802,"New Zealand - South Island",Fiordland,ZL3/FL-802,682,2237,167.6119,-44.6937,167.61189,-44.69370,1,0,01/05/2016,31/12/2099,0,,
@@ -179231,7 +179231,7 @@ ZS/NC-064,"South Africa","Northern Cape",Langberg,1844,6050,21.1540,-32.3731,21.
 ZS/NC-065,"South Africa","Northern Cape",ZS/NC-065,1839,6033,23.9875,-31.6033,23.98750,-31.60330,8,0,01/02/2018,31/12/2099,0,,
 ZS/NC-066,"South Africa","Northern Cape",Perdeberg,1839,6033,24.1019,-31.3572,24.10190,-31.35720,8,0,01/02/2018,31/12/2099,0,,
 ZS/NC-067,"South Africa","Northern Cape",Leeukop,1836,6024,21.2049,-32.3594,21.20490,-32.35940,8,0,01/02/2018,31/12/2099,0,,
-ZS/NC-068,"South Africa","Northern Cape",Langberg,1836,6024,22.6869,-27.8279,22.68690,-27.82790,8,0,01/02/2018,31/12/2099,19,14/06/2026,ZU3PL
+ZS/NC-068,"South Africa","Northern Cape",Langberg,1836,6024,22.6869,-27.8279,22.68690,-27.82790,8,0,01/02/2018,31/12/2099,20,14/06/2026,ZS3HJ
 ZS/NC-069,"South Africa","Northern Cape",ZS/NC-069,1831,6007,24.4924,-31.5798,24.49240,-31.57980,8,0,01/02/2018,31/12/2099,0,,
 ZS/NC-070,"South Africa","Northern Cape",ZS/NC-070,1827,5994,24.4302,-31.6171,24.43020,-31.61710,8,0,01/02/2018,31/12/2099,0,,
 ZS/NC-071,"South Africa","Northern Cape",Kafkraal,1816,5958,23.2786,-31.6571,23.27860,-31.65710,8,0,01/02/2018,31/12/2099,0,,
@@ -179275,7 +179275,7 @@ ZS/NC-108,"South Africa","Northern Cape",Brandkop,1695,5561,20.5904,-32.1829,20.
 ZS/NC-109,"South Africa","Northern Cape",Tierberg,1691,5548,24.2796,-30.3235,24.27960,-30.32350,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-110,"South Africa","Northern Cape",Eselfonteinberg,1690,5545,21.3964,-32.1352,21.39640,-32.13520,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-111,"South Africa","Northern Cape","Welgegund North",1687,5535,24.2296,-30.5090,24.22960,-30.50900,6,0,01/02/2018,31/12/2099,0,,
-ZS/NC-112,"South Africa","Northern Cape",ZS/NC-112,1684,5525,22.6517,-27.9679,22.65170,-27.96790,6,0,01/02/2018,31/12/2099,4,13/09/2025,ZS3VP
+ZS/NC-112,"South Africa","Northern Cape",ZS/NC-112,1684,5525,22.6517,-27.9679,22.65170,-27.96790,6,0,01/02/2018,31/12/2099,5,13/09/2025,ZS3HJ
 ZS/NC-113,"South Africa","Northern Cape",ZS/NC-113,1684,5525,22.6689,-28.3565,22.66890,-28.35650,6,0,01/02/2018,31/12/2099,2,12/06/2021,ZS3RW
 ZS/NC-114,"South Africa","Northern Cape",Tierhoekberg,1680,5512,25.4777,-30.7903,25.47770,-30.79030,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-115,"South Africa","Northern Cape",Biesjespoort,1680,5512,23.1314,-31.6907,23.13140,-31.69070,6,0,01/02/2018,31/12/2099,0,,
@@ -179321,7 +179321,7 @@ ZS/NC-154,"South Africa","Northern Cape",Tafelkop,1625,5331,22.6220,-31.6630,22.
 ZS/NC-155,"South Africa","Northern Cape",Bulberg,1625,5331,23.3726,-31.6309,23.37260,-31.63090,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-156,"South Africa","Northern Cape","Schuilhoek Berg",1625,5331,24.8288,-31.0094,24.82880,-31.00940,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-157,"South Africa","Northern Cape",Graskop,1622,5322,22.8506,-31.5547,22.85060,-31.55470,6,0,01/02/2018,31/12/2099,0,,
-ZS/NC-158,"South Africa","Northern Cape",ZS/NC-158,1622,5322,22.7291,-28.0875,22.72910,-28.08750,6,0,01/02/2018,31/12/2099,4,13/06/2026,ZU3PL
+ZS/NC-158,"South Africa","Northern Cape",ZS/NC-158,1622,5322,22.7291,-28.0875,22.72910,-28.08750,6,0,01/02/2018,31/12/2099,5,13/06/2026,ZS3HJ
 ZS/NC-159,"South Africa","Northern Cape",Perdekop,1620,5315,24.3356,-30.3191,24.33560,-30.31910,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-160,"South Africa","Northern Cape",Witkrans,1619,5312,22.8808,-31.1482,22.88080,-31.14820,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-161,"South Africa","Northern Cape",Punt,1619,5312,19.9908,-31.9974,19.99080,-31.99740,6,0,01/02/2018,31/12/2099,0,,
@@ -179335,7 +179335,7 @@ ZS/NC-168,"South Africa","Northern Cape",Donkerhoek,1612,5289,24.2465,-30.2927,2
 ZS/NC-169,"South Africa","Northern Cape",Mamapula,1606,5269,23.1679,-28.6544,23.16790,-28.65440,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-170,"South Africa","Northern Cape",Nobelsfontein,1602,5256,23.1380,-31.8014,23.13800,-31.80140,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-171,"South Africa","Northern Cape",ZS/NC-171,1602,5256,23.9674,-30.4729,23.96740,-30.47290,6,0,01/02/2018,31/12/2099,1,03/11/2018,ZS3VDK
-ZS/NC-172,"South Africa","Northern Cape",ZS/NC-172,1602,5256,22.7489,-28.0750,22.74890,-28.07500,6,0,01/02/2018,31/12/2099,4,13/06/2026,ZU3PL
+ZS/NC-172,"South Africa","Northern Cape",ZS/NC-172,1602,5256,22.7489,-28.0750,22.74890,-28.07500,6,0,01/02/2018,31/12/2099,5,13/06/2026,ZS3HJ
 ZS/NC-173,"South Africa","Northern Cape",Kafkraal,1600,5249,22.0614,-31.7649,22.06140,-31.76490,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-174,"South Africa","Northern Cape",Slingersfontein,1597,5240,25.2328,-30.7812,25.23280,-30.78120,6,0,01/02/2018,31/12/2099,0,,
 ZS/NC-175,"South Africa","Northern Cape",Bastersberg,1596,5236,20.6383,-31.9656,20.63830,-31.96560,6,0,01/02/2018,31/12/2099,0,,
